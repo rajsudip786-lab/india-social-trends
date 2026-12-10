@@ -16,6 +16,7 @@ Automated daily India social-media and music trend intelligence portal covering 
 - `dates.json` — Machine-readable archive index of all saved `YYYY-MM-DD/` reports
 - `render_visual_report.py` — Standalone Python generator that creates each day's `dashboard.html`, A4 `daily-report.pdf`, `dates.json`, and `index.html`
 - `fetch_spotify_india.py` — Fetches the live Spotify Daily Chart (India) Top 10 songs
+- `fetch_free_signals.py` — Fetches zero-key free public feeds: Google Trends India RSS (`geo=IN`), Indian Fact-Check RSS (Alt News, Factly, Vishvas News), plus optional YouTube Data API v3 (`YOUTUBE_API_KEY`)
 - `publish_report.py` — Stages and commits new dated reports, `index.html`, `dates.json`, and `recent-topics.md`, then pushes `main` to GitHub for Vercel auto-deploy
 - `vercel.json` — Vercel static hosting configuration (`cleanUrls` and fresh cache headers on `/` and `/dates.json`)
 - `recent-topics.md` — Rolling 5-day deduplication log (does not remove archived `YYYY-MM-DD/` folders)

@@ -767,5 +767,120 @@
         }
       ]
     }
-  ]
+  ],
+  "live_api_signals": {
+    "google_trends_india": {
+      "source_url": "https://trends.google.com/trending/rss?geo=IN",
+      "items": [
+        {
+          "query": "அமெரிக்க டாலர்",
+          "traffic": "1000+",
+          "pub_date": "Wed, 9 Dec 2026 21:40:00 -0800",
+          "headline": "US Fed interest rate cue & gold price impact in India",
+          "news_source": "Dinamalar",
+          "url": "https://www.dinamalar.com/news/india-tamil-news/us-federal-bank-to-announce-interest-rates-today-on-gold-price-decline-in-india/4398477"
+        },
+        {
+          "query": "अभिजीत दिपके",
+          "traffic": "1000+",
+          "pub_date": "Wed, 9 Dec 2026 21:40:00 -0800",
+          "headline": "CJP 'Project 850' amid Delimitation Bill debate",
+          "news_source": "AajTak",
+          "url": "https://www.aajtak.in/india/news/story/cockroach-janata-party-cjp-launches-project-850-amid-delimitation-bill-debate-ntc-apdy-dskc-2718245-2026-12-09"
+        },
+        {
+          "query": "யானை",
+          "traffic": "500+",
+          "pub_date": "Wed, 9 Dec 2026 21:50:00 -0800",
+          "headline": "Wildlife camera sighting clip trends in Tamil Nadu",
+          "news_source": "BBC Tamil",
+          "url": "https://www.bbc.com/tamil/watch/cmewvp8924zwo"
+        },
+        {
+          "query": "పాము",
+          "traffic": "200+",
+          "pub_date": "Wed, 9 Dec 2026 22:20:00 -0800",
+          "headline": "Giant king cobra spotted in Bhadradri Kothagudem fields, Telangana",
+          "news_source": "TV9 Telugu",
+          "url": "https://tv9telugu.com/telangana/giant-king-cobra-spotted-in-bhadradri-kothagudem-fields-farmers-panic-watch-video-1976284.html"
+        },
+        {
+          "query": "రజినీకాంత్",
+          "traffic": "200+",
+          "pub_date": "Wed, 9 Dec 2026 22:20:00 -0800",
+          "headline": "Rajinikanth clarifies reports on presidential race speculation",
+          "news_source": "Eenadu",
+          "url": "https://www.eenadu.net/telugu-news/india/rajinikanth-in-the-race-for-presidential-candidature-actor-provides-clarity-on-the-reports/0701/126224988"
+        },
+        {
+          "query": "டெல்லி கேபிடல்ஸ்",
+          "traffic": "200+",
+          "pub_date": "Wed, 9 Dec 2026 22:00:00 -0800",
+          "headline": "KL Rahul Delhi Capitals captaincy speculation",
+          "news_source": "Daily Thanthi",
+          "url": "https://www.dailythanthi.com/sports/cricket/delhi-capitals-new-captain-kl-rahul"
+        },
+        {
+          "query": "lalbaba engineering ipo",
+          "traffic": "200+",
+          "pub_date": "Wed, 9 Dec 2026 21:40:00 -0800",
+          "headline": "Lalbaba Engineering allocates ₹2.9B anchor shares at ₹422 in IPO",
+          "news_source": "TradingView / Reuters",
+          "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K0RP:0-lalbaba-engineering-allocates-shares-worth-2-9-billion-rupees-to-anchor-investors-at-422-rupees-per-share-in-ipo/"
+        },
+        {
+          "query": "ജോജു ജോര്ജ്",
+          "traffic": "200+",
+          "pub_date": "Wed, 9 Dec 2026 22:00:00 -0800",
+          "headline": "Malayalam actor Joju George career struggle interview goes viral",
+          "news_source": "Manorama Online",
+          "url": "https://www.manoramaonline.com/movies/movie-news/2026/12/10/malayalam-actor-joju-george-career-journey.html"
+        }
+      ]
+    },
+    "fact_check_radar": {
+      "items": [
+        {
+          "source": "Alt News",
+          "title": "Viral video shows Himachali tradition of throwing pine cones at local deity, not communal attack",
+          "pub_date": "Wed, 09 Dec 2026 11:13:18 +0000",
+          "url": "https://www.altnews.in/muslims-attacked-hindu-pilgrims-no-viral-video-shows-himachali-tradition-of-throwing-pinecones-at-local-deity/"
+        },
+        {
+          "source": "Alt News",
+          "title": "Nehru did not use the word 'kathmullah' in Parliament; claim fact-checked",
+          "pub_date": "Wed, 09 Dec 2026 12:33:19 +0000",
+          "url": "https://www.altnews.in/fact-check-amit-shah-falsely-claim-nehru-used-the-word-kathmulla-in-parliament/"
+        },
+        {
+          "source": "Factly",
+          "title": "Video of BLA chief Brahamdagh Bugti meeting Indian Ambassador in Switzerland is AI-manipulated",
+          "pub_date": "Wed, 09 Dec 2026 10:41:03 +0000",
+          "url": "https://factly.in/video-of-bla-chief-brahamdagh-bugti-meeting-the-indian-ambassador-in-switzerland-is-ai-manipulated/"
+        },
+        {
+          "source": "Factly",
+          "title": "Unrelated Bangladesh video falsely shared as Mathura Shahi Eidgah Mosque protest",
+          "pub_date": "Wed, 09 Dec 2026 08:10:20 +0000",
+          "url": "https://factly.in/an-unrelated-video-from-bangladesh-is-falsely-shared-as-muslims-taking-to-the-streets-to-protect-the-shahi-eidgah-mosque-in-mathura-u-p/"
+        },
+        {
+          "source": "Vishvas News",
+          "title": "मथुरा की शाही ईदगाह मस्जिद पर हमले का दावा गलत, वीडियो महाराष्ट्र के मंदिर का है",
+          "pub_date": "Wed, 09 Dec 2026 10:49:30 +0000",
+          "url": "https://www.vishvasnews.com/society/fact-check-mathura-shahi-masjid-eidgah-attack-viral-video-falsely-linked-to-maharashtra-temple/"
+        },
+        {
+          "source": "Vishvas News",
+          "title": "सपा अध्यक्ष अखिलेश यादव के पुराने वीडियो को हालिया अयोध्या दौरे का बताकर वायरल किया जा रहा है",
+          "pub_date": "Wed, 09 Dec 2026 09:51:13 +0000",
+          "url": "https://www.vishvasnews.com/politics/fact-check-sp-learder-akhilesh-yadav-old-video-falsely-linked-with-his-recent-visit-to-ayodhya/"
+        }
+      ]
+    },
+    "youtube_api_india": {
+      "configured": false,
+      "items": []
+    }
+  }
 }

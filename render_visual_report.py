@@ -304,6 +304,93 @@ def render_music_list(
     )
 
 
+def render_live_api_signals(api_signals: dict[str, Any] | None) -> str:
+    """Render Free API & Live Feed Signals section (Google Trends India RSS, Fact-Check RSS, optional YouTube API)."""
+    if not api_signals:
+        return ""
+    gt_items = (api_signals.get("google_trends_india") or {}).get("items", [])
+    fc_items = (api_signals.get("fact_check_radar") or {}).get("items", [])
+    yt_items = (api_signals.get("youtube_api_india") or {}).get("items", [])
+    if not gt_items and not fc_items and not yt_items:
+        return ""
+
+    gt_rows = "".join(
+        f'<li class="track-row">'
+        f'  <span class="track-rank">#{idx}</span>'
+        f'  <span class="move-pill move-new">{esc(item.get("traffic", "Hot"))}</span>'
+        f'  <div class="track-main">'
+        f'    <div class="track-title-line"><span class="track-name">{esc(item.get("query", ""))}</span>'
+        f'      {(" — <span class=\'track-artist\'>" + esc(item.get("news_source", "")) + "</span>") if item.get("news_source") else ""}</div>'
+        f'    {("<div class=\'track-note\'>" + esc(item.get("headline", "")) + "</div>") if item.get("headline") else ""}'
+        f'  </div>'
+        f'  {f"<a class=\'src-chip\' href=\'{safe_url(item.get(\"url\", \"\"))}\' target=\'_blank\' rel=\'noopener noreferrer\'>News ↗</a>" if item.get("url") else ""}'
+        f'</li>'
+        for idx, item in enumerate(gt_items[:8], start=1)
+    ) or '<li class="track-empty">No Google Trends RSS items recorded.</li>'
+
+    fc_rows = "".join(
+        f'<li class="track-row">'
+        f'  <span class="move-pill move-eq">{esc(item.get("source", "FactCheck"))}</span>'
+        f'  <div class="track-main">'
+        f'    <div class="track-title-line"><span class="track-name">{esc(item.get("title", ""))}</span></div>'
+        f'    {("<div class=\'track-note\'>" + esc(item.get("pub_date", "")) + "</div>") if item.get("pub_date") else ""}'
+        f'  </div>'
+        f'  {f"<a class=\'src-chip\' href=\'{safe_url(item.get(\"url\", \"\"))}\' target=\'_blank\' rel=\'noopener noreferrer\'>Verify ↗</a>" if item.get("url") else ""}'
+        f'</li>'
+        for item in fc_items[:8]
+    ) or '<li class="track-empty">No fact-check RSS items recorded.</li>'
+
+    gt_url = (api_signals.get("google_trends_india") or {}).get("source_url", "https://trends.google.com/trending/rss?geo=IN")
+    gt_card = (
+        f'<article class="music-card" style="--brand:#0284C7;--brand-soft:#F0F9FF">'
+        f'  <header class="plat-header">'
+        f'    <div class="plat-id"><span class="api-dot" style="background:#0284C7"></span><h3>Google Trends India — Live Search Spikes</h3></div>'
+        f'    <div class="music-head-right"><span class="music-badge">Free RSS · geo=IN</span>'
+        f'      <a class="src-chip" href="{safe_url(gt_url)}" target="_blank" rel="noopener noreferrer">RSS ↗</a></div>'
+        f'  </header>'
+        f'  <ol class="track-list">{gt_rows}</ol>'
+        f'</article>'
+    )
+    fc_card = (
+        f'<article class="music-card" style="--brand:#EA580C;--brand-soft:#FFF7ED">'
+        f'  <header class="plat-header">'
+        f'    <div class="plat-id"><span class="api-dot" style="background:#EA580C"></span><h3>Indian Fact-Check Radar (Live RSS)</h3></div>'
+        f'    <div class="music-head-right"><span class="music-badge">Alt News · Factly · Vishvas</span></div>'
+        f'  </header>'
+        f'  <ol class="track-list">{fc_rows}</ol>'
+        f'</article>'
+    )
+
+    yt_card = ""
+    if yt_items:
+        yt_rows = "".join(
+            f'<li class="track-row">'
+            f'  <span class="track-rank">#{esc(item.get("rank", idx))}</span>'
+            f'  <div class="track-main">'
+            f'    <div class="track-title-line"><span class="track-name">{esc(item.get("title", ""))}</span>'
+            f'      <span class="track-artist"> — {esc(item.get("channel", ""))}</span></div>'
+            f'    {("<div class=\'track-note\'>Views: " + esc(item.get("views", "")) + "</div>") if item.get("views") else ""}'
+            f'  </div>'
+            f'  {f"<a class=\'src-chip\' href=\'{safe_url(item.get(\"url\", \"\"))}\' target=\'_blank\' rel=\'noopener noreferrer\'>Watch ↗</a>" if item.get("url") else ""}'
+            f'</li>'
+            for idx, item in enumerate(yt_items[:8], start=1)
+        )
+        yt_card = (
+            f'<article class="music-card api-yt-wide" style="--brand:#DC2626;--brand-soft:#FEF2F2">'
+            f'  <header class="plat-header">'
+            f'    <div class="plat-id"><span class="api-dot" style="background:#DC2626"></span><h3>YouTube Data API v3 — India Most Popular</h3></div>'
+            f'    <div class="music-head-right"><span class="music-badge">Official API · IN</span></div>'
+            f'  </header>'
+            f'  <ol class="track-list">{yt_rows}</ol>'
+            f'</article>'
+        )
+
+    return (
+        '<div class="section-title api-break">Free API &amp; Live Feed Signals (India)</div>'
+        f'<section class="music-grid">{gt_card}{fc_card}{yt_card}</section>'
+    )
+
+
 def render_music_radar(music_radar: dict[str, Any] | None) -> str:
     """Render the dedicated India Music & Reels Audio Radar section if present."""
     if not music_radar:
@@ -578,6 +665,8 @@ SHARED_CSS = """
     padding: 14px 16px; box-shadow: var(--shadow); break-inside: avoid;
   }
   .music-head-right { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+  .api-dot { width: 10px; height: 10px; border-radius: 999px; display: inline-block; flex-shrink: 0; }
+  .api-yt-wide { grid-column: 1 / -1; }
   .music-badge {
     font-size: 10.5px; font-weight: 700; padding: 3px 8px; border-radius: 999px;
     border: 1px solid var(--border); background: var(--brand-soft); color: var(--ink);
@@ -782,6 +871,7 @@ SHARED_CSS = """
     .cat-pill, .tag-pill, .src-chip { font-size: 8.5px; padding: 1px 5px; }
     .site-footer { margin-top: 10px; padding: 7px 10px; font-size: 9px; box-shadow: none; break-inside: avoid; }
     .music-break { page-break-before: always; break-before: page; margin-top: 0; }
+    .api-break { page-break-before: always; break-before: page; margin-top: 0; }
     .platforms-break { page-break-before: always; break-before: page; margin-top: 0; }
     .bento-grid .plat-card:nth-child(5),
     .bento-grid .plat-card:nth-child(9) { page-break-before: always; break-before: page; }
@@ -807,6 +897,7 @@ def build_core_sections(data: dict[str, Any], delta: dict[str, Any] | None = Non
 
     mega_html = "".join(render_mega_card(i, m) for i, m in enumerate(mega_trends[:4], start=1))
     music_html = render_music_radar(music_radar)
+    api_html = render_live_api_signals(data.get("live_api_signals"))
     delta_html = render_delta_strip(delta)
     cat_pills = "".join(
         f'<button type="button" class="filter-btn" data-filter-cat="{esc(cat)}">{esc(cat)} <span>{cnt}</span></button>'
@@ -863,6 +954,8 @@ def build_core_sections(data: dict[str, Any], delta: dict[str, Any] | None = Non
   </section>
 
   {music_html}
+
+  {api_html}
 
   <div class="section-title platforms-break">Platform-by-Platform India Briefings</div>
   <div class="toolbar no-print">
@@ -1291,6 +1384,59 @@ PORTAL_SCRIPT = r"""
     if (mv === '=') return '<span class="move-pill move-eq">=</span>';
     return '<span class="move-pill move-eq">' + esc(mv) + '</span>';
   }
+  function renderLiveApiSignalsHtml(api) {
+    if (!api) return '';
+    var gt = (api.google_trends_india && api.google_trends_india.items) || [];
+    var fc = (api.fact_check_radar && api.fact_check_radar.items) || [];
+    var yt = (api.youtube_api_india && api.youtube_api_india.items) || [];
+    if (!gt.length && !fc.length && !yt.length) return '';
+
+    var gtRows = gt.slice(0, 8).map(function(item, idx) {
+      var lnk = item.url ? '<a class="src-chip" href="' + safeUrl(item.url) + '" target="_blank" rel="noopener noreferrer">News ↗</a>' : '';
+      var src = item.news_source ? ' — <span class="track-artist">' + esc(item.news_source) + '</span>' : '';
+      var hd = item.headline ? '<div class="track-note">' + esc(item.headline) + '</div>' : '';
+      return '<li class="track-row"><span class="track-rank">#' + (idx + 1) + '</span>' +
+        '<span class="move-pill move-new">' + esc(item.traffic || 'Hot') + '</span>' +
+        '<div class="track-main"><div class="track-title-line"><span class="track-name">' + esc(item.query) + '</span>' + src + '</div>' + hd + '</div>' + lnk + '</li>';
+    }).join('') || '<li class="track-empty">No Google Trends RSS items recorded.</li>';
+
+    var fcRows = fc.slice(0, 8).map(function(item) {
+      var lnk = item.url ? '<a class="src-chip" href="' + safeUrl(item.url) + '" target="_blank" rel="noopener noreferrer">Verify ↗</a>' : '';
+      var pd = item.pub_date ? '<div class="track-note">' + esc(item.pub_date) + '</div>' : '';
+      return '<li class="track-row"><span class="move-pill move-eq">' + esc(item.source || 'FactCheck') + '</span>' +
+        '<div class="track-main"><div class="track-title-line"><span class="track-name">' + esc(item.title) + '</span></div>' + pd + '</div>' + lnk + '</li>';
+    }).join('') || '<li class="track-empty">No fact-check RSS items recorded.</li>';
+
+    var gtUrl = (api.google_trends_india && api.google_trends_india.source_url) || 'https://trends.google.com/trending/rss?geo=IN';
+    var gtCard = '<article class="music-card" style="--brand:#0284C7;--brand-soft:#F0F9FF">' +
+      '<header class="plat-header"><div class="plat-id"><span class="api-dot" style="background:#0284C7"></span><h3>Google Trends India — Live Search Spikes</h3></div>' +
+      '<div class="music-head-right"><span class="music-badge">Free RSS · geo=IN</span>' +
+      '<a class="src-chip" href="' + safeUrl(gtUrl) + '" target="_blank" rel="noopener noreferrer">RSS ↗</a></div></header>' +
+      '<ol class="track-list">' + gtRows + '</ol></article>';
+
+    var fcCard = '<article class="music-card" style="--brand:#EA580C;--brand-soft:#FFF7ED">' +
+      '<header class="plat-header"><div class="plat-id"><span class="api-dot" style="background:#EA580C"></span><h3>Indian Fact-Check Radar (Live RSS)</h3></div>' +
+      '<div class="music-head-right"><span class="music-badge">Alt News · Factly · Vishvas</span></div></header>' +
+      '<ol class="track-list">' + fcRows + '</ol></article>';
+
+    var ytCard = '';
+    if (yt.length) {
+      var ytRows = yt.slice(0, 8).map(function(item, idx) {
+        var lnk = item.url ? '<a class="src-chip" href="' + safeUrl(item.url) + '" target="_blank" rel="noopener noreferrer">Watch ↗</a>' : '';
+        var vw = item.views ? '<div class="track-note">Views: ' + esc(item.views) + '</div>' : '';
+        return '<li class="track-row"><span class="track-rank">#' + esc(item.rank || (idx + 1)) + '</span>' +
+          '<div class="track-main"><div class="track-title-line"><span class="track-name">' + esc(item.title) + '</span>' +
+          '<span class="track-artist"> — ' + esc(item.channel) + '</span></div>' + vw + '</div>' + lnk + '</li>';
+      }).join('');
+      ytCard = '<article class="music-card api-yt-wide" style="--brand:#DC2626;--brand-soft:#FEF2F2">' +
+        '<header class="plat-header"><div class="plat-id"><span class="api-dot" style="background:#DC2626"></span><h3>YouTube Data API v3 — India Most Popular</h3></div>' +
+        '<div class="music-head-right"><span class="music-badge">Official API · IN</span></div></header>' +
+        '<ol class="track-list">' + ytRows + '</ol></article>';
+    }
+
+    return '<div class="section-title api-break">Free API &amp; Live Feed Signals (India)</div>' +
+      '<section class="music-grid">' + gtCard + fcCard + ytCard + '</section>';
+  }
   function renderMusicList(title, badge, pk, tracks, src) {
     var meta = PLATFORM_META[pk] || { color: '#1DB954', soft: '#ECFDF5' };
     var rows = (tracks || []).slice(0, 10).map(function(t, i) {
@@ -1388,6 +1534,7 @@ PORTAL_SCRIPT = r"""
         '</section>';
     }
 
+    var apiHtml = renderLiveApiSignalsHtml(data.live_api_signals || null);
     var catPills = catCounts.map(function(item) {
       return '<button type="button" class="filter-btn" data-filter-cat="' + esc(item[0]) + '">' + esc(item[0]) + ' <span>' + item[1] + '</span></button>';
     }).join('');
@@ -1440,6 +1587,7 @@ PORTAL_SCRIPT = r"""
       '<section class="analytics-grid"><div class="panel"><h3>Cross-Platform Overlap Matrix</h3>' + matrixHtml + '</div>' +
       '<div class="panel"><h3>Topic Category Mix (Today&#39;s Captured Trends)</h3>' + catSvg + '</div></section>' +
       musicHtml +
+      apiHtml +
       '<div class="section-title platforms-break">Platform-by-Platform India Briefings</div>' +
       '<div class="toolbar no-print">' +
       '<div class="toolbar-row"><input type="search" class="search-input" id="searchInput" placeholder="Filter trends, songs, creators, hashtags, or topics..."/>' +
@@ -1582,6 +1730,19 @@ PORTAL_SCRIPT = r"""
           var blob = [s.title, s.artist, s.note, s.vibe].join(' ').toLowerCase();
           if (blob.indexOf(q) !== -1) {
             hits.push({ date: ds.date, where: 'Music Radar · #' + s.rank, title: s.title + ' — ' + s.artist, sub: s.note || s.vibe || '' });
+          }
+        });
+        var las = ds.live_api_signals || {};
+        ((las.google_trends_india && las.google_trends_india.items) || []).forEach(function(g) {
+          var blob = [g.query, g.headline, g.news_source].join(' ').toLowerCase();
+          if (blob.indexOf(q) !== -1) {
+            hits.push({ date: ds.date, where: 'Google Trends RSS · ' + (g.traffic || ''), title: g.query, sub: g.headline || '' });
+          }
+        });
+        ((las.fact_check_radar && las.fact_check_radar.items) || []).forEach(function(f) {
+          var blob = [f.source, f.title].join(' ').toLowerCase();
+          if (blob.indexOf(q) !== -1) {
+            hits.push({ date: ds.date, where: 'Fact-Check RSS · ' + (f.source || ''), title: f.title, sub: f.pub_date || '' });
           }
         });
       });
