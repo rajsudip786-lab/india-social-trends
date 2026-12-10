@@ -1,0 +1,53 @@
+{
+  "latest": "2026-12-10",
+  "total_days": 2,
+  "generated_at": "2026-12-10T05:06:51Z",
+  "dates": [
+    {
+      "date": "2026-12-10",
+      "platforms_count": 10,
+      "trends_count": 30,
+      "has_music_radar": true,
+      "has_pdf": true,
+      "pdf_url": "2026-12-10/daily-report.pdf",
+      "dashboard_url": "2026-12-10/dashboard.html",
+      "trends_url": "2026-12-10/trends.json",
+      "markdown_files": [
+        "00-daily-executive-summary.md",
+        "01-x.md",
+        "02-youtube.md",
+        "03-public-app.md",
+        "04-sharechat.md",
+        "05-telegram.md",
+        "06-facebook.md",
+        "07-whatsapp.md",
+        "08-linkedin.md",
+        "09-spotify.md",
+        "10-instagram.md"
+      ],
+      "headline": "Cricket Fever: Sooryavanshi 204*, CEAT Awards & IPL 2027 Goa Auction"
+    },
+    {
+      "date": "2026-12-09",
+      "platforms_count": 8,
+      "trends_count": 24,
+      "has_music_radar": false,
+      "has_pdf": true,
+      "pdf_url": "2026-12-09/daily-report.pdf",
+      "dashboard_url": "2026-12-09/dashboard.html",
+      "trends_url": "2026-12-09/trends.json",
+      "markdown_files": [
+        "00-daily-executive-summary.md",
+        "01-x.md",
+        "02-youtube.md",
+        "03-public-app.md",
+        "04-sharechat.md",
+        "05-telegram.md",
+        "06-facebook.md",
+        "07-whatsapp.md",
+        "08-linkedin.md"
+      ],
+      "headline": "Year-End Recaps & Google \"Year in Search 2026\""
+    }
+  ]
+}

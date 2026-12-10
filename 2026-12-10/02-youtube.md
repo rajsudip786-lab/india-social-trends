@@ -1,0 +1,14 @@
+# YouTube India — Daily Trend Report
+**Date:** 2026-12-10 (IST / Asia/Kolkata)  
+**Signal Confidence:** High  
+
+## Top India Trends (Past 24–48 Hours)
+
+1. **Vaibhav Sooryavanshi's 204* & FIDE World Chess Championship Game 12:**  
+   Sports creators and highlight channels surged around 15-year-old Vaibhav Sooryavanshi's 204 off 53 balls for India A against UAE at the ACC Men's Asia Cup Rising Stars tournament in Doha, paired with Shafali Verma praising his knock at the Women's Champions Trophy launch ([Crictracker](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExxNfCNQrLvgJ1QR9AZv6XtxqJ1lKARYdYAEnzxfbv38oGNYoBUNtjKtsdocBTV_NAFI_Ghp_k8wcY3DgQ4cigdfkvrj8O9zLzWRbdj4QAllrH4dAJnappbKML-geISKjzHTQ5_g9-hHeQ8TSWMhGJ_99ejbIlNALQqRhvylM4l358vb3C3AO0kvM9CO1i4WOh7-SYF-G3Z3e73FlBXTbD4E6InyfjgHGVX4C8Q5dqRT4uiM0_Iw8gE8i1a_8ucCD-ostYjjjTFg==)). Chess livestreams and recaps also drew intense traffic after Javokhir Sindarov took a 7–5 lead over defending champion D. Gukesh in Game 12 in Geneva ([IndiaTimes](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfswGdrBC9_pj2gwySGeJIerFALNU5bgGziOJQJ05O_C10yTUsEE--wqfSlOXcj2BYDUj_DnQ_OqsKlLBkufsr-odPUyxnpjuF131Sh6K6MmmCBO6H_qrHj2NLDEOtPB2XhRChG53R8eveszhlWc6TGeRgYFtoZpwtf5cFp8V6uod94bMEYDZ_QTVm7vgWIw6lVSa688zLFsnoT8Km0iRLE9rvwwdAIE_zQaOjmu3U1VxIWJSqmoydsci9FObDJdSobmBnCieP7ZJOwxDNS342caOz)).
+
+2. **Blockbuster Teasers, Remastered Music & Podcasts:**  
+   Entertainment viewers pushed teasers such as *Godzilla x Kong: Supernova* and high-viewership regional remasters like *"52 Gaj Ka Daman (8K)"* onto daily music and video charts ([IAmRohit](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1rvAvdAXJ8uCXpur4JrdrJlcYq2vK6_FDVGpXr5pvxn7tZBEuFXPjRCVb0INRXC9GVIT0hn_-2QOfsz_9ERdwyxGlb1Q5RVSY37mVSw6EQNQJB0hSXyCTWw==)). Long-form podcasts including *Figuring Out* with Raj Shamani and *The Ranveer Show* continued to anchor YouTube Music and video-podcast watch time ([YouTube](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW9QPq99g22EF8izrOXKlw8m9lGKZfohHW2NR5U-9li5lcuFk_NWv6ZoqjxVWvrtFGNG7TTmgZfO_Pewf5WHD-avm2GueWIKYfR-fZEQJXMCYJD7WNCfb2xAghzeIhsibs530CNVkWu4pTogM=)).
+
+3. **Viral Stunt & Civic Outrage News Clips:**  
+   News channels and Shorts aggregators racked up views on Monu Sharma's dangerous parachute jump from Noida's 68-story Supertech Supernova tower ([YouTube](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6n9jXHBFHlG9ik0sY9OCGX9y0_WI4ORBerNpP-5rZtYAMlOjEFm9GybhfG2uUeW8Vq_pcAaAiy1qUq8WGKBRzAf9WeiaGzlROFpYUgyyhUzi1dbHmCbxGzc2OKTIH8aMI)) and footage showing waste dumped into the Ganga in Haridwar right after a major clean-up drive ([YouTube](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8zJOrLZpVWnjR6Qu2s-98SPwYTm_S4R8v13XJafk0xusyGwYVazA6AB5dc77UgjnIrjWnyb-eQen2_TTh8E8qHEWLDBC1fW6tO2jT2QaUJ1WGR7v9wTB8NVNUy-YKQz4=)).

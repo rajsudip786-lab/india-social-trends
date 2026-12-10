@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>India Daily Social Media Trend Report — 2026-12-09</title>
+<style>
+  :root {
+    --bg: #F6F5F1;
+    --surface: #FFFFFF;
+    --surface-alt: #F8FAFC;
+    --ink: #0F172A;
+    --ink-muted: #475569;
+    --ink-faint: #64748B;
+    --border: #E2E8F0;
+    --accent: #1D4ED8;
+    --shadow: 0 1px 3px rgba(15, 23, 42, .06), 0 6px 18px rgba(15, 23, 42, .04);
+  }
+  [data-theme="dark"] {
+    --bg: #0B1120;
+    --surface: #111827;
+    --surface-alt: #1E293B;
+    --ink: #F1F5F9;
+    --ink-muted: #CBD5E1;
+    --ink-faint: #94A3B8;
+    --border: #263244;
+    --accent: #60A5FA;
+    --shadow: 0 4px 20px rgba(0, 0, 0, .35);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.48;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 1180px; margin: 0 auto; padding: 24px 22px 42px; }
+  .masthead {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--ink);
+    border-radius: 12px;
+    padding: 20px 24px;
+    box-shadow: var(--shadow);
+    margin-bottom: 16px;
+  }
+  .mast-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  .kicker {
+    font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 4px;
+  }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -.02em; line-height: 1.18; }
+  .subline { margin: 6px 0 0; font-size: 13px; color: var(--ink-muted); }
+  .actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .btn {
+    border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink);
+    padding: 7px 12px; border-radius: 8px; font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn-primary { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  .kpi-strip {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 16px;
+    padding-top: 14px; border-top: 1px solid var(--border);
+  }
+  .kpi { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+  .kpi-val { font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
+  .kpi-lbl { font-size: 11px; color: var(--ink-faint); margin-top: 3px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+
+  .section-title {
+    font-size: 13px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase;
+    color: var(--ink-muted); margin: 18px 0 10px; display: flex; align-items: center; gap: 8px;
+  }
+  .section-title::after { content: ""; flex: 1; height: 1px; background: var(--border); }
+
+  .mega-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+  .mega-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+    padding: 14px 16px; box-shadow: var(--shadow); break-inside: avoid;
+  }
+  .mega-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+  .mega-idx { font-size: 11px; font-weight: 800; color: var(--accent); letter-spacing: .06em; }
+  .mega-plats { display: flex; gap: 4px; flex-wrap: wrap; }
+  .mini-plat {
+    color: #fff; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 5px; letter-spacing: .03em;
+  }
+  .mega-card h4 { margin: 0 0 5px; font-size: 15px; line-height: 1.3; }
+  .mega-card p { margin: 0 0 8px; font-size: 12.5px; color: var(--ink-muted); }
+  .mega-srcs { display: flex; gap: 6px; flex-wrap: wrap; }
+
+  .analytics-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 12px; margin-bottom: 16px; }
+  .panel {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+    padding: 14px 16px; box-shadow: var(--shadow); break-inside: avoid;
+  }
+  .panel h3 { margin: 0 0 10px; font-size: 13.5px; font-weight: 700; }
+  .matrix-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .matrix-table th, .matrix-table td { padding: 6px 4px; text-align: center; border-bottom: 1px solid var(--border); }
+  .matrix-table th { font-size: 10.5px; color: var(--ink-faint); font-weight: 700; }
+  .matrix-table td.topic-cell { text-align: left; font-weight: 600; color: var(--ink); padding-right: 8px; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 999px; background: var(--border); }
+  .dot.active { transform: scale(1.15); }
+
+  .cat-svg { overflow: visible; }
+  .svg-label { font-size: 11px; fill: var(--ink); font-weight: 600; }
+  .svg-track { fill: var(--surface-alt); stroke: var(--border); stroke-width: .7; }
+  .svg-count { font-size: 11px; fill: var(--ink-muted); font-weight: 700; }
+
+  .toolbar {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+    padding: 12px 14px; margin-bottom: 14px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+  }
+  .search-input {
+    border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink);
+    border-radius: 8px; padding: 7px 11px; font-size: 12.5px; min-width: 210px; flex: 1;
+  }
+  .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .filter-btn {
+    border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink-muted);
+    padding: 5px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 600; cursor: pointer;
+  }
+  .filter-btn.active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+  .filter-btn span { opacity: .75; margin-left: 3px; font-size: 10.5px; }
+
+  .bento-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  .plat-card {
+    background: var(--surface); border: 1px solid var(--border);
+    border-top: 3.5px solid var(--brand); border-radius: 12px;
+    padding: 14px 16px; box-shadow: var(--shadow); break-inside: avoid;
+  }
+  .plat-card.hidden { display: none; }
+  .plat-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .plat-id { display: flex; align-items: center; gap: 8px; }
+  .plat-id h3 { margin: 0; font-size: 16px; font-weight: 800; }
+  .conf-badge {
+    display: inline-flex; align-items: center; gap: 5px; font-size: 10.5px; font-weight: 700;
+    padding: 3px 8px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-alt);
+  }
+  .mbar { width: 4px; height: 9px; border-radius: 2px; background: var(--border); display: inline-block; }
+  .conf-high .mbar.on { background: #16A34A; }
+  .conf-med .mbar.on { background: #D97706; }
+  .conf-low .mbar.on { background: #64748B; }
+  .conf-note {
+    font-size: 11px; color: var(--ink-faint); background: var(--brand-soft);
+    padding: 5px 8px; border-radius: 6px; margin-bottom: 8px;
+  }
+  [data-theme="dark"] .conf-note { background: var(--surface-alt); }
+
+  .trend-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .trend-item { padding-top: 9px; border-top: 1px dashed var(--border); }
+  .trend-item:first-child { border-top: none; padding-top: 2px; }
+  .trend-item.dimmed { opacity: .35; }
+  .trend-head { display: flex; align-items: baseline; gap: 7px; flex-wrap: wrap; }
+  .trend-num { font-size: 11px; font-weight: 800; color: var(--brand); }
+  [data-theme="dark"] .trend-num { color: var(--accent); }
+  .trend-title { font-size: 13.5px; font-weight: 700; color: var(--ink); flex: 1; }
+  .cat-pill {
+    font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 999px;
+    color: var(--cat-color); background: color-mix(in srgb, var(--cat-color) 11%, transparent);
+    border: 1px solid color-mix(in srgb, var(--cat-color) 28%, transparent);
+  }
+  .trend-summary { margin: 4px 0 6px; font-size: 12.5px; color: var(--ink-muted); }
+  .trend-meta { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+  .tag-pill {
+    font-size: 10.5px; font-weight: 600; color: var(--ink-muted);
+    background: var(--surface-alt); border: 1px solid var(--border); border-radius: 6px; padding: 1.5px 7px;
+  }
+  .src-chip {
+    font-size: 10.5px; font-weight: 600; color: var(--accent); text-decoration: none;
+    background: var(--surface-alt); border: 1px solid var(--border); border-radius: 6px; padding: 1.5px 7px;
+  }
+  .src-chip:hover { text-decoration: underline; border-color: var(--accent); }
+
+  @media screen and (max-width: 860px) {
+    .mega-grid, .analytics-grid, .bento-grid, .kpi-strip { grid-template-columns: 1fr; }
+  }
+  @page { size: A4; margin: 9mm; }
+  @media print {
+    :root, [data-theme="dark"] {
+      --bg: #FFFFFF; --surface: #FFFFFF; --surface-alt: #F8FAFC;
+      --ink: #0F172A; --ink-muted: #334155; --ink-faint: #64748B; --border: #CBD5E1;
+      --accent: #1D4ED8; --shadow: none;
+    }
+    body { background: #FFFFFF; font-size: 9.8px; line-height: 1.32; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { max-width: 100%; padding: 0; }
+    .no-print, .toolbar { display: none !important; }
+    .masthead { padding: 11px 14px; margin-bottom: 8px; box-shadow: none; border-radius: 9px; }
+    .kicker { font-size: 9.5px; margin-bottom: 2px; }
+    h1 { font-size: 18px; }
+    .subline { font-size: 10.5px; margin-top: 3px; }
+    .kpi-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 8px; padding-top: 8px; gap: 7px; }
+    .kpi { padding: 6px 8px; border-radius: 7px; }
+    .kpi-val { font-size: 15px; }
+    .kpi-lbl { font-size: 8.5px; }
+    .section-title { font-size: 10.5px; margin: 9px 0 6px; }
+    .mega-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 9px; }
+    .analytics-grid { grid-template-columns: 1.2fr 1fr; gap: 8px; margin-bottom: 0; }
+    .bento-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+    .mega-card, .panel { box-shadow: none; padding: 9px 11px; border-radius: 8px; }
+    .mega-card h4 { font-size: 11.5px; margin-bottom: 3px; }
+    .mega-card p { font-size: 10px; margin-bottom: 5px; }
+    .panel h3 { font-size: 11px; margin-bottom: 6px; }
+    .matrix-table { font-size: 9.5px; }
+    .matrix-table th, .matrix-table td { padding: 4px 3px; }
+    .dot { width: 7px; height: 7px; }
+    .plat-card { box-shadow: none; padding: 9px 11px; border-radius: 9px; }
+    .plat-header { margin-bottom: 5px; }
+    .plat-id h3 { font-size: 12.5px; }
+    .conf-badge { font-size: 9px; padding: 2px 6px; }
+    .conf-note { font-size: 9px; padding: 3px 6px; margin-bottom: 5px; }
+    .trend-list { gap: 6px; }
+    .trend-item { padding-top: 6px; }
+    .trend-title { font-size: 10.5px; }
+    .trend-summary { font-size: 9.5px; margin: 2px 0 4px; }
+    .cat-pill, .tag-pill, .src-chip { font-size: 8.5px; padding: 1px 5px; }
+    .platforms-break { page-break-before: always; break-before: page; margin-top: 0; }
+    .bento-grid .plat-card:nth-child(5) { page-break-before: always; break-before: page; }
+    .plat-card.hidden { display: block; }
+    .trend-item.dimmed { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <section class="masthead">
+    <div class="mast-row">
+      <div>
+        <div class="kicker">India Daily Social Media Intelligence</div>
+        <h1>India Social Media Trend Briefing — 2026-12-09</h1>
+        <p class="subline">Scan Window: Past 24–48 hours (IST / Asia/Kolkata) · 8 Platforms Monitored · Pure Organic Trend Radar</p>
+      </div>
+      <div class="actions no-print">
+        <button type="button" class="btn" id="themeBtn">Dark Mode</button>
+        <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save PDF</button>
+      </div>
+    </div>
+    <div class="kpi-strip">
+      <div class="kpi"><div class="kpi-val">8</div><div class="kpi-lbl">Platforms Tracked</div></div>
+      <div class="kpi"><div class="kpi-val">24</div><div class="kpi-lbl">Curated India Trends</div></div>
+      <div class="kpi"><div class="kpi-val">6</div><div class="kpi-lbl">Cross-Platform Themes</div></div>
+      <div class="kpi"><div class="kpi-val">6/8</div><div class="kpi-lbl">High-Signal Feeds</div></div>
+    </div>
+  </section>
+
+  <div class="section-title">Top Cross-Platform Mega-Trends</div>
+  <section class="mega-grid"><div class="mega-card">  <div class="mega-top"><span class="mega-idx">01</span>    <div class="mega-plats"><span class="mini-plat" style="background:#0F172A">X</span><span class="mini-plat" style="background:#DC2626">YT</span><span class="mini-plat" style="background:#D97706">SC</span><span class="mini-plat" style="background:#2563EB">FB</span><span class="mini-plat" style="background:#16A34A">WA</span></div>  </div>  <h4>Year-End Recaps &amp; Google &quot;Year in Search 2026&quot;</h4>  <p>Google&#x27;s 2026 Year in Search release, YouTube&#x27;s &quot;The Great Indian Watch-Along&quot;, and &quot;2026 Wrapped&quot; carousels/reels are surging across Indian social feeds.</p>  <div class="mega-srcs"><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGdE8AWuRhSJEllzoGcqgmasMK26sIQxhlGaSeWGDwcV7ccD2i-mar9g0pO94ruEJFB0kkzxvr8nu97SC2aOZwcDf7SBn7a-_RoY7jYZAr8o97ogK9xIwtzGECx-6SyLZyEVIKjZc05u4EqktWSAE1YVaK9j65Rt8hDdKyTdor2jR8HxIvnhJyRMUbzdlTCm5JN7H9T9YWmxL9-W9W8dLKp4Ax-BcgG9p6Qt_zxr5O__osKGLZE7ybDxtfTb2qZy8O8oh3bZTsz-_eOyE0V85piotPSOqdSI5ZsN671cDYNK5FPSH8Pw==" target="_blank" rel="noopener noreferrer">Jagran Josh ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtzHYhahteppTHZyrlcjIZOYMYqBFQ50Tf-GpLs62Sxc61ZFgrlHIcFB2VGXfNsNM_CDwnxGl3t9al9zPBXclsaJnalhvT6bdzMtmuyPSdpQIbPhp5hwYmsP9oUpJTBSHGGWk9V24R1NocEqaRKOswANOE7YIXUVWQ9GaKBpJY2GFyvKq9vaDj6F0wOi_kszm1lv2PkxKGc8Fr53wup7-jq3lsYpiG4Fnq8HQqZrhbTc4=" target="_blank" rel="noopener noreferrer">OneIndia ↗</a></div></div><div class="mega-card">  <div class="mega-top"><span class="mega-idx">02</span>    <div class="mega-plats"><span class="mini-plat" style="background:#16A34A">WA</span><span class="mini-plat" style="background:#0284C7">TG</span><span class="mini-plat" style="background:#0A66C2">LI</span></div>  </div>  <h4>DoT SIM-Binding Deadline (Dec 31, 2026) &amp; AI Job Shift</h4>  <p>WhatsApp and Telegram groups are buzzing over mandatory SIM-binding rules effective Jan 1, 2027, while LinkedIn India debates 4M projected AI roles vs. 2M displaced IT roles.</p>  <div class="mega-srcs"><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwfbqjHF5ig_fb3Ny8aUnZoEzziytfJVswqWSg7tHqdPgrbN7c1ub5Ko0AqQYn65e-WgKnk8v1VrVRFpSOYP-Vh4G8AjbIDmAz_airMOypcalXUnVGskwtMDnBiEaBM6WNDzZs0mVZqSCVv6NhW9VdLAk1y2Ctel-0T19bDcbyXs5dGm0y5CD1WANiLAZa1DkMXYiwKDpaSFFyGb1PefCODaenvGxVW3x4utMH3vJdIRqoU7D4vfk=" target="_blank" rel="noopener noreferrer">India Today (SIM-Binding) ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx-AKoKnyuLT3qaUjt5MPQ-5sBU9HIjOq9vR92aQrVPKYMKoa_86-6PYdpvRqM-ToBQERfhhRjFlapxHwJsKuKdYALZj61MmYWBrNRjOu_z_bBqbuuwzFZUFpfNpANAAL6G58CQDVN0xkKPDnYH2JsW6Lo-Vv8sec99QcDjEuwR6Oy4iHrNfBYVVrfaq9lKJV6PD0Qvp_rKqgQ1Lp7_ekcEOhQ56_LEVzryWVfn23eg0B5jT_bKuiF-W8rff3A7cckYF8=" target="_blank" rel="noopener noreferrer">India Today (AI Jobs) ↗</a></div></div><div class="mega-card">  <div class="mega-top"><span class="mega-idx">03</span>    <div class="mega-plats"><span class="mini-plat" style="background:#D97706">SC</span><span class="mini-plat" style="background:#2563EB">FB</span><span class="mini-plat" style="background:#DC2626">YT</span></div>  </div>  <h4>Neymar Jr.&#x27;s India Visit &amp; Vantara Puja Clips</h4>  <p>Videos of Neymar Jr. performing Shiv Puja and chanting &quot;Har Har Mahadev&quot; at Vantara in Jamnagar are circulating widely across regional feeds and reels.</p>  <div class="mega-srcs"><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHea3i806Ld-F8SkzYqEiNA0Qkmujh0ptc7LH7MMNNH5-Dac6tsFBtg2y7Pp4Qn260VJS1SnNSoYd39XQyeplXjJSvgnP4afcWNVLqsewzOlWfcZOWpLvKwvCMQfUF2emVzGGwpMryfrigYbf8CCSJuOKxK6XgWObYdNy8h6APMYinYRv5WUE47uX55WmlG0kiBtDX1AFUqx0-0q6msHLfxCbIF_xldXFcutMI8VxSQwKD_ify3yadXVC1Bpor9BkfXSTFdlkahQJfDyyvPg0Bp5ny_SevHsh1XYYk=" target="_blank" rel="noopener noreferrer">Mint ↗</a></div></div><div class="mega-card">  <div class="mega-top"><span class="mega-idx">04</span>    <div class="mega-plats"><span class="mini-plat" style="background:#0F172A">X</span><span class="mini-plat" style="background:#DC2626">YT</span><span class="mini-plat" style="background:#0284C7">TG</span></div>  </div>  <h4>Blockbuster Cinema: Avengers: Doomsday &amp; Dhurandhar</h4>  <p>Avengers: Doomsday Indian advance booking buzz dominates X while Dhurandhar&#x27;s soundtrack and Dhurandhar: The Revenge / Ramayana trailers drive YouTube traffic.</p>  <div class="mega-srcs"><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL6LOnTpmz7FM1fOEpRLa2G0iXJWfPpDNDw9GNc8TBnVk9UAK6m8OhFzzZC91fYwGJ-S-LZImToVHrW-9fhIq3I8BKCnev91PncToyOrCleBClqDScsGxyJl0=" target="_blank" rel="noopener noreferrer">Business Today ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8nK6hHINzzqEJJ56Gvyp4oJdHfzcC0LPapLj0OnIYPd9FizKvq46k8za_Vt_5mrg7-aWwP_SnZm62Jm-_LsMRYOwF8UfAG48xb7iV8GPteIkYMdQ9IsPdlXJApn6YgrDTww8W_Jc4V9L2JAGJ9WISBfA=" target="_blank" rel="noopener noreferrer">Discography.in ↗</a></div></div></section>
+
+  <section class="analytics-grid">
+    <div class="panel">
+      <h3>Cross-Platform Overlap Matrix</h3>
+      <table class="matrix-table"><thead><tr><th>Cross-Platform Theme</th><th title="X (Twitter)">X</th><th title="YouTube">YT</th><th title="Public App">PUB</th><th title="ShareChat">SC</th><th title="Telegram">TG</th><th title="Facebook">FB</th><th title="WhatsApp">WA</th><th title="LinkedIn">LI</th></tr></thead><tbody><tr><td class="topic-cell">2026 Year-End Recaps &amp; Wrapped</td><td><span class="dot active" style="background:#0F172A" title="X (Twitter)"></span></td><td><span class="dot active" style="background:#DC2626" title="YouTube"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#D97706" title="ShareChat"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#2563EB" title="Facebook"></span></td><td><span class="dot active" style="background:#16A34A" title="WhatsApp"></span></td><td><span class="dot"></span></td></tr><tr><td class="topic-cell">DoT SIM-Binding Deadline (Dec 31)</td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#0284C7" title="Telegram"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#16A34A" title="WhatsApp"></span></td><td><span class="dot"></span></td></tr><tr><td class="topic-cell">Neymar Jr. Vantara Clips</td><td><span class="dot"></span></td><td><span class="dot active" style="background:#DC2626" title="YouTube"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#D97706" title="ShareChat"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#2563EB" title="Facebook"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td></tr><tr><td class="topic-cell">Blockbuster Cinema &amp; Trailers</td><td><span class="dot active" style="background:#0F172A" title="X (Twitter)"></span></td><td><span class="dot active" style="background:#DC2626" title="YouTube"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#0284C7" title="Telegram"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td></tr><tr><td class="topic-cell">Grassroots Viral Bharat Clips</td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#EA580C" title="Public App"></span></td><td><span class="dot active" style="background:#D97706" title="ShareChat"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#2563EB" title="Facebook"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td></tr><tr><td class="topic-cell">AI Transformation &amp; Tech Careers</td><td><span class="dot active" style="background:#0F172A" title="X (Twitter)"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#0284C7" title="Telegram"></span></td><td><span class="dot"></span></td><td><span class="dot"></span></td><td><span class="dot active" style="background:#0A66C2" title="LinkedIn"></span></td></tr></tbody></table>
+    </div>
+    <div class="panel">
+      <h3>Topic Category Mix (Today's Captured Trends)</h3>
+      <svg viewBox="0 0 345 206" width="100%" class="cat-svg" role="img" aria-label="Trend counts by topic category"><text x="0" y="17" class="svg-label">Entertainment</text><rect x="145" y="6" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="6" width="165" height="13" rx="6.5" fill="#DB2777"/><text x="320" y="17" class="svg-count">5</text><text x="0" y="42" class="svg-label">Tech &amp; AI</text><rect x="145" y="31" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="31" width="165" height="13" rx="6.5" fill="#2563EB"/><text x="320" y="42" class="svg-count">5</text><text x="0" y="67" class="svg-label">Policy &amp; Civic</text><rect x="145" y="56" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="56" width="132" height="13" rx="6.5" fill="#EA580C"/><text x="320" y="67" class="svg-count">4</text><text x="0" y="92" class="svg-label">Lifestyle &amp; Culture</text><rect x="145" y="81" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="81" width="132" height="13" rx="6.5" fill="#9333EA"/><text x="320" y="92" class="svg-count">4</text><text x="0" y="117" class="svg-label">Sports</text><rect x="145" y="106" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="106" width="99" height="13" rx="6.5" fill="#16A34A"/><text x="320" y="117" class="svg-count">3</text><text x="0" y="142" class="svg-label">Education &amp; Exams</text><rect x="145" y="131" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="131" width="33" height="13" rx="6.5" fill="#0284C7"/><text x="320" y="142" class="svg-count">1</text><text x="0" y="167" class="svg-label">Markets &amp; Business</text><rect x="145" y="156" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="156" width="33" height="13" rx="6.5" fill="#0D9488"/><text x="320" y="167" class="svg-count">1</text><text x="0" y="192" class="svg-label">Workplace &amp; Careers</text><rect x="145" y="181" width="165" height="13" rx="6.5" class="svg-track"/><rect x="145" y="181" width="33" height="13" rx="6.5" fill="#0A66C2"/><text x="320" y="192" class="svg-count">1</text></svg>
+    </div>
+  </section>
+
+  <div class="section-title platforms-break">Platform-by-Platform India Briefings</div>
+  <div class="toolbar no-print">
+    <input type="search" class="search-input" id="searchInput" placeholder="Filter trends, creators, hashtags, or topics..."/>
+    <div class="filter-pills" id="catFilters">
+      <button type="button" class="filter-btn active" data-filter-cat="ALL">All Categories</button>
+      <button type="button" class="filter-btn" data-filter-cat="Entertainment">Entertainment <span>5</span></button><button type="button" class="filter-btn" data-filter-cat="Tech &amp; AI">Tech &amp; AI <span>5</span></button><button type="button" class="filter-btn" data-filter-cat="Policy &amp; Civic">Policy &amp; Civic <span>4</span></button><button type="button" class="filter-btn" data-filter-cat="Lifestyle &amp; Culture">Lifestyle &amp; Culture <span>4</span></button><button type="button" class="filter-btn" data-filter-cat="Sports">Sports <span>3</span></button><button type="button" class="filter-btn" data-filter-cat="Education &amp; Exams">Education &amp; Exams <span>1</span></button><button type="button" class="filter-btn" data-filter-cat="Markets &amp; Business">Markets &amp; Business <span>1</span></button><button type="button" class="filter-btn" data-filter-cat="Workplace &amp; Careers">Workplace &amp; Careers <span>1</span></button>
+    </div>
+  </div>
+
+  <section class="bento-grid" id="bentoGrid"><article class="plat-card" data-platform="x" data-confidence="high" data-cats="Entertainment,Sports,Tech &amp; AI" style="--brand:#0F172A;--brand-soft:#F1F5F9">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#0F172A;flex-shrink:0" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>X (Twitter)</h3></div>    <span class="conf-badge conf-high"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar on"></span><span>High Signal</span></span>  </header>    <ol class="trend-list"><li class="trend-item" data-cat="Entertainment">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">Avengers: Doomsday &amp; Holiday Box Office Clash</span>    <span class="cat-pill" style="--cat-color:#DB2777">Entertainment</span>  </div>  <p class="trend-summary">Advance booking estimates crossing major milestones in India spark comparisons with Ramayana and Dune 3.</p>  <div class="trend-meta"><span class="tag-pill">AvengersDoomsday</span><span class="tag-pill">Ramayana</span><span class="tag-pill">BoxOffice</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL6LOnTpmz7FM1fOEpRLa2G0iXJWfPpDNDw9GNc8TBnVk9UAK6m8OhFzzZC91fYwGJ-S-LZImToVHrW-9fhIq3I8BKCnev91PncToyOrCleBClqDScsGxyJl0=" target="_blank" rel="noopener noreferrer">Business Today ↗</a></div></li><li class="trend-item" data-cat="Tech &amp; AI">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">Google &quot;Year in Search 2026&quot; &amp; Vandalur Tiger AI Memes</span>    <span class="cat-pill" style="--cat-color:#2563EB">Tech &amp; AI</span>  </div>  <p class="trend-summary">Google&#x27;s 2026 search list fuels Gold/Silver and meme threads alongside AI stunts around Tamil Nadu&#x27;s escaped tiger (&quot;GFD-22&quot;).</p>  <div class="trend-meta"><span class="tag-pill">YearInSearch2026</span><span class="tag-pill">VandalurTiger</span><span class="tag-pill">AIMemes</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGdE8AWuRhSJEllzoGcqgmasMK26sIQxhlGaSeWGDwcV7ccD2i-mar9g0pO94ruEJFB0kkzxvr8nu97SC2aOZwcDf7SBn7a-_RoY7jYZAr8o97ogK9xIwtzGECx-6SyLZyEVIKjZc05u4EqktWSAE1YVaK9j65Rt8hDdKyTdor2jR8HxIvnhJyRMUbzdlTCm5JN7H9T9YWmxL9-W9W8dLKp4Ax-BcgG9p6Qt_zxr5O__osKGLZE7ybDxtfTb2qZy8O8oh3bZTsz-_eOyE0V85piotPSOqdSI5ZsN671cDYNK5FPSH8Pw==" target="_blank" rel="noopener noreferrer">Jagran Josh ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkuIBL86B8Cwd3aEKKqZhhk74AKv6fl_EeFbX0QK1Dyu2NqtaUK4QsTsOWRWDKEsDYw0a0XZq2CVQgozQyPCXfwfw4HRKc8F0dW0wVehzQ-1i5XGa2hnNOMz7zqqlr1TrMrXhfkiYRthPi2uI3nGEzBXXo4fKamKgqA0Luozn4Nx7Zbkzk0NAP0kTTXgpFeQ0ilMR_dEyIkpu70LyNGMW9VZU9-yHb7YBO6QVYyLOtqX0I" target="_blank" rel="noopener noreferrer">The Hindu ↗</a></div></li><li class="trend-item" data-cat="Sports">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">Cricket #AUSvNZ &amp; Retail Stock Radar</span>    <span class="cat-pill" style="--cat-color:#16A34A">Sports</span>  </div>  <p class="trend-summary">Match chatter around Travis Head and Matt Henry runs alongside fin-X tags (#MomentumStockInFocus, Adani Power) and Mahindra EV buzz.</p>  <div class="trend-meta"><span class="tag-pill">#AUSvNZ</span><span class="tag-pill">#StockOnRadar</span><span class="tag-pill">MahindraEV</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzZhdhATWbiH7JPhdhQS3R1RFCLqzdRXzltQNefPspJYnbbUtv1Dtt280W97SZUZH2lc-0o3PDmPWRqwvevb10ipGJilowVMzXSJgU_UdEhKHR4-cFKw==" target="_blank" rel="noopener noreferrer">iamrohit.in ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXTY69HIEtTkCno-EBtu9yBFN_ZJAF_uso0H8xtpL217Q83PeVjOYqG3ItiET32afv2OKMrXqz4Mgpz4LP_lGnx392sXXMGFAvTzkMWotFSN_YBwtbOH17rjwr0N-nYkrzFMGWtw==" target="_blank" rel="noopener noreferrer">TwitterAPI.io ↗</a></div></li></ol></article><article class="plat-card" data-platform="youtube" data-confidence="high" data-cats="Entertainment,Sports" style="--brand:#DC2626;--brand-soft:#FEF2F2">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#DC2626;flex-shrink:0" aria-hidden="true"><rect x="2" y="4" width="14" height="10" rx="3" fill="none" stroke="currentColor" stroke-width="1.7"/><polygon points="8,6.8 12,9 8,11.2" fill="currentColor"/></svg><h3>YouTube</h3></div>    <span class="conf-badge conf-high"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar on"></span><span>High Signal</span></span>  </header>    <ol class="trend-list"><li class="trend-item" data-cat="Entertainment">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">&quot;The Great Indian Watch-Along&quot; &amp; Breakout Creators</span>    <span class="cat-pill" style="--cat-color:#DB2777">Entertainment</span>  </div>  <p class="trend-summary">MrBeast (Hindi-dubbed) leads India growth ahead of Tech Master, Shreemani Tripathi, Loveneet Valecha, and The Roamer Amit, powered by Shorts.</p>  <div class="trend-meta"><span class="tag-pill">YouTubeShorts</span><span class="tag-pill">MrBeast</span><span class="tag-pill">TechMaster</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnE7_GR_GQBA5RHDnRGCTSP5UumR_bBl5VO33_wNLH-8irgEYrh0EcReM0F_qdZM8i4pNPEZN-V4gXK0oZfX0zz-86RaTR7Br5LS-_vKcGHR8zCQ-Iwbx0JBMTDrrcRVGif2SEbcqcoDo1bW2CVgS2mkWm1AsdgQ3Tz4FtBrbVftG63oL8JdszkVIFinucF5iYTJtafCw=" target="_blank" rel="noopener noreferrer">Inshorts ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE-2LdLwTKnKid8rdEkkKvo5iYzP21dnmc8fD99TtqCHeEV67QidBrXtwenvpvmnGeqnuS7KthY0o0IDgeaPhL0EjC7qZ7PVfchF_pRFgLAEg7lrl3IHED6R6H58RKdco18DLM17XtlfBoQFkYiyEB3Y4I9fa4zxl_PByPXmD6ONV8" target="_blank" rel="noopener noreferrer">TheLivingDraft ↗</a></div></li><li class="trend-item" data-cat="Entertainment">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">Multilingual Chartbusters: &quot;Shararat&quot;, &quot;Bairan&quot; &amp; &quot;Kalyani&quot;</span>    <span class="cat-pill" style="--cat-color:#DB2777">Entertainment</span>  </div>  <p class="trend-summary">Shashwat Sachdev&#x27;s Dhurandhar tracks top music charts alongside Haryanvi hit &quot;Bairan&quot;, Shorts hit &quot;Dil Lagana Mana Tha&quot;, and Malayalam &quot;Kalyani (Remix)&quot;.</p>  <div class="trend-meta"><span class="tag-pill">Shararat</span><span class="tag-pill">Bairan</span><span class="tag-pill">Dhurandhar</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8nK6hHINzzqEJJ56Gvyp4oJdHfzcC0LPapLj0OnIYPd9FizKvq46k8za_Vt_5mrg7-aWwP_SnZm62Jm-_LsMRYOwF8UfAG48xb7iV8GPteIkYMdQ9IsPdlXJApn6YgrDTww8W_Jc4V9L2JAGJ9WISBfA=" target="_blank" rel="noopener noreferrer">Discography.in ↗</a></div></li><li class="trend-item" data-cat="Sports">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">GTA VI Breakdowns &amp; Cricket/FIFA Watch-Alongs</span>    <span class="cat-pill" style="--cat-color:#16A34A">Sports</span>  </div>  <p class="trend-summary">GTA VI lore videos, IPL/T20 World Cup/FIFA reaction streams, and Ramayana / Dhurandhar: The Revenge trailers dominate long-form watch time.</p>  <div class="trend-meta"><span class="tag-pill">GTAVI</span><span class="tag-pill">CricketWatchAlong</span><span class="tag-pill">Trailers</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQw1ySwTbLE80xAyUMM048fvOPxjjYeNtYhKFxAuR_gjDHUYMlWOrz6vjBXbEMB6lZrQ7MkSxk2qS2V5Ro-LQqyei_lbjV0Au9pvoKa_x5ilnUXrvK_gDDhvWzfJlZB0tP5fFtdfyqF_b_vPhT9t4RPnbGoEASrXbm6hj5DKzia0zTkHVHEE_XmaNnufG6iQ5qsWk2Ed3MAVRg53Uivxt1oSkz6nnqD4CDaglqx190lQ==" target="_blank" rel="noopener noreferrer">Mashable India ↗</a></div></li></ol></article><article class="plat-card" data-platform="public_app" data-confidence="medium" data-cats="Lifestyle &amp; Culture,Policy &amp; Civic" style="--brand:#EA580C;--brand-soft:#FFF7ED">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#EA580C;flex-shrink:0" aria-hidden="true"><circle cx="9" cy="7.5" r="3" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 14.5c1-2.2 8-2.2 9 0" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><h3>Public App</h3></div>    <span class="conf-badge conf-med"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar "></span><span>Medium Signal</span></span>  </header>  <div class="conf-note">Based on regional hyperlocal news &amp; viral video reporting</div>  <ol class="trend-list"><li class="trend-item" data-cat="Policy &amp; Civic">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">Winter Weather, Civic &amp; Agricultural Citizen Clips</span>    <span class="cat-pill" style="--cat-color:#EA580C">Policy &amp; Civic</span>  </div>  <p class="trend-summary">Citizen-journalist short clips covering cold-wave shifts, municipal updates, and local mandi/agri news drive high hyperlocal shares in Tier-2/3 towns.</p>  <div class="trend-meta"><span class="tag-pill">Hyperlocal</span><span class="tag-pill">CivicNews</span><span class="tag-pill">WinterAlert</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG9_oY6U3NF1zPEZ3DdC-eJ-b0Pckx-4ct0p5pj3BK_8ZRjAdTpmX4aNx_BDoUcuaGmhKBJSzuVa_GbJHNms67NZaasSijcQINqYEPnU9w8rDlfjA1qMPp2XVE_mEW84g=" target="_blank" rel="noopener noreferrer">DesiApp ↗</a></div></li><li class="trend-item" data-cat="Lifestyle &amp; Culture">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">Morena 14-Year-Old Dhol Prodigy (Shadab Khan)</span>    <span class="cat-pill" style="--cat-color:#9333EA">Lifestyle &amp; Culture</span>  </div>  <p class="trend-summary">Clip of young Shadab Khan playing his pink dhol to &quot;Sajan Mere Satrangiya&quot; crossed tens of millions of views across regional feeds.</p>  <div class="trend-meta"><span class="tag-pill">Morena</span><span class="tag-pill">ViralTalent</span><span class="tag-pill">Grassroots</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT30U-mOko9uK7Z-tFJJ1bNmjLeo7JJkWnaWFRklTisSVyl99quMQaXpxotF6bhjivEvHNp8YIDCkb2SIKtzSCV4Y5IiOQbLK4oIxbixtiPZOevSI399gScjFCIiGQhVqSO1bFF4CoRRezEttOII3iDu-TxGzOz2GE7jhq98P6Py1kqd6fez_3tuS8sXZA-_c2B9FbOfNarcLlFg==" target="_blank" rel="noopener noreferrer">ThePrint ↗</a></div></li><li class="trend-item" data-cat="Policy &amp; Civic">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">Kekri Class 1 Monitor Election Viral Debate</span>    <span class="cat-pill" style="--cat-color:#EA580C">Policy &amp; Civic</span>  </div>  <p class="trend-summary">Rajasthan classroom monitor election clip featuring snacks and erasers sparked nationwide commentary across local feeds.</p>  <div class="trend-meta"><span class="tag-pill">Rajasthan</span><span class="tag-pill">ViralClip</span><span class="tag-pill">Debate</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVI7Sjk47c1Jrf8R8RtQAJxS1qe_OvOPXudm7GzIpPjZ_KDMedup1_xr46sShZCl75TbJn9UP_H8wuTMg0FJbEMAUfa0NGTc8hk3oZK_lf5dymFN_k6_Py0MRBjfoL5r6dX6xHV_tdkl2A10tp5yQE7YIHWNiphElqDOQVZSgwdLQ03TXzy4KMIPMrKMCBOYn6iEFKZIfcdlJS5ehP1udooOCx0-r1QI8wgyy4YdqFFSzGhAHvJsEMf2MBAPrfslNTK9zJ42yfrWaY" target="_blank" rel="noopener noreferrer">Indian Express ↗</a></div></li></ol></article><article class="plat-card" data-platform="sharechat" data-confidence="medium" data-cats="Entertainment,Lifestyle &amp; Culture,Sports" style="--brand:#D97706;--brand-soft:#FFFBEB">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#D97706;flex-shrink:0" aria-hidden="true"><circle cx="9" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M6.5 9.5c1.5 1.5 3.5 1.5 5 0M7 7h.01M11 7h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><h3>ShareChat</h3></div>    <span class="conf-badge conf-med"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar "></span><span>Medium Signal</span></span>  </header>  <div class="conf-note">Based on ShareChat Trends &amp; Tropes Report + regional coverage</div>  <ol class="trend-list"><li class="trend-item" data-cat="Entertainment">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">Action, Fantasy &amp; &quot;Underdog&quot; Micro-Dramas</span>    <span class="cat-pill" style="--cat-color:#DB2777">Entertainment</span>  </div>  <p class="trend-summary">Vertical bite-sized action, fantasy, and underdog-rise episodes have overtaken traditional couple/family dramas across Bharat audiences.</p>  <div class="trend-meta"><span class="tag-pill">MicroDramas</span><span class="tag-pill">TrendsAndTropes</span><span class="tag-pill">Bharat</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4YbWqP4s2FgsXD9fQafIcAv4xYkhypuoeTvKMw3_r6knaxJFQhIgpLp4feqpsq9oFX-9vYkzX9G4sinIGXxf-qT7f0axpIzFhrHlnK3cDSMLRay6nD7jvzo3l7XruT27nxR4u-wanQjdm7dAzhEpP70rbWSHIxUxZzBTrXFNTAfbSotfMP8BdeUesS_nQqSh-Zkv9hvibjKzdCU_KLHyY7S0=" target="_blank" rel="noopener noreferrer">afaqs! ↗</a></div></li><li class="trend-item" data-cat="Sports">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">Neymar Jr.&#x27;s Jamnagar Vantara Puja Clips</span>    <span class="cat-pill" style="--cat-color:#16A34A">Sports</span>  </div>  <p class="trend-summary">Viral video clips of Neymar Jr. performing aarti and chanting &quot;Har Har Mahadev&quot; at Vantara are driving heavy regional reshares.</p>  <div class="trend-meta"><span class="tag-pill">NeymarJr</span><span class="tag-pill">Vantara</span><span class="tag-pill">ViralReels</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHea3i806Ld-F8SkzYqEiNA0Qkmujh0ptc7LH7MMNNH5-Dac6tsFBtg2y7Pp4Qn260VJS1SnNSoYd39XQyeplXjJSvgnP4afcWNVLqsewzOlWfcZOWpLvKwvCMQfUF2emVzGGwpMryfrigYbf8CCSJuOKxK6XgWObYdNy8h6APMYinYRv5WUE47uX55WmlG0kiBtDX1AFUqx0-0q6msHLfxCbIF_xldXFcutMI8VxSQwKD_ify3yadXVC1Bpor9BkfXSTFdlkahQJfDyyvPg0Bp5ny_SevHsh1XYYk=" target="_blank" rel="noopener noreferrer">Mint ↗</a></div></li><li class="trend-item" data-cat="Lifestyle &amp; Culture">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">&quot;Magic Share&quot; Templates &amp; Live Rasi Palan Chatrooms</span>    <span class="cat-pill" style="--cat-color:#9333EA">Lifestyle &amp; Culture</span>  </div>  <p class="trend-summary">Personalized face/name greeting templates for WhatsApp status exports alongside live regional astrology and AI story rooms remain sticky.</p>  <div class="trend-meta"><span class="tag-pill">MagicShare</span><span class="tag-pill">RasiPalan</span><span class="tag-pill">Chatrooms</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSP-VmS_t6aGj0Ptq_VrJn0e6I0jxVeDeHybmL176S_29T-wmmYcyaUB53Kvu1X0kJsNyp9eqHpBgZDqD6rIByPsT-CuCghspVJrYgNULVwFyOdlAu6UDKpnPZR7uk-dwVcaep_BqXilu2ITDo0IQO6cjBhUTxgNpzpr5C13OrudDKKx1kOI8_I3vYV0B4xzqwcV9N" target="_blank" rel="noopener noreferrer">ShareChat Coverage ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk4gMcUk6tPzhgTUcbRvi1XvX69fVcaFiI3iBUkEUMvxDSXNzYnRByWpYH7K1csu2ev00Sqm-tMBgcOxcemDKkP7DiWduwm0w_6Jp8H_ZIYm3-7KPOCASOptS0jD-vyqanL1xAmLw7a_rdEvKLxTtlrC3o6a5NJqffbEVriz1bRUny-glREVewp6252EDPutLuADmYa67xUQphtONghoLyEr9yL6z6J_EQcJU=" target="_blank" rel="noopener noreferrer">BuzzInContent ↗</a></div></li></ol></article><article class="plat-card" data-platform="telegram" data-confidence="high" data-cats="Education &amp; Exams,Policy &amp; Civic,Tech &amp; AI" style="--brand:#0284C7;--brand-soft:#F0F9FF">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#0284C7;flex-shrink:0" aria-hidden="true"><path d="M15 3.5L2.5 8.5l4.2 1.5 1.6 4.5 2.4-2.8 3.6 2.5L15 3.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><h3>Telegram</h3></div>    <span class="conf-badge conf-high"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar on"></span><span>High Signal</span></span>  </header>    <ol class="trend-list"><li class="trend-item" data-cat="Education &amp; Exams">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">Competitive Exam &amp; Current Affairs Hubs</span>    <span class="cat-pill" style="--cat-color:#0284C7">Education &amp; Exams</span>  </div>  <p class="trend-summary">CLAT, UPPSC PCS Prelims, IBPS/SBI, railway, and UPSC channels (Vision IAS, Drishti IAS, Utkarsh Classes, IndianExpress UPSC Hub) lead daily traffic.</p>  <div class="trend-meta"><span class="tag-pill">UPSC</span><span class="tag-pill">CLAT</span><span class="tag-pill">UPPSC</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfReiAN33ufu3DJKs9EuOx_ZpMSQ6b6qDnLHwuojnKCPm3k9_w7X3-kPuL3xO-CW21buhWF9J2VeFSqLgFZwSjqMW2bKYDnqnLe513S2spKyMdGPVNwZg4UCpH99_i-wPWuJ3ExcrENKbPUMms0Ssg8i7ofFc4am-SG2gprn2gU9sCwB2tDxuvcUluMxKbvIlKOpC5WQrlPDDTkz7buDTCPdlE3wnEMPFe3e7Nosl1wPC7uLKF_lTM25gO2LatGK85UjxZ6PC0F9Q4VxR1OWL5K2YLRM3230v0ouJRqXdYaJ02YsCXllrx" target="_blank" rel="noopener noreferrer">Times of India ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeqhHjnjcbqhLbssM6AFowRpAnos1Ors2_AVTfcRV-k7CZOvBzzqf2N43sHKsDI36RqxmS8_GZGv5csNFcFFnZpsNnWqfybMWOXdVEBSHwFOkMA-uv242GuFHsQsh2kSq8DHv-Xh2z7DzB1hBxqhGzTEtUFB0M2MeCfGKCoQkc2UaJRnlo0VsbKdf2HZxLKEVRkhYN5lWBxK4GmFrJhFbvEHyR8fMjBsJvXEVIym61Vq1rd74qg5qZn83pcw==" target="_blank" rel="noopener noreferrer">Indian Express ↗</a></div></li><li class="trend-item" data-cat="Tech &amp; AI">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">Coding, AI &amp; E-Commerce &quot;Loot Deals&quot; Channels</span>    <span class="cat-pill" style="--cat-color:#2563EB">Tech &amp; AI</span>  </div>  <p class="trend-summary">Student developer communities (PythonHub, Data Science by ODS.ai) and affiliate deal channels (ExtraPe, PaisaWapas, Offerzone) see strong daily volume.</p>  <div class="trend-meta"><span class="tag-pill">PythonHub</span><span class="tag-pill">LootDeals</span><span class="tag-pill">OTT</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7zcFAb3q1J0IIjurixVARTOzgqjqwdURkjjNVHNSpcNdbRk4xy2eG6gp9KxhLPKoefnuFATLDqWDJF6wqgcnqNtC47F-DIhKFuZjmMA70o9P_pwagc8e-grpL4I_JmuRCXjVe1C0y0Jo=" target="_blank" rel="noopener noreferrer">ExtraPe ↗</a></div></li><li class="trend-item" data-cat="Policy &amp; Civic">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">DoT SIM-Binding Policy Discussions</span>    <span class="cat-pill" style="--cat-color:#EA580C">Policy &amp; Civic</span>  </div>  <p class="trend-summary">Indian tech and news channels are tracking the Dec 31, 2026 SIM-binding rule deadline impacting Telegram, WhatsApp, and Signal.</p>  <div class="trend-meta"><span class="tag-pill">SIMBinding</span><span class="tag-pill">DoT</span><span class="tag-pill">MessagingPolicy</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjWa34zIBnwGf6phO6ujY7Xgispn02oorNGLt5qYH8eyjS89aGAWCq-pFv24UIpe9W95s7ul5rave4FuV0bRXHk8jLGJeNrnvtfPrKHBibvnNrKeqinyXo_Q96Lxu9iRUt7FM9pEwZ-TouqbNyIA==" target="_blank" rel="noopener noreferrer">Larwell ↗</a></div></li></ol></article><article class="plat-card" data-platform="facebook" data-confidence="high" data-cats="Entertainment,Lifestyle &amp; Culture,Tech &amp; AI" style="--brand:#2563EB;--brand-soft:#EFF6FF">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#2563EB;flex-shrink:0" aria-hidden="true"><path d="M10.5 15V9.5h2l.4-2.3h-2.4V5.8c0-.7.3-1.1 1.2-1.1h1.3V2.7c-.2 0-1-.1-1.8-.1-1.9 0-3.1 1.1-3.1 3.2v1.4H6v2.3h2.1V15h2.4z" fill="currentColor"/></svg><h3>Facebook</h3></div>    <span class="conf-badge conf-high"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar on"></span><span>High Signal</span></span>  </header>    <ol class="trend-list"><li class="trend-item" data-cat="Lifestyle &amp; Culture">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">The &quot;Maxxing&quot; Lifestyle &amp; Wellness Craze</span>    <span class="cat-pill" style="--cat-color:#9333EA">Lifestyle &amp; Culture</span>  </div>  <p class="trend-summary">Indian feeds debate sleepmaxxing, moneymaxxing, proteinmaxxing, and travelmaxxing alongside doctor warnings over productivity burnout.</p>  <div class="trend-meta"><span class="tag-pill">Maxxing</span><span class="tag-pill">Wellness</span><span class="tag-pill">IndianYouth</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqAlSief4sv41FWlmF7LFU8SK3AwvnmJfsPsXwZGut7vcRaqrOvGFUA6ZC9itYKHb1688BbU4_s-FvA5upzksKYf0hBU2GfZdRqfvMvzo9qqAffXPaGF9atywnsX7W9TGFtT1lxReJxfW3eDRcu5yZI2DqDn7_UkUknHRVkXbCusbhRZTbaqb5jw5WtJN0qQKh7Tusk9cyRuD-5orDirKLMi6ilsGOog==" target="_blank" rel="noopener noreferrer">Indian Express ↗</a></div></li><li class="trend-item" data-cat="Entertainment">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">&quot;2026 Wrapped&quot; Carousels &amp; Neymar Jr. Reels</span>    <span class="cat-pill" style="--cat-color:#DB2777">Entertainment</span>  </div>  <p class="trend-summary">Year-end visual recap carousels and Neymar Jr.&#x27;s Vantara Puja clips drive widespread community and family shares.</p>  <div class="trend-meta"><span class="tag-pill">2026Wrapped</span><span class="tag-pill">NeymarJr</span><span class="tag-pill">Community</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDOnjHL3ycNGmvUyNbtPj9IWGNBG3jeThyNkQ_Y8tZH360cN6SGDFSwRMXMtJgFlVy_c9KaM_C1EVvGR5AhelX-irKurgoBE9rL7P4OIwgoLi1eOVUpNxlBcaAkggH3DlfLHe9rdIxWa8pwb-MkZXw6ew0C0DrcB82ZSLhATxN4cJFFa5npGmw0i3v_tA1KGOXRIz7aImyGFzrUsRqBCVm0HdLGiHrKHMNkLgVh0aRIFge2C_Wn6hoviaJBmO03nunE8SBitkZkMlOyKXyDWqE_3W-APhTIw==" target="_blank" rel="noopener noreferrer">India Today ↗</a></div></li><li class="trend-item" data-cat="Tech &amp; AI">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">Original Reels &amp; Interest-Based Algorithm Shift</span>    <span class="cat-pill" style="--cat-color:#2563EB">Tech &amp; AI</span>  </div>  <p class="trend-summary">Indian creators and brands are adapting to Facebook prioritizing original short-form Reels over reposted aggregator content.</p>  <div class="trend-meta"><span class="tag-pill">ReelsAlgorithm</span><span class="tag-pill">CreatorEconomy</span><span class="tag-pill">Meta</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQvgjioF1u1qceOlDKHv7ZvLOEos8Hf4ju1NhQhV33Hj0s110tXhzeySRIlrbCELsyO9bSZhk_CUcJ9W7tzP1NoH2XxkMA0B3QKsbhSxcyiC5a9shmmPagu4Kf2X273Qppc_pkaoumaiSKhBZjt5qBQ==" target="_blank" rel="noopener noreferrer">SocialBee ↗</a></div></li></ol></article><article class="plat-card" data-platform="whatsapp" data-confidence="high" data-cats="Lifestyle &amp; Culture,Policy &amp; Civic,Tech &amp; AI" style="--brand:#16A34A;--brand-soft:#F0FDF4">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#16A34A;flex-shrink:0" aria-hidden="true"><path d="M9 2.8a6.2 6.2 0 00-5.3 9.4L3 15.2l3.1-.7A6.2 6.2 0 109 2.8z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.8 6.8c.2.9 1.5 2.5 3.4 3.4l.8-.7.9.4-.4 1c-.6.2-2-.1-3.4-1.5s-1.8-2.8-1.5-3.4l1-.4.4.9-.2.3z" fill="currentColor"/></svg><h3>WhatsApp</h3></div>    <span class="conf-badge conf-high"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar on"></span><span>High Signal</span></span>  </header>    <ol class="trend-list"><li class="trend-item" data-cat="Policy &amp; Civic">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">SIM-Binding Deadline (Dec 31, 2026 / Jan 1, 2027)</span>    <span class="cat-pill" style="--cat-color:#EA580C">Policy &amp; Civic</span>  </div>  <p class="trend-summary">Family and tech groups are flooded with forwards and explainers clarifying how DoT&#x27;s SIM-binding mandate affects WhatsApp Web and multi-device access.</p>  <div class="trend-meta"><span class="tag-pill">SIMBinding</span><span class="tag-pill">WhatsAppWeb</span><span class="tag-pill">DoT</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwfbqjHF5ig_fb3Ny8aUnZoEzziytfJVswqWSg7tHqdPgrbN7c1ub5Ko0AqQYn65e-WgKnk8v1VrVRFpSOYP-Vh4G8AjbIDmAz_airMOypcalXUnVGskwtMDnBiEaBM6WNDzZs0mVZqSCVv6NhW9VdLAk1y2Ctel-0T19bDcbyXs5dGm0y5CD1WANiLAZa1DkMXYiwKDpaSFFyGb1PefCODaenvGxVW3x4utMH3vJdIRqoU7D4vfk=" target="_blank" rel="noopener noreferrer">India Today ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHNrOq4Zmd5MtKPBDIjrHNmD0GClgQDt-m44nc0kHE6PpaphbT_yoHHtDiXgeEDKCfAYAym3F3A25fSkk8W0fHie6RIVjzs5QNHoxH2H_qeJ6BBOh-PoxSlKgBe_nKiSbsgCdGr5ZR0Msm-L1DG4y0v0DoFPOpl7NMMmvwTr6t9vKURPrXadbQV6YXAWEZBgPPEpU7AnOLM-Z2ShfqNHf8bHJwtji-Oz_8wV7FSxiZF4Dd8ilDCDBVV17yjdYjb11heofZntOMFY9wV6r04EXqnvM8a_HffHwf8S3oxgt5KBsavDkx1g==" target="_blank" rel="noopener noreferrer">Economic Times ↗</a></div></li><li class="trend-item" data-cat="Tech &amp; AI">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">Channel Post Insights &amp; In-App &quot;Scam Alert&quot; Rollout</span>    <span class="cat-pill" style="--cat-color:#2563EB">Tech &amp; AI</span>  </div>  <p class="trend-summary">Admins are testing post-level analytics (views, forwards, reactions, stars) while users discuss Meta–SEBI&#x27;s new &quot;Scam Alert&quot; safety warning.</p>  <div class="trend-meta"><span class="tag-pill">ChannelInsights</span><span class="tag-pill">ScamAlert</span><span class="tag-pill">Updates</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4LGshxs5UQ2Q8umw7cyMUMXTiXJpEzBoUiNSf0ioRXYErDJ94a8gfACZ3htDOUzyDE32UiILfnnlBxUWf_knjg0xSJlxhOUBCF5qy3DowxV-gKI2Y3tk3sydEmuRiUGF1DXUf4u1q6Nv0m5_LwcUGbHP4__7uUAr-RxdFWs9js539WOT-IG8QbLcnEGdvy-ooS8um7avBOJLp2bakzbPnPsH4gsQS2_kp7rUVKy3UyGi8bDcRL0E=" target="_blank" rel="noopener noreferrer">IndustryOdisha ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5jQBqDKtwt3AKwmco6yMRqKgNcEchs-QgFRxw6mDRbsfVyezisdscz91PWnsXxMqtK7JbUPAhiI32Xq3jMlpmqlDNmpOxoYjKdskG84wpv6aVZkoekwNWeQ==" target="_blank" rel="noopener noreferrer">Nampa ↗</a></div></li><li class="trend-item" data-cat="Lifestyle &amp; Culture">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">&quot;Year Ender 2026&quot; &amp; 2% Transaction Tax Debunk</span>    <span class="cat-pill" style="--cat-color:#9333EA">Lifestyle &amp; Culture</span>  </div>  <p class="trend-summary">2026 internet rewinds and New Year greeting humor circulate alongside PIB&#x27;s debunk of the viral &quot;2% online transaction charge&quot; rumor.</p>  <div class="trend-meta"><span class="tag-pill">YearEnder2026</span><span class="tag-pill">FactCheck</span><span class="tag-pill">Forwards</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFByRx3dbsBxkGk7jZL4lHA4olbYa61w743O6ATjjT7gQabVC2bRgeMXZWJd2mikZJ-Lijy1oBG7s1GgAFE80zyXzulw68vHUT9NY0ZBEagaYgkccAlkno-HmYNYOhos3_6rvq0TaCEWHKz1n1vWLYZZl1R4hiO2otrBN38iaxDoYZU6efGfk_5cLYRYqlxgg==" target="_blank" rel="noopener noreferrer">Social Ketchup ↗</a><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSgjMbYAe0PNIO-U6Vctb_qQLIIVKlnBq7cjlKKZ3xxtIu6Wn5MXtRLCId0OdyYvAcMDZksumTzdV_40BhCS_jixIFgyguuqfWElP2adNbJqHh_rVmk2iM8ZZqGWMN0dhGlySg9cN9MxRUmWwSkqdfEWYDYg1jFCL4AlUgZ7ZXZHa4tkFhUTU2CZc8M1aICvhT_Rh2ggQGdnj0cx8hUPPfDgA4wfD1U3L-IjC2JqB2yQzIPMOQ9JKfGgM2EpnmPwMBcd4=" target="_blank" rel="noopener noreferrer">Bharat Express ↗</a></div></li></ol></article><article class="plat-card" data-platform="linkedin" data-confidence="high" data-cats="Markets &amp; Business,Tech &amp; AI,Workplace &amp; Careers" style="--brand:#0A66C2;--brand-soft:#EFF6FF">  <header class="plat-header">    <div class="plat-id"><svg width="18" height="18" viewBox="0 0 18 18" style="color:#0A66C2;flex-shrink:0" aria-hidden="true"><rect x="2.8" y="2.8" width="12.4" height="12.4" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6 8v4.5M6 5.6v.2M8.8 12.5V8.2c0-.9.6-1.5 1.5-1.5s1.4.6 1.4 1.5v4.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><h3>LinkedIn</h3></div>    <span class="conf-badge conf-high"><span class="mbar on"></span><span class="mbar on"></span><span class="mbar on"></span><span>High Signal</span></span>  </header>    <ol class="trend-list"><li class="trend-item" data-cat="Markets &amp; Business">  <div class="trend-head">    <span class="trend-num">01</span>    <span class="trend-title">The Great AI Skilling Shift (2M Displaced vs. 4M New Roles)</span>    <span class="cat-pill" style="--cat-color:#0D9488">Markets &amp; Business</span>  </div>  <p class="trend-summary">Founders and IT professionals debate projections showing AI displacing ~2M traditional tech jobs while creating 4M roles in AI deployment and agent orchestration.</p>  <div class="trend-meta"><span class="tag-pill">AISkilling</span><span class="tag-pill">IndiaIT</span><span class="tag-pill">FutureOfWork</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx-AKoKnyuLT3qaUjt5MPQ-5sBU9HIjOq9vR92aQrVPKYMKoa_86-6PYdpvRqM-ToBQERfhhRjFlapxHwJsKuKdYALZj61MmYWBrNRjOu_z_bBqbuuwzFZUFpfNpANAAL6G58CQDVN0xkKPDnYH2JsW6Lo-Vv8sec99QcDjEuwR6Oy4iHrNfBYVVrfaq9lKJV6PD0Qvp_rKqgQ1Lp7_ekcEOhQ56_LEVzryWVfn23eg0B5jT_bKuiF-W8rff3A7cckYF8=" target="_blank" rel="noopener noreferrer">India Today ↗</a></div></li><li class="trend-item" data-cat="Tech &amp; AI">  <div class="trend-head">    <span class="trend-num">02</span>    <span class="trend-title">Voice-First Indian AI &amp; EY Techathon 7.0</span>    <span class="cat-pill" style="--cat-color:#2563EB">Tech &amp; AI</span>  </div>  <p class="trend-summary">Students and campus engineers spotlight EY Techathon 7.0 projects building voice-first AI tools across India&#x27;s diverse regional languages.</p>  <div class="trend-meta"><span class="tag-pill">EYTechathon</span><span class="tag-pill">VoiceAI</span><span class="tag-pill">IndicTech</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE8gUXPURdRdaupfaBwaeznGi5T3VjN5r4VdaWDkUe0LqEa885DuWS2lOqsn4zP5IpquGOoMubLlEOP50f-6tkbrpR88qroEuqNkF8ziJRUnmTBcQ5xQM-tUFJGtIQaLybsZvMkLHx40s5HdL_8GdoELW79bFoVSG_7BALaLDWLC6nK6fmnblrGe-e6ij0o7BZD5J-QPdXQKhaoKGr5T1W-1ie9aJyJ6KT64KK1IB_Bp0ZI-Xszmtq" target="_blank" rel="noopener noreferrer">EY ↗</a></div></li><li class="trend-item" data-cat="Workplace &amp; Careers">  <div class="trend-head">    <span class="trend-num">03</span>    <span class="trend-title">LinkedIn India&#x27;s &quot;Job Scam Stigma Gap&quot; Study</span>    <span class="cat-pill" style="--cat-color:#0A66C2">Workplace &amp; Careers</span>  </div>  <p class="trend-summary">Trending workplace study reveals 34% of Indian professionals have fallen for a job scam, with 57% staying silent despite 92% peer support.</p>  <div class="trend-meta"><span class="tag-pill">ScamStigmaGap</span><span class="tag-pill">Hiring</span><span class="tag-pill">CareerTalk</span><a class="src-chip" href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhe42_Ca0XKnHznDry_6etrhSDjB32o4eCAaO0R570xxcuJ0mOLaao2W3gYsH5DK2mU1NMZW_7Qdw1yPCfA_yn08ESuhAxSUPNc1TDzLp1rUGJu7F-XtGa_xjczz_fHUVbxCIHHVQqELRj8UKOiZ_9iB5L6qU_w8kLGcP0VVFSdfL5pNmxOMdS0fX_pKx1tqbvUtS6qHkC4ZFYvN4JfSJZEzfWoAUYfUU3kKuq-exk-Q9_M9axBYV8alH8KzkiFhabGmCe6vbOskb5hLejPEPG7HyAwTpaSVZgrcIz8kjbazPBhmzFeyG4jd-u4mtQD2yh_E4oUgA=" target="_blank" rel="noopener noreferrer">Times of India ↗</a></div></li></ol></article></section>
+</div>
+<script>
+(function() {
+  var root = document.documentElement;
+  var themeBtn = document.getElementById('themeBtn');
+  try {
+    if (localStorage.getItem('india_trends_theme') === 'dark') {
+      root.setAttribute('data-theme', 'dark');
+      themeBtn.textContent = 'Light Mode';
+    }
+  } catch (e) {}
+  themeBtn.addEventListener('click', function() {
+    var isDark = root.getAttribute('data-theme') === 'dark';
+    if (isDark) {
+      root.removeAttribute('data-theme');
+      themeBtn.textContent = 'Dark Mode';
+      try { localStorage.setItem('india_trends_theme', 'light'); } catch (e) {}
+    } else {
+      root.setAttribute('data-theme', 'dark');
+      themeBtn.textContent = 'Light Mode';
+      try { localStorage.setItem('india_trends_theme', 'dark'); } catch (e) {}
+    }
+  });
+
+  var activeCat = 'ALL';
+  var searchEl = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.plat-card'));
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+
+  function applyFilters() {
+    var q = (searchEl.value || '').trim().toLowerCase();
+    cards.forEach(function(card) {
+      var items = Array.prototype.slice.call(card.querySelectorAll('.trend-item'));
+      var visibleMatches = 0;
+      items.forEach(function(item) {
+        var cat = item.getAttribute('data-cat') || '';
+        var text = (item.textContent || '').toLowerCase();
+        var catOk = activeCat === 'ALL' || cat === activeCat;
+        var qOk = !q || text.indexOf(q) !== -1 || card.textContent.toLowerCase().indexOf(q) !== -1;
+        if (catOk && qOk) {
+          item.classList.remove('dimmed');
+          visibleMatches += 1;
+        } else {
+          item.classList.add('dimmed');
+        }
+      });
+      card.classList.toggle('hidden', visibleMatches === 0);
+    });
+  }
+
+  buttons.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      buttons.forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-filter-cat') || 'ALL';
+      applyFilters();
+    });
+  });
+  searchEl.addEventListener('input', applyFilters);
+})();
+</script>
+</body>
+</html>

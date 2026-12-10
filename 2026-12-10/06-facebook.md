@@ -1,0 +1,14 @@
+# Facebook India — Daily Trend Report
+**Date:** 2026-12-10 (IST / Asia/Kolkata)  
+**Signal Confidence:** Medium *(Sourced via public viral-video coverage and Indian fact-check reporting)*  
+
+## Top India Trends (Past 24–48 Hours)
+
+1. **CEAT Awards Cricket Banter & Vaibhav Sooryavanshi Clip:**  
+   Short-video Reels from the CEAT Cricket Rating Awards in Mumbai went viral across Indian cricket pages—highlighted by Rohit Sharma jokingly telling Yashasvi Jaiswal *"Bhai, pair andar kar le"* ([NDTV](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_-ioPXWH34Ltbxi8PvIV3qtw1Gq1hyGvMT2DgERnhOHf5-shLj__78uamJ3wJxXrUj05fRSqdJAa3xjYodieUTMnptf86Iya4wK9pbbgl_cgqZM80fndJmbD0FUBHdw_OxW1lSCktVjX2ZbZO_2aK5xyo3SHfJedyDfKV35BNNmW2YrKZOt5_oAAOIN7s7FIwvQ5vehSm2eDXx6wZdCB_GncCMfDaytNbJLe4ZuS1ju0AINA=)) and 15-year-old Vaibhav Sooryavanshi stepping in when a security guard accidentally pushed his father Sanjeev ([CREX](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4ncgrwAeh0dr13nOxS5K2jCfXZ2kiDdqPiokP85YoHYeIrvXde_wskmOH5O1EBxu9dKGbhbvHFz-KR4upWaepsZJYD_9W1aKhQtmj7xBP2x1xVZLbyPnZJba8Dl7CrFcnga-uKG0hn37S7oSVQApsUdaWx9Sw3x0Q_KRaT-s8i5-xcCONbkhPS2iEhRRVdKuUxBrecJY6s59fieQEPNbCzbpDPf1xg90f5Oz4GJQoI4-OAH8hK7H0)).
+
+2. **Sreevidya Mullachery's *"Kuzhimandhi De-addiction Centre"* Comedy Reel:**  
+   Malayalam actress Sreevidya Mullachery's humorous Facebook reel poking fun at her husband's obsession with *Kuzhimandhi* (Mandhi)—joking about opening a *"Kuzhimandhi De-addiction Centre"*—spread rapidly across South Indian entertainment and food pages ([Kvartha](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDsHbDt5XEuJ5K5UVRJeVjnoFK6EbMcNMP7plp5uZZWzx3nGiV__mNdMQNN0CfF50MIjNtGF3i3Wj4Rt-wrCwL0MFMHGvyLfOcf8bYgLLbuu9Ynv-nTiuvmmROljesvca81aNrun4U_l_DeZ0aLxlSVqeD8poIsaUy5yAbJZw1B1D6r2JmNoCqsHCRyLal24r5klLIlic=)).
+
+3. **Creator Debates & Scripted Bihar Clips Debunked:**  
+   Digital creator Khyati Shree's video introducing her newborn while breastfeeding triggered sharp online debate ([The CSR Journal](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ2R7lTPEDypu4o-AM10u6a_WMG__gJ3wLt2YrLxJ0dF_pwl_akHWufxxKycdIQE6yMzA-uuQnVwjyL4vZVRi0ohluUlZzgGAwZVhFXEzzhi-bE3zT1Uhsb3-dIw9D3wQnnrWWAPipw_85vHvaNTsLuvXqxCczlPK1I3tdbXVXNXeOf2sBSuPOuJG7gRjCjOhU4nmYFDSX57HbiQiyocNqJj3m_bz8QzXNo3uBwgZ2RT1HHSiGtWJInDbMzsM=)), while Alt News debunked viral Bihar clips (including a supposed used-condom collection video) as scripted creator dramas passed off as real news ([Alt News](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8-zBUSaiBXcB4yZP4lXb5_8freMsXtRtvUVSbXo3zeS3Tpl0rfUeSZsB-4njSmcVSRQ9WZAtiw0y2Oc2yAYv1YJcTURFOJ57cnQEwNckzPYwZC13CiXCX3Ji4H_mOFX7ySgHccztsXYi-GUYiOY9Ww6Yj_WybMkeoukmIH8S5JJPXrheF9ykS1zonj_ivVZmKBFvN9Lk4ce6Zf_UVdtGrswm1iQ==)).
