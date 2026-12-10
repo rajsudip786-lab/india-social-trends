@@ -2,6 +2,9 @@
 
 Automated daily India social-media and music trend intelligence portal covering **10 platforms**: X, YouTube, Public App, ShareChat, Telegram, Facebook, WhatsApp, LinkedIn, **Spotify India (Top 10)**, and **Instagram India (Trending Reels Songs)**.
 
+- **Live Website (Vercel):** https://india-social-trends.vercel.app
+- **GitHub Repository:** https://github.com/rajsudip786-lab/india-social-trends
+
 ## Schedule & Auto-Publish Flow
 - **Automation Name:** India Daily Social Media Trend Reports
 - **Frequency:** Daily at 8:00 AM IST (`Asia/Kolkata`)
