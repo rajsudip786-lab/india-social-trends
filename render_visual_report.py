@@ -1,4 +1,4 @@
-"""Generate interactive HTML dashboard, A4 PDF, and archive web portal from daily India trend JSON."""
+"""Generate interactive HTML dashboard, A4 PDF, and NCEMU/I4C archive web portal from daily India trend JSON."""
 
 from __future__ import annotations
 
@@ -19,6 +19,13 @@ EDGE_CANDIDATES = (
 )
 
 DATE_DIR_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+STOP_WORDS = {
+    "india", "indian", "viral", "today", "trend", "trends", "trending", "video",
+    "videos", "clips", "clip", "news", "daily", "report", "social", "media",
+    "reels", "reel", "audio", "songs", "song", "2026", "2027", "amid", "after",
+    "over", "with", "from", "into", "around", "against", "under", "about",
+    "more", "most", "top", "new", "major", "high", "updates", "update",
+}
 
 PLATFORM_META: dict[str, dict[str, str]] = {
     "x": {"name": "X (Twitter)", "short": "X", "color": "#0F172A", "soft": "#F1F5F9"},
@@ -57,6 +64,76 @@ def safe_url(url: str) -> str:
     if cleaned.startswith(("https://", "http://")):
         return esc(cleaned)
     return "#"
+
+
+def extract_keywords(data: dict[str, Any]) -> list[str]:
+    """Extract normalized descriptive tokens and tags from a day's dataset."""
+    tokens: list[str] = []
+    for p in data.get("platforms", []):
+        for t in p.get("trends", []):
+            for tg in t.get("tags", []):
+                clean_tg = re.sub(r"[^a-zA-Z0-9]+", "", str(tg)).lower()
+                if len(clean_tg) >= 3 and clean_tg not in STOP_WORDS:
+                    tokens.append(str(tg).lstrip("#"))
+            for word in re.findall(r"[A-Za-z0-9]{4,}", t.get("title", "")):
+                lw = word.lower()
+                if lw not in STOP_WORDS:
+                    tokens.append(word)
+    return tokens
+
+
+def compute_day_delta(data: dict[str, Any], prev_data: dict[str, Any] | None) -> dict[str, Any] | None:
+    """Compute factual day-over-day comparison metrics against the prior archived day."""
+    if not prev_data:
+        return None
+    curr_plats = [p.get("key", "") for p in data.get("platforms", [])]
+    prev_plats = {p.get("key", "") for p in prev_data.get("platforms", [])}
+    new_plats = [
+        PLATFORM_META.get(k, {}).get("name", k)
+        for k in curr_plats
+        if k and k not in prev_plats
+    ]
+    curr_count = sum(len(p.get("trends", [])) for p in data.get("platforms", []))
+    prev_count = sum(len(p.get("trends", [])) for p in prev_data.get("platforms", []))
+
+    curr_kw = extract_keywords(data)
+    prev_kw_lower = {k.lower() for k in extract_keywords(prev_data)}
+    shared_seen: set[str] = set()
+    shared_themes: list[str] = []
+    for kw in curr_kw:
+        lk = kw.lower()
+        if lk in prev_kw_lower and lk not in shared_seen:
+            shared_seen.add(lk)
+            shared_themes.append(kw)
+        if len(shared_themes) >= 5:
+            break
+
+    return {
+        "prev_date": prev_data.get("date", ""),
+        "new_platforms": new_plats,
+        "trend_diff": curr_count - prev_count,
+        "shared_keywords": shared_themes,
+    }
+
+
+def load_previous_day_data(root_dir: Path, current_date: str) -> dict[str, Any] | None:
+    """Find and load the immediately preceding archived date's trends.json."""
+    if not DATE_DIR_RE.match(current_date):
+        return None
+    candidates = sorted(
+        (
+            child.name
+            for child in root_dir.iterdir()
+            if child.is_dir() and DATE_DIR_RE.match(child.name) and child.name < current_date and (child / "trends.json").exists()
+        ),
+        reverse=True,
+    )
+    if not candidates:
+        return None
+    try:
+        return json.loads((root_dir / candidates[0] / "trends.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return None
 
 
 def platform_icon_svg(key: str, color: str) -> str:
@@ -149,6 +226,26 @@ def confidence_badge(level: str) -> str:
     return f'<span class="conf-badge {cls}">{meter}<span>{esc(label)}</span></span>'
 
 
+def parse_move_badge(track: dict[str, Any]) -> str:
+    """Extract rank movement pill (+N, -N, =, NEW) from track metadata."""
+    raw_move = str(track.get("move", "")).strip()
+    if not raw_move:
+        m = re.search(r"Move:\s*([^\s·]+)", str(track.get("note", "")))
+        raw_move = m.group(1) if m else ""
+    if not raw_move:
+        return ""
+    upper = raw_move.upper()
+    if upper == "NEW":
+        return '<span class="move-pill move-new">NEW</span>'
+    if raw_move.startswith("+"):
+        return f'<span class="move-pill move-up">▲ {esc(raw_move)}</span>'
+    if raw_move.startswith("-"):
+        return f'<span class="move-pill move-dn">▼ {esc(raw_move)}</span>'
+    if raw_move == "=":
+        return '<span class="move-pill move-eq">=</span>'
+    return f'<span class="move-pill move-eq">{esc(raw_move)}</span>'
+
+
 def render_music_list(
     title: str,
     badge_text: str,
@@ -165,6 +262,7 @@ def render_music_list(
         artist = track.get("artist", "")
         note = track.get("note") or track.get("vibe") or ""
         url = track.get("url", "")
+        move_html = parse_move_badge(track)
         link_html = (
             f'<a class="src-chip" href="{safe_url(url)}" target="_blank" rel="noopener noreferrer">Chart ↗</a>'
             if url
@@ -174,6 +272,7 @@ def render_music_list(
         rows.append(
             f'<li class="track-row">'
             f'  <span class="track-rank">#{esc(rank)}</span>'
+            f'  {move_html}'
             f'  <div class="track-main">'
             f'    <div class="track-title-line">'
             f'      <span class="track-name">{esc(song)}</span>'
@@ -236,6 +335,30 @@ def render_music_radar(music_radar: dict[str, Any] | None) -> str:
     )
 
 
+def render_delta_strip(delta: dict[str, Any] | None) -> str:
+    """Render factual day-over-day comparison bar if prior date exists."""
+    if not delta:
+        return ""
+    bits: list[str] = [f'Compared vs. <strong>{esc(delta["prev_date"])}</strong>']
+    diff = delta.get("trend_diff", 0)
+    if diff > 0:
+        bits.append(f'<span class="delta-pill delta-up">+{diff} trends</span>')
+    elif diff < 0:
+        bits.append(f'<span class="delta-pill delta-dn">{diff} trends</span>')
+    else:
+        bits.append('<span class="delta-pill">Same trend volume</span>')
+
+    new_plats = delta.get("new_platforms") or []
+    if new_plats:
+        bits.append(f'<span>Added: <strong>{esc(", ".join(new_plats))}</strong></span>')
+
+    shared = delta.get("shared_keywords") or []
+    if shared:
+        bits.append(f'<span>Continuing keywords: {esc(", ".join(shared))}</span>')
+
+    return f'<div class="delta-strip">{"".join(bits)}</div>'
+
+
 def render_platform_card(plat: dict[str, Any]) -> str:
     """Render one platform card for the 2-column Bento grid."""
     key = plat.get("key", "")
@@ -244,6 +367,7 @@ def render_platform_card(plat: dict[str, Any]) -> str:
         {"name": plat.get("name", key), "short": key.upper(), "color": "#334155", "soft": "#F8FAFC"},
     )
     conf = plat.get("confidence", "Medium")
+    conf_norm = "high" if conf.lower().startswith("high") else ("low" if conf.lower().startswith("low") else "medium")
     conf_note = plat.get("confidence_note", "")
     trends = plat.get("trends", [])
     cats_attr = ",".join(sorted({t.get("category", "") for t in trends if t.get("category")}))
@@ -272,7 +396,7 @@ def render_platform_card(plat: dict[str, Any]) -> str:
 
     note_html = f'<div class="conf-note">{esc(conf_note)}</div>' if conf_note else ""
     return (
-        f'<article class="plat-card" data-platform="{esc(key)}" data-confidence="{esc(conf.lower())}" '
+        f'<article class="plat-card" data-platform="{esc(key)}" data-confidence="{esc(conf_norm)}" '
         f'data-cats="{esc(cats_attr)}" style="--brand:{esc(meta["color"])};--brand-soft:{esc(meta["soft"])}">'
         f'  <header class="plat-header">'
         f'    <div class="plat-id">{platform_icon_svg(key, meta["color"])}<h3>{esc(meta["name"])}</h3></div>'
@@ -341,10 +465,10 @@ SHARED_CSS = """
     line-height: 1.48;
     -webkit-font-smoothing: antialiased;
   }
-  .page { max-width: 1180px; margin: 0 auto; padding: 22px 22px 46px; }
+  .page { max-width: 1180px; margin: 0 auto; padding: 22px 22px 38px; }
   .archive-bar {
     background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
-    padding: 10px 14px; margin-bottom: 14px; box-shadow: var(--shadow);
+    padding: 10px 14px; margin-bottom: 12px; box-shadow: var(--shadow);
     display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
   }
   .archive-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
@@ -360,6 +484,22 @@ SHARED_CSS = """
     border-radius: 8px; padding: 5px 9px; font-size: 12px; font-weight: 600;
   }
   .archive-actions { display: flex; gap: 7px; align-items: center; flex-wrap: wrap; }
+
+  .archive-search-box {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
+    padding: 12px 14px; margin-bottom: 14px; box-shadow: var(--shadow);
+  }
+  .archive-search-box.hidden { display: none; }
+  .archive-search-row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  .archive-results { margin-top: 10px; display: flex; flex-direction: column; gap: 8px; max-height: 360px; overflow: auto; }
+  .arch-hit {
+    background: var(--surface-alt); border: 1px solid var(--border); border-radius: 8px;
+    padding: 8px 10px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+  .arch-hit-meta { font-size: 11px; font-weight: 700; color: var(--accent); margin-bottom: 2px; }
+  .arch-hit-title { font-size: 12.5px; font-weight: 700; color: var(--ink); }
+  .arch-hit-sub { font-size: 11.5px; color: var(--ink-muted); }
+
   .masthead {
     background: var(--surface);
     border: 1px solid var(--border);
@@ -370,10 +510,17 @@ SHARED_CSS = """
     margin-bottom: 16px;
   }
   .mast-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  .kicker-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 5px; }
   .kicker {
     font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase;
-    color: var(--accent); margin-bottom: 4px;
+    color: var(--accent);
   }
+  .org-badge {
+    font-size: 10.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+    padding: 2px 8px; border-radius: 999px;
+    background: #EFF6FF; color: #1E3A8A; border: 1px solid #BFDBFE;
+  }
+  [data-theme="dark"] .org-badge { background: #1E293B; color: #93C5FD; border-color: #334155; }
   h1 { margin: 0; font-size: 26px; letter-spacing: -.02em; line-height: 1.18; }
   .subline { margin: 6px 0 0; font-size: 13px; color: var(--ink-muted); }
   .actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
@@ -391,6 +538,17 @@ SHARED_CSS = """
   .kpi { background: var(--surface-alt); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
   .kpi-val { font-size: 22px; font-weight: 800; letter-spacing: -.02em; line-height: 1.1; }
   .kpi-lbl { font-size: 11px; color: var(--ink-faint); margin-top: 3px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+  .delta-strip {
+    margin-top: 11px; padding: 8px 11px; border-radius: 8px; background: var(--surface-alt);
+    border: 1px solid var(--border); font-size: 12px; color: var(--ink-muted);
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  }
+  .delta-pill {
+    font-size: 10.5px; font-weight: 700; padding: 1.5px 7px; border-radius: 999px;
+    background: var(--surface); border: 1px solid var(--border); color: var(--ink);
+  }
+  .delta-up { color: #15803D; border-color: #BBF7D0; background: #F0FDF4; }
+  .delta-dn { color: #B91C1C; border-color: #FECACA; background: #FEF2F2; }
 
   .section-title {
     font-size: 13px; font-weight: 800; letter-spacing: .07em; text-transform: uppercase;
@@ -427,11 +585,19 @@ SHARED_CSS = """
   [data-theme="dark"] .music-badge { background: var(--surface-alt); color: var(--ink); }
   .track-list { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-direction: column; gap: 6px; }
   .track-row {
-    display: flex; align-items: center; gap: 8px; padding: 6px 8px; border-radius: 8px;
+    display: flex; align-items: center; gap: 7px; padding: 6px 8px; border-radius: 8px;
     background: var(--surface-alt); border: 1px solid var(--border);
   }
   .track-rank { font-size: 11.5px; font-weight: 800; color: var(--brand); min-width: 24px; }
   [data-theme="dark"] .track-rank { color: var(--accent); }
+  .move-pill {
+    font-size: 9.5px; font-weight: 800; padding: 1.5px 5px; border-radius: 5px;
+    min-width: 28px; text-align: center; border: 1px solid var(--border);
+  }
+  .move-up { color: #15803D; background: #DCFCE7; border-color: #BBF7D0; }
+  .move-dn { color: #B91C1C; background: #FEE2E2; border-color: #FECACA; }
+  .move-new { color: #1D4ED8; background: #DBEAFE; border-color: #BFDBFE; }
+  .move-eq { color: var(--ink-faint); background: var(--surface); }
   .track-main { flex: 1; min-width: 0; }
   .track-title-line { font-size: 12.5px; line-height: 1.3; }
   .track-name { font-weight: 700; color: var(--ink); }
@@ -459,19 +625,23 @@ SHARED_CSS = """
 
   .toolbar {
     background: var(--surface); border: 1px solid var(--border); border-radius: 11px;
-    padding: 12px 14px; margin-bottom: 14px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center;
+    padding: 12px 14px; margin-bottom: 14px; display: flex; flex-direction: column; gap: 9px;
   }
+  .toolbar-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
   .search-input {
     border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink);
     border-radius: 8px; padding: 7px 11px; font-size: 12.5px; min-width: 210px; flex: 1;
   }
-  .filter-pills { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .filter-pills { display: flex; gap: 5px; flex-wrap: wrap; align-items: center; }
+  .filter-lbl { font-size: 10.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--ink-faint); margin-right: 2px; }
   .filter-btn {
     border: 1px solid var(--border); background: var(--surface-alt); color: var(--ink-muted);
-    padding: 5px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 600; cursor: pointer;
+    padding: 4.5px 9.5px; border-radius: 999px; font-size: 11px; font-weight: 600; cursor: pointer;
+    display: inline-flex; align-items: center; gap: 5px;
   }
   .filter-btn.active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
-  .filter-btn span { opacity: .75; margin-left: 3px; font-size: 10.5px; }
+  .filter-btn span { opacity: .78; font-size: 10px; }
+  .pdot { width: 7px; height: 7px; border-radius: 999px; display: inline-block; }
 
   .bento-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
   .plat-card {
@@ -527,12 +697,36 @@ SHARED_CSS = """
     padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow);
   }
   .md-drawer.hidden { display: none; }
-  .md-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
-  .md-pre {
-    background: var(--surface-alt); border: 1px solid var(--border); border-radius: 8px;
-    padding: 12px; font-size: 12px; white-space: pre-wrap; max-height: 420px; overflow: auto;
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--ink);
+  .md-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+  .md-rendered {
+    background: var(--surface-alt); border: 1px solid var(--border); border-radius: 9px;
+    padding: 16px 18px; font-size: 13px; max-height: 480px; overflow: auto; color: var(--ink);
   }
+  .md-rendered h1 { font-size: 18px; margin: 0 0 8px; }
+  .md-rendered h2 { font-size: 15px; margin: 14px 0 6px; border-bottom: 1px solid var(--border); padding-bottom: 4px; }
+  .md-rendered h3 { font-size: 13.5px; margin: 11px 0 4px; }
+  .md-rendered p { margin: 6px 0; color: var(--ink-muted); }
+  .md-rendered ul, .md-rendered ol { margin: 6px 0 8px; padding-left: 20px; }
+  .md-rendered li { margin: 4px 0; color: var(--ink-muted); }
+  .md-rendered strong { color: var(--ink); }
+  .md-rendered code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px;
+  }
+  .md-rendered a { color: var(--accent); text-decoration: none; }
+  .md-rendered a:hover { text-decoration: underline; }
+  .md-rendered hr { border: none; border-top: 1px solid var(--border); margin: 12px 0; }
+  .md-table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 12px; background: var(--surface); border-radius: 8px; overflow: hidden; }
+  .md-table th, .md-table td { border: 1px solid var(--border); padding: 6px 9px; text-align: left; }
+  .md-table th { background: var(--surface-alt); font-weight: 700; color: var(--ink); }
+
+  .site-footer {
+    margin-top: 22px; padding: 13px 16px; border-radius: 10px;
+    background: var(--surface); border: 1px solid var(--border);
+    display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+    font-size: 12px; color: var(--ink-muted);
+  }
+  .site-footer strong { color: var(--ink); }
 
   @media screen and (max-width: 860px) {
     .mega-grid, .music-grid, .analytics-grid, .bento-grid, .kpi-strip { grid-template-columns: 1fr; }
@@ -546,26 +740,29 @@ SHARED_CSS = """
     }
     body { background: #FFFFFF; font-size: 9.7px; line-height: 1.32; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     .page { max-width: 100%; padding: 0; }
-    .no-print, .toolbar, .archive-bar, .md-drawer { display: none !important; }
-    .masthead { padding: 11px 14px; margin-bottom: 8px; box-shadow: none; border-radius: 9px; }
-    .kicker { font-size: 9.5px; margin-bottom: 2px; }
-    h1 { font-size: 18px; }
-    .subline { font-size: 10.5px; margin-top: 3px; }
-    .kpi-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 8px; padding-top: 8px; gap: 7px; }
-    .kpi { padding: 6px 8px; border-radius: 7px; }
-    .kpi-val { font-size: 15px; }
+    .no-print, .toolbar, .archive-bar, .archive-search-box, .md-drawer { display: none !important; }
+    .masthead { padding: 10px 14px; margin-bottom: 8px; box-shadow: none; border-radius: 9px; }
+    .kicker { font-size: 9px; }
+    .org-badge { font-size: 8.5px; padding: 1.5px 6px; }
+    h1 { font-size: 17.5px; }
+    .subline { font-size: 10px; margin-top: 3px; }
+    .kpi-strip { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 7px; padding-top: 7px; gap: 7px; }
+    .kpi { padding: 5px 8px; border-radius: 7px; }
+    .kpi-val { font-size: 14.5px; }
     .kpi-lbl { font-size: 8.5px; }
-    .section-title { font-size: 10.5px; margin: 9px 0 6px; }
-    .mega-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 9px; }
+    .delta-strip { margin-top: 7px; padding: 5px 8px; font-size: 9px; }
+    .section-title { font-size: 10.5px; margin: 8px 0 6px; }
+    .mega-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 8px; }
     .music-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-bottom: 0; }
     .analytics-grid { grid-template-columns: 1.3fr 1fr; gap: 8px; margin-bottom: 0; }
     .bento-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
     .mega-card, .panel, .music-card { box-shadow: none; padding: 9px 11px; border-radius: 8px; }
     .mega-card h4 { font-size: 11.5px; margin-bottom: 3px; }
-    .mega-card p { font-size: 10px; margin-bottom: 5px; }
+    .mega-card p { font-size: 9.8px; margin-bottom: 5px; }
     .track-list { gap: 4px; }
     .track-row { padding: 4px 6px; border-radius: 6px; }
     .track-rank { font-size: 10px; min-width: 19px; }
+    .move-pill { font-size: 8px; padding: 1px 4px; min-width: 22px; }
     .track-title-line { font-size: 10px; }
     .track-note { font-size: 8.5px; }
     .music-badge { font-size: 8.5px; padding: 2px 6px; }
@@ -583,6 +780,7 @@ SHARED_CSS = """
     .trend-title { font-size: 10.5px; }
     .trend-summary { font-size: 9.5px; margin: 2px 0 4px; }
     .cat-pill, .tag-pill, .src-chip { font-size: 8.5px; padding: 1px 5px; }
+    .site-footer { margin-top: 10px; padding: 7px 10px; font-size: 9px; box-shadow: none; break-inside: avoid; }
     .music-break { page-break-before: always; break-before: page; margin-top: 0; }
     .platforms-break { page-break-before: always; break-before: page; margin-top: 0; }
     .bento-grid .plat-card:nth-child(5),
@@ -593,7 +791,7 @@ SHARED_CSS = """
 """
 
 
-def build_core_sections(data: dict[str, Any]) -> tuple[str, dict[str, Any]]:
+def build_core_sections(data: dict[str, Any], delta: dict[str, Any] | None = None) -> tuple[str, dict[str, Any]]:
     """Render inner dashboard sections for a single date's dataset."""
     date_str = data.get("date", "")
     scan_window = data.get("scan_window", "Past 24–48 hours (IST / Asia/Kolkata)")
@@ -609,9 +807,16 @@ def build_core_sections(data: dict[str, Any]) -> tuple[str, dict[str, Any]]:
 
     mega_html = "".join(render_mega_card(i, m) for i, m in enumerate(mega_trends[:4], start=1))
     music_html = render_music_radar(music_radar)
+    delta_html = render_delta_strip(delta)
     cat_pills = "".join(
         f'<button type="button" class="filter-btn" data-filter-cat="{esc(cat)}">{esc(cat)} <span>{cnt}</span></button>'
         for cat, cnt in cat_counts
+    )
+    plat_pills = "".join(
+        f'<button type="button" class="filter-btn" data-filter-plat="{esc(pk)}">'
+        f'<span class="pdot" style="background:{esc(PLATFORM_META[pk]["color"])}"></span>'
+        f'{esc(PLATFORM_META[pk]["short"])}</button>'
+        for pk in platform_keys
     )
     cards_html = "".join(render_platform_card(p) for p in platforms)
     matrix_html = build_overlap_matrix(overlap_topics, platform_keys)
@@ -621,11 +826,15 @@ def build_core_sections(data: dict[str, Any]) -> tuple[str, dict[str, Any]]:
   <section class="masthead">
     <div class="mast-row">
       <div>
-        <div class="kicker">India Daily Social Media &amp; Music Intelligence</div>
+        <div class="kicker-row">
+          <span class="kicker">India Daily Social Media &amp; Music Intelligence</span>
+          <span class="org-badge">NCEMU Vertical · I4C</span>
+        </div>
         <h1>India Social Media Trend Briefing — {esc(date_str)}</h1>
-        <p class="subline">Scan Window: {esc(scan_window)} · {len(platforms)} Platforms Monitored · Pure Organic Trend Radar</p>
+        <p class="subline">Scan Window: {esc(scan_window)} · {len(platforms)} Platforms Monitored · Developed and managed by NCEMU vertical, I4C</p>
       </div>
       <div class="actions no-print">
+        <button type="button" class="btn" id="copyBriefBtn">Copy Executive Brief</button>
         <button type="button" class="btn" id="themeBtn">Dark Mode</button>
         <button type="button" class="btn btn-primary" onclick="window.print()">Print / Save PDF</button>
       </div>
@@ -636,6 +845,7 @@ def build_core_sections(data: dict[str, Any]) -> tuple[str, dict[str, Any]]:
       <div class="kpi"><div class="kpi-val">{len(overlap_topics)}</div><div class="kpi-lbl">Cross-Platform Themes</div></div>
       <div class="kpi"><div class="kpi-val">{high_conf_count}/{len(platforms)}</div><div class="kpi-lbl">High-Signal Feeds</div></div>
     </div>
+    {delta_html}
   </section>
 
   <div class="section-title">Top Cross-Platform Mega-Trends</div>
@@ -647,7 +857,7 @@ def build_core_sections(data: dict[str, Any]) -> tuple[str, dict[str, Any]]:
       {matrix_html}
     </div>
     <div class="panel">
-      <h3>Topic Category Mix (Today's Captured Trends)</h3>
+      <h3>Topic Category Mix (Today&#39;s Captured Trends)</h3>
       {cat_svg}
     </div>
   </section>
@@ -656,14 +866,38 @@ def build_core_sections(data: dict[str, Any]) -> tuple[str, dict[str, Any]]:
 
   <div class="section-title platforms-break">Platform-by-Platform India Briefings</div>
   <div class="toolbar no-print">
-    <input type="search" class="search-input" id="searchInput" placeholder="Filter trends, songs, creators, hashtags, or topics..."/>
-    <div class="filter-pills" id="catFilters">
-      <button type="button" class="filter-btn active" data-filter-cat="ALL">All Categories</button>
-      {cat_pills}
+    <div class="toolbar-row">
+      <input type="search" class="search-input" id="searchInput" placeholder="Filter trends, songs, creators, hashtags, or topics..."/>
+      <div class="filter-pills" id="confFilters">
+        <span class="filter-lbl">Signal</span>
+        <button type="button" class="filter-btn active" data-filter-conf="ALL">All</button>
+        <button type="button" class="filter-btn" data-filter-conf="high">High</button>
+        <button type="button" class="filter-btn" data-filter-conf="medium">Medium</button>
+        <button type="button" class="filter-btn" data-filter-conf="low">Low Proxy</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="filter-pills" id="platFilters">
+        <span class="filter-lbl">Platforms</span>
+        <button type="button" class="filter-btn active" data-filter-plat="ALL">All</button>
+        {plat_pills}
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <div class="filter-pills" id="catFilters">
+        <span class="filter-lbl">Topics</span>
+        <button type="button" class="filter-btn active" data-filter-cat="ALL">All Categories</button>
+        {cat_pills}
+      </div>
     </div>
   </div>
 
   <section class="bento-grid" id="bentoGrid">{cards_html}</section>
+
+  <footer class="site-footer">
+    <span><strong>Developed and managed by NCEMU vertical, I4C</strong> · India Daily Social Media &amp; Music Trend Intelligence</span>
+    <span>Report Date: {esc(date_str)} (IST / Asia/Kolkata)</span>
+  </footer>
 """
     stats = {
         "platforms_count": len(platforms),
@@ -673,7 +907,7 @@ def build_core_sections(data: dict[str, Any]) -> tuple[str, dict[str, Any]]:
     return body_html, stats
 
 
-FILTER_AND_THEME_JS = """
+FILTER_AND_THEME_JS = r"""
   var root = document.documentElement;
   function bindThemeButton() {
     var themeBtn = document.getElementById('themeBtn');
@@ -698,16 +932,94 @@ FILTER_AND_THEME_JS = """
     }
   } catch (e) {}
 
-  function bindFilters() {
+  function copyTextToClipboard(text, btn) {
+    function markDone() {
+      if (!btn) return;
+      var orig = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(function() { btn.textContent = orig; }, 1800);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(markDone).catch(function() {
+        fallbackCopy(text, markDone);
+      });
+    } else {
+      fallbackCopy(text, markDone);
+    }
+  }
+  function fallbackCopy(text, cb) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    if (cb) cb();
+  }
+
+  function formatExecutiveBrief(data) {
+    var lines = [];
+    lines.push('India Daily Social Media & Music Trend Briefing — ' + (data.date || ''));
+    lines.push('Developed and managed by NCEMU vertical, I4C');
+    lines.push('');
+    lines.push('TOP CROSS-PLATFORM MEGA-TRENDS:');
+    (data.mega_trends || []).forEach(function(m, idx) {
+      lines.push((idx + 1) + '. ' + (m.title || '') + ' — ' + (m.summary || ''));
+    });
+    var mr = data.music_radar || {};
+    if (mr.spotify_top_10 && mr.spotify_top_10.length) {
+      lines.push('');
+      lines.push('SPOTIFY INDIA TOP 5 (' + (mr.spotify_chart_date || 'Latest') + '):');
+      mr.spotify_top_10.slice(0, 5).forEach(function(s) {
+        lines.push('#' + s.rank + ' ' + s.title + ' — ' + s.artist);
+      });
+    }
+    if (mr.instagram_trending_songs && mr.instagram_trending_songs.length) {
+      lines.push('');
+      lines.push('INSTAGRAM INDIA TRENDING REELS SONGS:');
+      mr.instagram_trending_songs.slice(0, 5).forEach(function(s) {
+        lines.push('#' + s.rank + ' ' + s.title + ' — ' + s.artist);
+      });
+    }
+    lines.push('');
+    lines.push('Portal: https://india-social-trends.vercel.app/?date=' + encodeURIComponent(data.date || ''));
+    return lines.join('\n');
+  }
+
+  function bindCopyBrief(getDataFn) {
+    var btn = document.getElementById('copyBriefBtn');
+    if (!btn) return;
+    btn.onclick = function() {
+      var data = getDataFn ? getDataFn() : null;
+      if (data) copyTextToClipboard(formatExecutiveBrief(data), btn);
+    };
+  }
+
+  function bindFilters(presetQuery) {
     var activeCat = 'ALL';
+    var activePlat = 'ALL';
+    var activeConf = 'ALL';
     var searchEl = document.getElementById('searchInput');
     var cards = Array.prototype.slice.call(document.querySelectorAll('.plat-card'));
-    var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
-    if (!searchEl || !buttons.length) return;
+    var catBtns = Array.prototype.slice.call(document.querySelectorAll('[data-filter-cat]'));
+    var platBtns = Array.prototype.slice.call(document.querySelectorAll('[data-filter-plat]'));
+    var confBtns = Array.prototype.slice.call(document.querySelectorAll('[data-filter-conf]'));
+    if (!searchEl) return;
+    if (typeof presetQuery === 'string') searchEl.value = presetQuery;
 
     function applyFilters() {
       var q = (searchEl.value || '').trim().toLowerCase();
       cards.forEach(function(card) {
+        var pk = card.getAttribute('data-platform') || '';
+        var pConf = card.getAttribute('data-confidence') || 'medium';
+        var platOk = activePlat === 'ALL' || pk === activePlat;
+        var confOk = activeConf === 'ALL' || pConf === activeConf;
+        if (!platOk || !confOk) {
+          card.classList.add('hidden');
+          return;
+        }
         var items = Array.prototype.slice.call(card.querySelectorAll('.trend-item'));
         var visibleMatches = 0;
         items.forEach(function(item) {
@@ -726,40 +1038,51 @@ FILTER_AND_THEME_JS = """
       });
     }
 
-    buttons.forEach(function(btn) {
-      btn.addEventListener('click', function() {
-        buttons.forEach(function(b) { b.classList.remove('active'); });
-        btn.classList.add('active');
-        activeCat = btn.getAttribute('data-filter-cat') || 'ALL';
-        applyFilters();
+    function wireGroup(btns, setter) {
+      btns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          btns.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          setter(btn);
+          applyFilters();
+        });
       });
-    });
+    }
+    wireGroup(catBtns, function(b) { activeCat = b.getAttribute('data-filter-cat') || 'ALL'; });
+    wireGroup(platBtns, function(b) { activePlat = b.getAttribute('data-filter-plat') || 'ALL'; });
+    wireGroup(confBtns, function(b) { activeConf = b.getAttribute('data-filter-conf') || 'ALL'; });
     searchEl.addEventListener('input', applyFilters);
+    if (searchEl.value) applyFilters();
   }
-  bindThemeButton();
-  bindFilters();
 """
 
 
-def render_html(data: dict[str, Any]) -> str:
+def render_html(data: dict[str, Any], delta: dict[str, Any] | None = None) -> str:
     """Build standalone single-date HTML dashboard (used for daily archive & PDF export)."""
     date_str = data.get("date", "")
-    body_html, _ = build_core_sections(data)
+    body_html, _ = build_core_sections(data, delta=delta)
+    standalone_json = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>India Daily Social Media Trend Report — {esc(date_str)}</title>
+<title>India Daily Social Media Trend Report — {esc(date_str)} | NCEMU, I4C</title>
 <style>{SHARED_CSS}</style>
 </head>
 <body>
 <div class="page">
   {body_html}
 </div>
+<script id="standalone-data" type="application/json">{standalone_json}</script>
 <script>
 (function() {{
 {FILTER_AND_THEME_JS}
+  var rawEl = document.getElementById('standalone-data');
+  var parsedData = rawEl ? JSON.parse(rawEl.textContent) : null;
+  bindThemeButton();
+  bindCopyBrief(function() {{ return parsedData; }});
+  bindFilters('');
 }})();
 </script>
 </body>
@@ -768,8 +1091,8 @@ def render_html(data: dict[str, Any]) -> str:
 
 
 def collect_archive_manifest(root_dir: Path) -> dict[str, Any]:
-    """Scan all YYYY-MM-DD folders in root_dir and build an archive manifest."""
-    entries: list[dict[str, Any]] = []
+    """Scan all YYYY-MM-DD folders in root_dir and build an archive manifest with day-over-day deltas."""
+    raw_entries: list[tuple[dict[str, Any], dict[str, Any]]] = []
     for child in sorted(root_dir.iterdir(), key=lambda p: p.name, reverse=True):
         if not child.is_dir() or not DATE_DIR_RE.match(child.name):
             continue
@@ -787,29 +1110,37 @@ def collect_archive_manifest(root_dir: Path) -> dict[str, Any]:
         md_files = sorted(f.name for f in child.glob("*.md"))
         music_radar = payload.get("music_radar") or {}
         has_music = bool(music_radar.get("spotify_top_10") or music_radar.get("instagram_trending_songs"))
-        entries.append(
-            {
-                "date": child.name,
-                "platforms_count": len(platforms),
-                "trends_count": len(all_trends),
-                "has_music_radar": has_music,
-                "has_pdf": (child / "daily-report.pdf").exists(),
-                "pdf_url": f"{child.name}/daily-report.pdf",
-                "dashboard_url": f"{child.name}/dashboard.html",
-                "trends_url": f"{child.name}/trends.json",
-                "markdown_files": md_files,
-                "headline": headline,
-            }
-        )
+        meta_entry = {
+            "date": child.name,
+            "platforms_count": len(platforms),
+            "trends_count": len(all_trends),
+            "has_music_radar": has_music,
+            "has_pdf": (child / "daily-report.pdf").exists(),
+            "pdf_url": f"{child.name}/daily-report.pdf",
+            "dashboard_url": f"{child.name}/dashboard.html",
+            "trends_url": f"{child.name}/trends.json",
+            "markdown_files": md_files,
+            "headline": headline,
+            "delta": None,
+        }
+        raw_entries.append((meta_entry, payload))
+
+    entries: list[dict[str, Any]] = []
+    for idx, (meta_entry, payload) in enumerate(raw_entries):
+        prev_payload = raw_entries[idx + 1][1] if idx + 1 < len(raw_entries) else None
+        meta_entry["delta"] = compute_day_delta(payload, prev_payload)
+        entries.append(meta_entry)
+
     return {
         "latest": entries[0]["date"] if entries else "",
         "total_days": len(entries),
         "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "maintained_by": "NCEMU vertical, I4C",
         "dates": entries,
     }
 
 
-PORTAL_SCRIPT = """
+PORTAL_SCRIPT = r"""
 (function() {
   var bootEl = document.getElementById('portal-bootstrap');
   if (!bootEl) return;
@@ -819,8 +1150,12 @@ PORTAL_SCRIPT = """
   var PLATFORM_META = boot.platformMeta || {};
   var CATEGORY_COLORS = boot.categoryColors || {};
 
+  var trendsCache = {};
+  if (latestData.date) trendsCache[latestData.date] = latestData;
   var currentDate = manifest.latest || latestData.date || '';
+  var currentData = latestData;
   var mdDrawerOpen = false;
+  var archiveSearchOpen = false;
 
   function esc(val) {
     return String(val == null ? '' : val)
@@ -831,6 +1166,94 @@ PORTAL_SCRIPT = """
     var s = String(u || '').trim();
     return (s.indexOf('https://') === 0 || s.indexOf('http://') === 0) ? esc(s) : '#';
   }
+  function formatInlineMd(escapedLine) {
+    var out = escapedLine;
+    out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, function(_, label, href) {
+      return '<a href="' + href + '" target="_blank" rel="noopener noreferrer">' + label + ' ↗</a>';
+    });
+    out = out.replace(/`([^`]+)`/g, '<code>$1</code>');
+    out = out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+    out = out.replace(/\*([^*]+)\*/g, '<em>$1</em>');
+    return out;
+  }
+  function renderSafeMarkdown(raw) {
+    var lines = String(raw || '').replace(/\r\n/g, '\n').split('\n');
+    var html = [];
+    var inUl = false;
+    var inOl = false;
+    var tableRows = [];
+
+    function closeLists() {
+      if (inUl) { html.push('</ul>'); inUl = false; }
+      if (inOl) { html.push('</ol>'); inOl = false; }
+    }
+    function flushTable() {
+      if (!tableRows.length) return;
+      var body = tableRows.filter(function(r) { return !/^\|?[\s:\-|]+\|?$/.test(r); });
+      if (body.length) {
+        html.push('<table class="md-table">');
+        body.forEach(function(row, idx) {
+          var cells = row.replace(/^\|/, '').replace(/\|$/, '').split('|');
+          var tag = idx === 0 ? 'th' : 'td';
+          if (idx === 0) html.push('<thead>');
+          if (idx === 1) html.push('<tbody>');
+          html.push('<tr>' + cells.map(function(c) {
+            return '<' + tag + '>' + formatInlineMd(esc(c.trim())) + '</' + tag + '>';
+          }).join('') + '</tr>');
+          if (idx === 0) html.push('</thead>');
+        });
+        if (body.length > 1) html.push('</tbody>');
+        html.push('</table>');
+      }
+      tableRows = [];
+    }
+
+    lines.forEach(function(rawLine) {
+      var trimmed = rawLine.trim();
+      if (trimmed.indexOf('|') === 0 && trimmed.lastIndexOf('|') > 0) {
+        closeLists();
+        tableRows.push(trimmed);
+        return;
+      }
+      flushTable();
+      if (!trimmed) {
+        closeLists();
+        return;
+      }
+      if (/^---+$/.test(trimmed)) {
+        closeLists();
+        html.push('<hr/>');
+        return;
+      }
+      var hm = trimmed.match(/^(#{1,3})\s+(.*)$/);
+      if (hm) {
+        closeLists();
+        var lvl = hm[1].length;
+        html.push('<h' + lvl + '>' + formatInlineMd(esc(hm[2])) + '</h' + lvl + '>');
+        return;
+      }
+      var ulm = trimmed.match(/^[-*]\s+(.*)$/);
+      if (ulm) {
+        if (inOl) { html.push('</ol>'); inOl = false; }
+        if (!inUl) { html.push('<ul>'); inUl = true; }
+        html.push('<li>' + formatInlineMd(esc(ulm[1])) + '</li>');
+        return;
+      }
+      var olm = trimmed.match(/^\d+\.\s+(.*)$/);
+      if (olm) {
+        if (inUl) { html.push('</ul>'); inUl = false; }
+        if (!inOl) { html.push('<ol>'); inOl = true; }
+        html.push('<li>' + formatInlineMd(esc(olm[1])) + '</li>');
+        return;
+      }
+      closeLists();
+      html.push('<p>' + formatInlineMd(esc(trimmed)) + '</p>');
+    });
+    flushTable();
+    closeLists();
+    return html.join('');
+  }
+
   function iconSvg(key, color) {
     var icons = {
       x: '<path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
@@ -855,12 +1278,25 @@ PORTAL_SCRIPT = """
     for (var i = 0; i < 3; i++) meter += '<span class="mbar ' + (i < bars ? 'on' : '') + '"></span>';
     return '<span class="conf-badge ' + cls + '">' + meter + '<span>' + label + '</span></span>';
   }
+  function moveBadgeHtml(t) {
+    var mv = String(t.move || '').trim();
+    if (!mv) {
+      var m = String(t.note || '').match(/Move:\s*([^\s·]+)/);
+      mv = m ? m[1] : '';
+    }
+    if (!mv) return '';
+    if (mv.toUpperCase() === 'NEW') return '<span class="move-pill move-new">NEW</span>';
+    if (mv.indexOf('+') === 0) return '<span class="move-pill move-up">▲ ' + esc(mv) + '</span>';
+    if (mv.indexOf('-') === 0) return '<span class="move-pill move-dn">▼ ' + esc(mv) + '</span>';
+    if (mv === '=') return '<span class="move-pill move-eq">=</span>';
+    return '<span class="move-pill move-eq">' + esc(mv) + '</span>';
+  }
   function renderMusicList(title, badge, pk, tracks, src) {
     var meta = PLATFORM_META[pk] || { color: '#1DB954', soft: '#ECFDF5' };
     var rows = (tracks || []).slice(0, 10).map(function(t, i) {
       var note = t.note || t.vibe || '';
       var lnk = t.url ? '<a class="src-chip" href="' + safeUrl(t.url) + '" target="_blank" rel="noopener noreferrer">Chart ↗</a>' : '';
-      return '<li class="track-row"><span class="track-rank">#' + esc(t.rank || (i + 1)) + '</span>' +
+      return '<li class="track-row"><span class="track-rank">#' + esc(t.rank || (i + 1)) + '</span>' + moveBadgeHtml(t) +
         '<div class="track-main"><div class="track-title-line"><span class="track-name">' + esc(t.title) + '</span>' +
         '<span class="track-artist">— ' + esc(t.artist) + '</span></div>' +
         (note ? '<div class="track-note">' + esc(note) + '</div>' : '') + '</div>' + lnk + '</li>';
@@ -872,7 +1308,23 @@ PORTAL_SCRIPT = """
       '<div class="music-head-right"><span class="music-badge">' + esc(badge) + '</span>' + srcHtml + '</div></header>' +
       '<ol class="track-list">' + rows + '</ol></article>';
   }
-  function renderDashboard(data) {
+  function renderDeltaHtml(delta) {
+    if (!delta) return '';
+    var parts = ['Compared vs. <strong>' + esc(delta.prev_date) + '</strong>'];
+    var diff = delta.trend_diff || 0;
+    if (diff > 0) parts.push('<span class="delta-pill delta-up">+' + diff + ' trends</span>');
+    else if (diff < 0) parts.push('<span class="delta-pill delta-dn">' + diff + ' trends</span>');
+    else parts.push('<span class="delta-pill">Same trend volume</span>');
+    if (delta.new_platforms && delta.new_platforms.length) {
+      parts.push('<span>Added: <strong>' + esc(delta.new_platforms.join(', ')) + '</strong></span>');
+    }
+    if (delta.shared_keywords && delta.shared_keywords.length) {
+      parts.push('<span>Continuing keywords: ' + esc(delta.shared_keywords.join(', ')) + '</span>');
+    }
+    return '<div class="delta-strip">' + parts.join('') + '</div>';
+  }
+  function renderDashboard(data, dateMeta, presetFilterQuery) {
+    currentData = data;
     var platforms = data.platforms || [];
     var mega = (data.mega_trends || []).slice(0, 4);
     var overlaps = data.overlap_topics || [];
@@ -939,10 +1391,16 @@ PORTAL_SCRIPT = """
     var catPills = catCounts.map(function(item) {
       return '<button type="button" class="filter-btn" data-filter-cat="' + esc(item[0]) + '">' + esc(item[0]) + ' <span>' + item[1] + '</span></button>';
     }).join('');
+    var platPills = pKeys.map(function(pk) {
+      return '<button type="button" class="filter-btn" data-filter-plat="' + esc(pk) + '">' +
+        '<span class="pdot" style="background:' + esc(PLATFORM_META[pk].color) + '"></span>' + esc(PLATFORM_META[pk].short) + '</button>';
+    }).join('');
 
     var cardsHtml = platforms.map(function(p) {
       var pk = p.key || '';
       var meta = PLATFORM_META[pk] || { name: p.name || pk, short: pk.toUpperCase(), color: '#334155', soft: '#F8FAFC' };
+      var confRaw = String(p.confidence || 'Medium').toLowerCase();
+      var confNorm = confRaw.indexOf('high') === 0 ? 'high' : (confRaw.indexOf('low') === 0 ? 'low' : 'medium');
       var items = (p.trends || []).map(function(t, i) {
         var cat = t.category || 'General';
         var cc = CATEGORY_COLORS[cat] || '#475569';
@@ -956,36 +1414,50 @@ PORTAL_SCRIPT = """
           '<p class="trend-summary">' + esc(t.summary) + '</p><div class="trend-meta">' + tags + srcs + '</div></li>';
       }).join('');
       var noteHtml = p.confidence_note ? '<div class="conf-note">' + esc(p.confidence_note) + '</div>' : '';
-      return '<article class="plat-card" data-platform="' + esc(pk) + '" style="--brand:' + esc(meta.color) + ';--brand-soft:' + esc(meta.soft) + '">' +
+      return '<article class="plat-card" data-platform="' + esc(pk) + '" data-confidence="' + confNorm + '" style="--brand:' + esc(meta.color) + ';--brand-soft:' + esc(meta.soft) + '">' +
         '<header class="plat-header"><div class="plat-id">' + iconSvg(pk, meta.color) + '<h3>' + esc(meta.name) + '</h3></div>' + confBadge(p.confidence) + '</header>' +
         noteHtml + '<ol class="trend-list">' + items + '</ol></article>';
     }).join('');
 
+    var deltaHtml = renderDeltaHtml(dateMeta ? dateMeta.delta : null);
     var mount = document.getElementById('reportMount');
     mount.innerHTML =
       '<section class="masthead"><div class="mast-row"><div>' +
-      '<div class="kicker">India Daily Social Media &amp; Music Intelligence</div>' +
+      '<div class="kicker-row"><span class="kicker">India Daily Social Media &amp; Music Intelligence</span>' +
+      '<span class="org-badge">NCEMU Vertical · I4C</span></div>' +
       '<h1>India Social Media Trend Briefing — ' + esc(data.date) + '</h1>' +
-      '<p class="subline">Scan Window: ' + esc(data.scan_window || 'Past 24–48 hours (IST / Asia/Kolkata)') + ' · ' + platforms.length + ' Platforms Monitored · Pure Organic Trend Radar</p>' +
-      '</div><div class="actions no-print"><button type="button" class="btn" id="themeBtn">Dark Mode</button>' +
+      '<p class="subline">Scan Window: ' + esc(data.scan_window || 'Past 24–48 hours (IST / Asia/Kolkata)') + ' · ' + platforms.length + ' Platforms Monitored · Developed and managed by NCEMU vertical, I4C</p>' +
+      '</div><div class="actions no-print"><button type="button" class="btn" id="copyBriefBtn">Copy Executive Brief</button>' +
+      '<button type="button" class="btn" id="themeBtn">Dark Mode</button>' +
       '<button type="button" class="btn btn-primary" onclick="window.print()">Print / Save PDF</button></div></div>' +
       '<div class="kpi-strip">' +
       '<div class="kpi"><div class="kpi-val">' + platforms.length + '</div><div class="kpi-lbl">Platforms Tracked</div></div>' +
       '<div class="kpi"><div class="kpi-val">' + allTrends.length + '</div><div class="kpi-lbl">Curated India Trends</div></div>' +
       '<div class="kpi"><div class="kpi-val">' + overlaps.length + '</div><div class="kpi-lbl">Cross-Platform Themes</div></div>' +
       '<div class="kpi"><div class="kpi-val">' + highCount + '/' + platforms.length + '</div><div class="kpi-lbl">High-Signal Feeds</div></div>' +
-      '</div></section>' +
+      '</div>' + deltaHtml + '</section>' +
       '<div class="section-title">Top Cross-Platform Mega-Trends</div><section class="mega-grid">' + megaHtml + '</section>' +
       '<section class="analytics-grid"><div class="panel"><h3>Cross-Platform Overlap Matrix</h3>' + matrixHtml + '</div>' +
       '<div class="panel"><h3>Topic Category Mix (Today&#39;s Captured Trends)</h3>' + catSvg + '</div></section>' +
       musicHtml +
       '<div class="section-title platforms-break">Platform-by-Platform India Briefings</div>' +
-      '<div class="toolbar no-print"><input type="search" class="search-input" id="searchInput" placeholder="Filter trends, songs, creators, hashtags, or topics..."/>' +
-      '<div class="filter-pills" id="catFilters"><button type="button" class="filter-btn active" data-filter-cat="ALL">All Categories</button>' + catPills + '</div></div>' +
-      '<section class="bento-grid" id="bentoGrid">' + cardsHtml + '</section>';
+      '<div class="toolbar no-print">' +
+      '<div class="toolbar-row"><input type="search" class="search-input" id="searchInput" placeholder="Filter trends, songs, creators, hashtags, or topics..."/>' +
+      '<div class="filter-pills" id="confFilters"><span class="filter-lbl">Signal</span>' +
+      '<button type="button" class="filter-btn active" data-filter-conf="ALL">All</button>' +
+      '<button type="button" class="filter-btn" data-filter-conf="high">High</button>' +
+      '<button type="button" class="filter-btn" data-filter-conf="medium">Medium</button>' +
+      '<button type="button" class="filter-btn" data-filter-conf="low">Low Proxy</button></div></div>' +
+      '<div class="toolbar-row"><div class="filter-pills" id="platFilters"><span class="filter-lbl">Platforms</span>' +
+      '<button type="button" class="filter-btn active" data-filter-plat="ALL">All</button>' + platPills + '</div></div>' +
+      '<div class="toolbar-row"><div class="filter-pills" id="catFilters"><span class="filter-lbl">Topics</span>' +
+      '<button type="button" class="filter-btn active" data-filter-cat="ALL">All Categories</button>' + catPills + '</div></div></div>' +
+      '<section class="bento-grid" id="bentoGrid">' + cardsHtml + '</section>' +
+      '<footer class="site-footer"><span><strong>Developed and managed by NCEMU vertical, I4C</strong> · India Daily Social Media &amp; Music Trend Intelligence</span>' +
+      '<span>Report Date: ' + esc(data.date) + ' (IST / Asia/Kolkata)</span></footer>';
 
-    document.title = 'India Daily Social Media Trend Report — ' + (data.date || '');
-    if (window.__portalRebind) window.__portalRebind();
+    document.title = 'India Daily Social Media Trend Report — ' + (data.date || '') + ' | NCEMU, I4C';
+    if (window.__portalRebind) window.__portalRebind(function() { return currentData; }, presetFilterQuery || '');
   }
 
   function updateArchiveControls(dateStr) {
@@ -1008,8 +1480,8 @@ PORTAL_SCRIPT = """
 
   function renderMarkdownTabs(entry) {
     var tabsEl = document.getElementById('mdTabs');
-    var preEl = document.getElementById('mdContent');
-    if (!tabsEl || !preEl || !entry) return;
+    var mdEl = document.getElementById('mdContent');
+    if (!tabsEl || !mdEl || !entry) return;
     var files = entry.markdown_files || [];
     tabsEl.innerHTML = files.map(function(f, idx) {
       return '<button type="button" class="filter-btn ' + (idx === 0 ? 'active' : '') + '" data-md="' + esc(f) + '">' + esc(f) + '</button>';
@@ -1025,23 +1497,24 @@ PORTAL_SCRIPT = """
   }
 
   function loadMarkdown(dateStr, fname) {
-    var preEl = document.getElementById('mdContent');
-    if (!preEl) return;
+    var mdEl = document.getElementById('mdContent');
+    if (!mdEl) return;
     if (location.protocol === 'file:') {
-      preEl.textContent = 'Markdown preview requires HTTP/Vercel hosting. Direct file: ' + dateStr + '/' + fname;
+      mdEl.innerHTML = '<p>Formatted Markdown preview requires HTTP/Vercel hosting. Local file: <code>' + esc(dateStr + '/' + fname) + '</code></p>';
       return;
     }
-    preEl.textContent = 'Loading ' + fname + '...';
+    mdEl.innerHTML = '<p>Loading ' + esc(fname) + '...</p>';
     fetch('./' + dateStr + '/' + fname)
       .then(function(r) { return r.ok ? r.text() : Promise.reject(new Error('HTTP ' + r.status)); })
-      .then(function(txt) { preEl.textContent = txt; })
-      .catch(function(err) { preEl.textContent = 'Unable to load ' + fname + ': ' + err.message; });
+      .then(function(txt) { mdEl.innerHTML = renderSafeMarkdown(txt); })
+      .catch(function(err) { mdEl.innerHTML = '<p>Unable to load ' + esc(fname) + ': ' + esc(err.message) + '</p>'; });
   }
 
-  function selectDate(dateStr, pushHistory) {
+  function selectDate(dateStr, pushHistory, presetQuery) {
     if (!dateStr) return;
-    if (dateStr === latestData.date) {
-      renderDashboard(latestData);
+    var entry = (manifest.dates || []).filter(function(d) { return d.date === dateStr; })[0];
+    if (trendsCache[dateStr]) {
+      renderDashboard(trendsCache[dateStr], entry, presetQuery);
       updateArchiveControls(dateStr);
       if (pushHistory && location.protocol !== 'file:') {
         history.replaceState(null, '', '?date=' + encodeURIComponent(dateStr));
@@ -1055,7 +1528,8 @@ PORTAL_SCRIPT = """
     fetch('./' + dateStr + '/trends.json')
       .then(function(r) { return r.ok ? r.json() : Promise.reject(new Error('HTTP ' + r.status)); })
       .then(function(json) {
-        renderDashboard(json);
+        trendsCache[dateStr] = json;
+        renderDashboard(json, entry, presetQuery);
         updateArchiveControls(dateStr);
         if (pushHistory) {
           history.replaceState(null, '', '?date=' + encodeURIComponent(dateStr));
@@ -1066,10 +1540,72 @@ PORTAL_SCRIPT = """
       });
   }
 
+  function ensureAllDatesLoaded() {
+    var entries = manifest.dates || [];
+    if (location.protocol === 'file:') {
+      return Promise.resolve(Object.keys(trendsCache).map(function(k) { return trendsCache[k]; }));
+    }
+    return Promise.all(entries.map(function(d) {
+      if (trendsCache[d.date]) return Promise.resolve(trendsCache[d.date]);
+      return fetch('./' + d.date + '/trends.json')
+        .then(function(r) { return r.ok ? r.json() : null; })
+        .then(function(json) { if (json) trendsCache[d.date] = json; return json; })
+        .catch(function() { return null; });
+    }));
+  }
+
+  function runArchiveSearch() {
+    var input = document.getElementById('archiveSearchInput');
+    var out = document.getElementById('archiveResults');
+    if (!input || !out) return;
+    var q = (input.value || '').trim().toLowerCase();
+    if (!q) {
+      out.innerHTML = '<div class="arch-hit-sub">Type a topic, song, hashtag, creator, or platform keyword to search across all saved dates.</div>';
+      return;
+    }
+    out.innerHTML = '<div class="arch-hit-sub">Searching saved archive...</div>';
+    ensureAllDatesLoaded().then(function(datasets) {
+      var hits = [];
+      datasets.filter(Boolean).sort(function(a, b) {
+        return String(b.date || '').localeCompare(String(a.date || ''));
+      }).forEach(function(ds) {
+        (ds.platforms || []).forEach(function(p) {
+          (p.trends || []).forEach(function(t) {
+            var blob = [t.title, t.summary, t.category, p.name, (t.tags || []).join(' ')].join(' ').toLowerCase();
+            if (blob.indexOf(q) !== -1) {
+              hits.push({ date: ds.date, where: (p.name || p.key) + ' · ' + (t.category || ''), title: t.title, sub: t.summary });
+            }
+          });
+        });
+        var mr = ds.music_radar || {};
+        (mr.spotify_top_10 || []).concat(mr.instagram_trending_songs || []).forEach(function(s) {
+          var blob = [s.title, s.artist, s.note, s.vibe].join(' ').toLowerCase();
+          if (blob.indexOf(q) !== -1) {
+            hits.push({ date: ds.date, where: 'Music Radar · #' + s.rank, title: s.title + ' — ' + s.artist, sub: s.note || s.vibe || '' });
+          }
+        });
+      });
+      if (!hits.length) {
+        out.innerHTML = '<div class="arch-hit-sub">No archive matches found for "' + esc(q) + '".</div>';
+        return;
+      }
+      out.innerHTML = hits.slice(0, 40).map(function(h) {
+        return '<div class="arch-hit"><div><div class="arch-hit-meta">' + esc(h.date) + ' · ' + esc(h.where) + '</div>' +
+          '<div class="arch-hit-title">' + esc(h.title) + '</div><div class="arch-hit-sub">' + esc(h.sub) + '</div></div>' +
+          '<button type="button" class="btn arch-jump" data-jump-date="' + esc(h.date) + '">Open ' + esc(h.date) + '</button></div>';
+      }).join('');
+      Array.prototype.slice.call(out.querySelectorAll('.arch-jump')).forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          selectDate(btn.getAttribute('data-jump-date'), true, input.value.trim());
+        });
+      });
+    });
+  }
+
   var sel = document.getElementById('dateSelect');
-  if (sel) sel.addEventListener('change', function() { selectDate(sel.value, true); });
+  if (sel) sel.addEventListener('change', function() { selectDate(sel.value, true, ''); });
   Array.prototype.slice.call(document.querySelectorAll('.date-pill')).forEach(function(btn) {
-    btn.addEventListener('click', function() { selectDate(btn.getAttribute('data-date'), true); });
+    btn.addEventListener('click', function() { selectDate(btn.getAttribute('data-date'), true, ''); });
   });
   var mdBtn = document.getElementById('mdToggleBtn');
   var mdDrawer = document.getElementById('mdDrawer');
@@ -1083,23 +1619,40 @@ PORTAL_SCRIPT = """
       }
     });
   }
+  var archToggleBtn = document.getElementById('archSearchToggleBtn');
+  var archBox = document.getElementById('archiveSearchBox');
+  var archRunBtn = document.getElementById('archSearchRunBtn');
+  var archInput = document.getElementById('archiveSearchInput');
+  if (archToggleBtn && archBox) {
+    archToggleBtn.addEventListener('click', function() {
+      archiveSearchOpen = !archiveSearchOpen;
+      archBox.classList.toggle('hidden', !archiveSearchOpen);
+      if (archiveSearchOpen && archInput) archInput.focus();
+    });
+  }
+  if (archRunBtn) archRunBtn.addEventListener('click', runArchiveSearch);
+  if (archInput) {
+    archInput.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') runArchiveSearch();
+    });
+  }
 
   updateArchiveControls(currentDate);
   var params = new URLSearchParams(location.search);
   var requested = params.get('date');
   if (requested && requested !== currentDate && (manifest.dates || []).some(function(d) { return d.date === requested; })) {
-    selectDate(requested, false);
+    selectDate(requested, false, '');
   }
 })();
 """
 
 
 def render_portal_html(latest_data: dict[str, Any], manifest: dict[str, Any]) -> str:
-    """Build root index.html web portal with Date Archive Switcher and Markdown viewer."""
+    """Build root index.html web portal with Date Archive Switcher, Cross-Date Search, and Markdown viewer."""
     latest_date = latest_data.get("date", manifest.get("latest", ""))
-    body_html, _ = build_core_sections(latest_data)
     dates = manifest.get("dates", [])
     latest_entry = next((d for d in dates if d["date"] == latest_date), dates[0] if dates else {})
+    body_html, _ = build_core_sections(latest_data, delta=latest_entry.get("delta"))
 
     recent_pills = "".join(
         f'<button type="button" class="date-pill {"active" if d["date"] == latest_date else ""}" '
@@ -1130,7 +1683,7 @@ def render_portal_html(latest_data: dict[str, Any], manifest: dict[str, Any]) ->
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>India Daily Social Media Trend Report — {esc(latest_date)}</title>
+<title>India Daily Social Media Trend Report — {esc(latest_date)} | NCEMU, I4C</title>
 <style>{SHARED_CSS}</style>
 </head>
 <body>
@@ -1142,15 +1695,26 @@ def render_portal_html(latest_data: dict[str, Any], manifest: dict[str, Any]) ->
       <select id="dateSelect" class="date-select" aria-label="Select archived date">{select_opts}</select>
     </div>
     <div class="archive-actions">
+      <button type="button" class="btn" id="archSearchToggleBtn">Search All Dates</button>
       <button type="button" class="btn" id="mdToggleBtn">Markdown Briefs</button>
       <a class="btn" id="standaloneLink" href="{standalone_href}">Standalone View</a>
       <a class="btn btn-primary" id="pdfLink" href="{pdf_href}" target="_blank" rel="noopener noreferrer">Download A4 PDF</a>
     </div>
   </nav>
 
+  <section class="archive-search-box hidden no-print" id="archiveSearchBox">
+    <div class="archive-search-row">
+      <input type="search" class="search-input" id="archiveSearchInput" placeholder="Search across all archived dates (e.g. Bairan, CLAT, Nipah, IPL, Spotify, RBI)..."/>
+      <button type="button" class="btn btn-primary" id="archSearchRunBtn">Search Archive</button>
+    </div>
+    <div class="archive-results" id="archiveResults">
+      <div class="arch-hit-sub">Type a keyword above and press Enter to search every saved date in the NCEMU / I4C archive.</div>
+    </div>
+  </section>
+
   <section class="md-drawer hidden no-print" id="mdDrawer">
     <div class="md-tabs" id="mdTabs"></div>
-    <pre class="md-pre" id="mdContent">Select a Markdown report above to inspect it.</pre>
+    <div class="md-rendered" id="mdContent"><p>Select a Markdown report above to inspect it.</p></div>
   </section>
 
   <main id="reportMount">
@@ -1161,10 +1725,13 @@ def render_portal_html(latest_data: dict[str, Any], manifest: dict[str, Any]) ->
 <script>
 (function() {{
 {FILTER_AND_THEME_JS}
-  window.__portalRebind = function() {{
+  var initialBoot = JSON.parse(document.getElementById('portal-bootstrap').textContent);
+  window.__portalRebind = function(getDataFn, presetQuery) {{
     bindThemeButton();
-    bindFilters();
+    bindCopyBrief(getDataFn);
+    bindFilters(presetQuery || '');
   }};
+  window.__portalRebind(function() {{ return initialBoot.latestData; }}, '');
 }})();
 {PORTAL_SCRIPT}
 </script>
@@ -1204,7 +1771,7 @@ def export_pdf(html_path: Path, pdf_path: Path) -> bool:
 
 def main() -> int:
     parser = argparse.ArgumentParser(
-        description="Render India social media trend HTML dashboard, PDF, and archive web portal."
+        description="Render India social media trend HTML dashboard, PDF, and NCEMU/I4C archive web portal."
     )
     parser.add_argument("input_path", help="Path to trends.json or a dated report folder containing trends.json")
     parser.add_argument("--no-pdf", action="store_true", help="Generate HTML/portal only without exporting PDF")
@@ -1218,10 +1785,14 @@ def main() -> int:
 
     data = json.loads(json_path.read_text(encoding="utf-8"))
     out_dir = json_path.parent
+    root_dir = out_dir.parent
     html_path = out_dir / "dashboard.html"
     pdf_path = out_dir / "daily-report.pdf"
 
-    html_path.write_text(render_html(data), encoding="utf-8")
+    prev_data = load_previous_day_data(root_dir, out_dir.name) if DATE_DIR_RE.match(out_dir.name) else None
+    delta = compute_day_delta(data, prev_data)
+
+    html_path.write_text(render_html(data, delta=delta), encoding="utf-8")
     print(f"Wrote {html_path}")
     if not args.no_pdf:
         if export_pdf(html_path, pdf_path):
@@ -1229,7 +1800,6 @@ def main() -> int:
         else:
             return 2
 
-    root_dir = out_dir.parent
     if DATE_DIR_RE.match(out_dir.name):
         manifest = collect_archive_manifest(root_dir)
         manifest_path = root_dir / "dates.json"

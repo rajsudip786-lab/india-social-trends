@@ -1,7 +1,8 @@
 {
   "latest": "2026-12-10",
   "total_days": 2,
-  "generated_at": "2026-12-10T05:06:51Z",
+  "generated_at": "2026-12-10T05:43:57Z",
+  "maintained_by": "NCEMU vertical, I4C",
   "dates": [
     {
       "date": "2026-12-10",
@@ -25,7 +26,22 @@
         "09-spotify.md",
         "10-instagram.md"
       ],
-      "headline": "Cricket Fever: Sooryavanshi 204*, CEAT Awards & IPL 2027 Goa Auction"
+      "headline": "Cricket Fever: Sooryavanshi 204*, CEAT Awards & IPL 2027 Goa Auction",
+      "delta": {
+        "prev_date": "2026-12-09",
+        "new_platforms": [
+          "Spotify India",
+          "Instagram India"
+        ],
+        "trend_diff": 6,
+        "shared_keywords": [
+          "Cricket",
+          "Watch",
+          "Deals",
+          "Trailers",
+          "Hyperlocal"
+        ]
+      }
     },
     {
       "date": "2026-12-09",
@@ -47,7 +63,8 @@
         "07-whatsapp.md",
         "08-linkedin.md"
       ],
-      "headline": "Year-End Recaps & Google \"Year in Search 2026\""
+      "headline": "Year-End Recaps & Google \"Year in Search 2026\"",
+      "delta": null
     }
   ]
 }

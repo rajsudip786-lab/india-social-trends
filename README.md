@@ -7,11 +7,12 @@ Automated daily India social-media and music trend intelligence portal covering 
 
 ## Schedule & Auto-Publish Flow
 - **Automation Name:** India Daily Social Media Trend Reports
-- **Frequency:** Daily at 8:00 AM IST (`Asia/Kolkata`)
+- **Maintained By:** NCEMU vertical, I4C
+- **Frequency:** Daily at 10:00 AM IST (`Asia/Kolkata`)
 - **Mode:** Fresh conversation per run with 5-day deduplication (`recent-topics.md`), permanent historical archive folders (`YYYY-MM-DD/`), and automatic GitHub push → Vercel deployment.
 
 ## Repository & Website Layout
-- `index.html` — Live Archive Web Portal (loads the latest date by default with a Date Picker/Archive Bar to browse all saved historical dates, dark/light mode, Music Radar, Markdown reader, and PDF downloads)
+- `index.html` — Live NCEMU / I4C Archive Web Portal (loads the latest date by default with Date Picker, Cross-Date Archive Search, Platform/Category/Confidence filters, Day-over-Day Momentum Strip, Music Radar, Copy Executive Brief, formatted Markdown reader, Dark Mode, and PDF downloads)
 - `dates.json` — Machine-readable archive index of all saved `YYYY-MM-DD/` reports
 - `render_visual_report.py` — Standalone Python generator that creates each day's `dashboard.html`, A4 `daily-report.pdf`, `dates.json`, and `index.html`
 - `fetch_spotify_india.py` — Fetches the live Spotify Daily Chart (India) Top 10 songs
