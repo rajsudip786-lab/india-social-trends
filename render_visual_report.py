@@ -314,31 +314,59 @@ def render_live_api_signals(api_signals: dict[str, Any] | None) -> str:
     if not gt_items and not fc_items and not yt_items:
         return ""
 
-    gt_rows = "".join(
-        f'<li class="track-row">'
-        f'  <span class="track-rank">#{idx}</span>'
-        f'  <span class="move-pill move-new">{esc(item.get("traffic", "Hot"))}</span>'
-        f'  <div class="track-main">'
-        f'    <div class="track-title-line"><span class="track-name">{esc(item.get("query", ""))}</span>'
-        f'      {(" — <span class=\'track-artist\'>" + esc(item.get("news_source", "")) + "</span>") if item.get("news_source") else ""}</div>'
-        f'    {("<div class=\'track-note\'>" + esc(item.get("headline", "")) + "</div>") if item.get("headline") else ""}'
-        f'  </div>'
-        f'  {f"<a class=\'src-chip\' href=\'{safe_url(item.get(\"url\", \"\"))}\' target=\'_blank\' rel=\'noopener noreferrer\'>News ↗</a>" if item.get("url") else ""}'
-        f'</li>'
-        for idx, item in enumerate(gt_items[:8], start=1)
-    ) or '<li class="track-empty">No Google Trends RSS items recorded.</li>'
+    def api_link_chip(url: str, label: str) -> str:
+        if not url:
+            return ""
+        return (
+            f'<a class="src-chip" href="{safe_url(url)}" target="_blank" '
+            f'rel="noopener noreferrer">{esc(label)} ↗</a>'
+        )
 
-    fc_rows = "".join(
-        f'<li class="track-row">'
-        f'  <span class="move-pill move-eq">{esc(item.get("source", "FactCheck"))}</span>'
-        f'  <div class="track-main">'
-        f'    <div class="track-title-line"><span class="track-name">{esc(item.get("title", ""))}</span></div>'
-        f'    {("<div class=\'track-note\'>" + esc(item.get("pub_date", "")) + "</div>") if item.get("pub_date") else ""}'
-        f'  </div>'
-        f'  {f"<a class=\'src-chip\' href=\'{safe_url(item.get(\"url\", \"\"))}\' target=\'_blank\' rel=\'noopener noreferrer\'>Verify ↗</a>" if item.get("url") else ""}'
-        f'</li>'
-        for item in fc_items[:8]
-    ) or '<li class="track-empty">No fact-check RSS items recorded.</li>'
+    gt_row_list: list[str] = []
+    for idx, item in enumerate(gt_items[:8], start=1):
+        src_span = (
+            f' — <span class="track-artist">{esc(item.get("news_source", ""))}</span>'
+            if item.get("news_source")
+            else ""
+        )
+        head_div = (
+            f'<div class="track-note">{esc(item.get("headline", ""))}</div>'
+            if item.get("headline")
+            else ""
+        )
+        link_chip = api_link_chip(item.get("url", ""), "News")
+        gt_row_list.append(
+            f'<li class="track-row">'
+            f'  <span class="track-rank">#{idx}</span>'
+            f'  <span class="move-pill move-new">{esc(item.get("traffic", "Hot"))}</span>'
+            f'  <div class="track-main">'
+            f'    <div class="track-title-line"><span class="track-name">{esc(item.get("query", ""))}</span>{src_span}</div>'
+            f'    {head_div}'
+            f'  </div>'
+            f'  {link_chip}'
+            f'</li>'
+        )
+    gt_rows = "".join(gt_row_list) or '<li class="track-empty">No Google Trends RSS items recorded.</li>'
+
+    fc_row_list: list[str] = []
+    for item in fc_items[:8]:
+        pub_div = (
+            f'<div class="track-note">{esc(item.get("pub_date", ""))}</div>'
+            if item.get("pub_date")
+            else ""
+        )
+        link_chip = api_link_chip(item.get("url", ""), "Verify")
+        fc_row_list.append(
+            f'<li class="track-row">'
+            f'  <span class="move-pill move-eq">{esc(item.get("source", "FactCheck"))}</span>'
+            f'  <div class="track-main">'
+            f'    <div class="track-title-line"><span class="track-name">{esc(item.get("title", ""))}</span></div>'
+            f'    {pub_div}'
+            f'  </div>'
+            f'  {link_chip}'
+            f'</li>'
+        )
+    fc_rows = "".join(fc_row_list) or '<li class="track-empty">No fact-check RSS items recorded.</li>'
 
     gt_url = (api_signals.get("google_trends_india") or {}).get("source_url", "https://trends.google.com/trending/rss?geo=IN")
     gt_card = (
@@ -363,18 +391,26 @@ def render_live_api_signals(api_signals: dict[str, Any] | None) -> str:
 
     yt_card = ""
     if yt_items:
-        yt_rows = "".join(
-            f'<li class="track-row">'
-            f'  <span class="track-rank">#{esc(item.get("rank", idx))}</span>'
-            f'  <div class="track-main">'
-            f'    <div class="track-title-line"><span class="track-name">{esc(item.get("title", ""))}</span>'
-            f'      <span class="track-artist"> — {esc(item.get("channel", ""))}</span></div>'
-            f'    {("<div class=\'track-note\'>Views: " + esc(item.get("views", "")) + "</div>") if item.get("views") else ""}'
-            f'  </div>'
-            f'  {f"<a class=\'src-chip\' href=\'{safe_url(item.get(\"url\", \"\"))}\' target=\'_blank\' rel=\'noopener noreferrer\'>Watch ↗</a>" if item.get("url") else ""}'
-            f'</li>'
-            for idx, item in enumerate(yt_items[:8], start=1)
-        )
+        yt_row_list: list[str] = []
+        for idx, item in enumerate(yt_items[:8], start=1):
+            views_div = (
+                f'<div class="track-note">Views: {esc(item.get("views", ""))}</div>'
+                if item.get("views")
+                else ""
+            )
+            link_chip = api_link_chip(item.get("url", ""), "Watch")
+            yt_row_list.append(
+                f'<li class="track-row">'
+                f'  <span class="track-rank">#{esc(item.get("rank", idx))}</span>'
+                f'  <div class="track-main">'
+                f'    <div class="track-title-line"><span class="track-name">{esc(item.get("title", ""))}</span>'
+                f'      <span class="track-artist"> — {esc(item.get("channel", ""))}</span></div>'
+                f'    {views_div}'
+                f'  </div>'
+                f'  {link_chip}'
+                f'</li>'
+            )
+        yt_rows = "".join(yt_row_list)
         yt_card = (
             f'<article class="music-card api-yt-wide" style="--brand:#DC2626;--brand-soft:#FEF2F2">'
             f'  <header class="plat-header">'
