@@ -1,0 +1,14 @@
+# Facebook India — Daily Trend Report
+**Date:** 2026-12-11 (IST / Asia/Kolkata)  
+**Signal Confidence:** Medium *(Sourced via public viral-video reporting and Indian fact-check coverage)*  
+
+## Top India Trends (Past 24–48 Hours)
+
+1. **Bride's *"Nahi, Bata Ke Jaaungi"* Wedding Clip & Angelina Jolie Varanasi Visuals:**  
+   Indian family and community pages debated a viral wedding reel where a bride rejects a priest's *"husband's permission"* condition ([Free Press Journal](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEirvHmzWniSf1SPVGOAgXifoZxWHdP1VdxxihWwb3w4H2kc3mzfeA7g5z7NGrjhU3y-vBmw71sB2odP7bgp5m4O-W-GFRWigtonPerj2K3A85LgvE8vG0DSZOSxCOHg1f6UaYIC0BTNxvaqDduatEvjrKdfYCsm8qUFqAIzWZuZk5MRFF7ZZchWqOMMXWEpgX0x9W8wpluPiF6hQXESbT_NI9vmOmnVcgP6Hgal8LINowg3z3L-9ak5xeLfCAN-lojLz00kVwaUIn5iZs=)), alongside widely shared visuals claiming Angelina Jolie attended Varanasi's Ganga Aarti and Kaal Bhairav temple ([ANI](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp1w2mZi5W6uqeez4OOa3FODjoIUX1XD8zwTMh2rXfYRyKIT2Ycjb0hcbnxebYCe6fuMFmSE6HgouxRW-EAXalb43I_emjkA4LoOdTMHkB8pbaZTry8LZrRKVt-pkIOBHHijljkrfXcAIOyh2hkffZ2L5wbkwEtSGf9fFLqM93ATazjD33TJJWSlPvQtOb1WJMRddobRNbZexDkjnCxpXzcw0kEuT54ByyC7py94YdYKpTg9iGAeyoE_PWamtrmrvf3wsAodRBFzUzdKKN0WdPt40=)).
+
+2. **Kohli–Gambhir Training Handshake & KL Rahul DC Captaincy Buzz:**  
+   Cricket fan groups circulated the Visakhapatnam practice clip of Virat Kohli and coach Gautam Gambhir's brief handshake alongside reports linking KL Rahul to the Delhi Capitals captaincy for IPL 2027 ([NTV Telugu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEczaaQeCXdYUiW_mQF4qi0MBu3H9k6VdJ9e1F3CjO0a60W-K0_y5y2vNm6S873M_V6sNGmlx7ei6CdZ5rEY51rpPQdiCHGaNTgBS2_EjlGXTDgsfQCeFlBnmq1xv7yMPt3hBgOSWBqweOwE-cTsJAYbgOgL5IvWh7LjCGEV27V2a8aRhpKYSG5ht7KHVXoKY1GaugZWwQ=), [India Today](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_kzhye6SbT8uly7OFskftqI_CZNf30D19-difREytqkZ4F_nKlwFGvnnW2gBNZuji5LV-FJAbDwprUWLw-J6z7zRi1zmE6POo0_M1ulZqzsmeA-lccPsk8ZZECql8woY0DeFfbCktjzLInewlXTJqm_sRLhfwLkqjoDmcTrRspqJdP9OtJcq5hmK40wQcBmEzuwCwdv8341rc1XMfllFilBRyL-KFEmiPx86PASTn7CxmX67GdggkI4f5SU6A17s05_6EYKqnv6TVbqUUz6U=)).
+
+3. **Doctored MEA Sheikh Hasina Clip & Jaipur Ijtema Video Debunked:**  
+   CyberPeace flagged a manipulated MEA press-briefing clip falsely announcing Sheikh Hasina's death, while Factly debunked Jaipur Tablighi Jamaat Ijtema crowd videos and Chittorgarh Ganpati footage falsely linked to Mathura's Shahi Eidgah Mosque ([CyberPeace](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVg0DR7r7qTTWc1lZaG2IT_37Et5NL269xT3ygWRQ9Sqj8KtZmIkoZMFceAQDDUgCc5H2r18j49ziGfFJMByM3LKqDuM1b5D53AdO1m_aH2iKpnJ9_6wtfj3j40epAH0g=), [Factly](https://factly.in/video-from-chittorgarhs-ganpati-immersion-celebrations-falsely-shared-as-a-gathering-outside-mathuras-shahi-eidgah-mosque/)).

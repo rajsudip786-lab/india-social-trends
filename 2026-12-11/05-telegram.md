@@ -1,0 +1,14 @@
+# Telegram India — Daily Trend Report
+**Date:** 2026-12-11 (IST / Asia/Kolkata)  
+**Signal Confidence:** Medium *(Tracked via official exam timelines, Google Trends India RSS & financial/tech reporting)*  
+
+## Top India Trends (Past 24–48 Hours)
+
+1. **CAT 2026 Objection Window Close, UP PGT & Army Agniveer Trackers:**  
+   MBA and civil-service study channels focused on the December 10 close of the CAT 2026 answer-key objection window, UP PGT and Army Agniveer exam-city updates, and reminders to verify UPSC/SSC circulars on official portals (`ssc.gov.in` / PIB) ([Business Standard](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8sg5IYHno2ukWo3NQWiYrUw4KQn4ZDcINzuHhKmO0g_t1x6Cx5R2JVIwFp35YWz99J3F6WEXeMAbiFZQaNjdy-oN-HqmxNlRI_hRXcYuZxAZkMjryzFOjOmiasGMrjqFtg7xLGVXLiWFNevzWmpxCNEaHCEQ2xZxTxQa9UBvvo_26zdlzKFnaNVpGBWKakEsZE2eCJJRlVR1EMNcd3jlqefNG-nQlYrF9mIy3P6_lu-2I6eG07_dz0qpa6Cx61EsQhPfOWdtHafU=), [Business Standard Recruitment](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1AR5KhVe32gHdmMXnIUC4PNigazt5TlC0ZRlMO_Njp5gy5tGUaeTYrjMoMuxWYWagZPT2_AWqbLdLHcMmDUnwqc1WR5KYMLKmD0XR5gSfY_KVcs9FDwpr6_8hydYNv4ndSrZCirCU7p_37WfLpoG1dAC34de6O7aA4z0-0zVUXlntxl8MQB8VtdqZ8K_OJoeT-9LU6nbD6D0f13m6DaegYSza_WqM8gXDzKMtgIay5iVUVzNIXoydssNTKiYG5NkPUn0yp2M=), [Pareeksha](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwxpAU9KeroLmGSx7_zrzgesc-lI1yCmC6zJAIYJXmd8KciNpllTkK4klXN5lYpdXPj57L2pHIX9FftlWAMuCmHH5nZzaP-66UX48jJ0QeXXeYHa49HfoFlqtDmNPOmaMvLkbB5rEEwB8NPn9EnjV5P13ueQCaRH_0n0mMHvU=)).
+
+2. **Swiggy Instamart Recalibration, SAIL Stake Sale, Reliance & Lalbaba IPO:**  
+   Retail finance and IPO channels tracked Swiggy Instamart scaling back smaller-city presence, SAIL's slide on government stake-sale news, Reliance Industries' 8% December decline, Encube Ethicals billionaire coverage, and Lalbaba Engineering's $31.4M IPO anchor book ([ET Entrepreneur](https://entrepreneur.economictimes.indiatimes.com/news/swiggys-instamart-recalibrates-presence-in-smaller-cities-days-after-layoffs/136589624), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/india-s-sail-shares-drop-as-government-announces-stake-sale), [Business Standard](https://www.business-standard.com/markets/news/reliance-slips-3-trades-lower-for-third-day-down-8-thus-far-in-december-126121000642_1.html), [Dealroom](https://app.dealroom.co/news/note/lalbaba-engineering-pulls-31-4m-anchor-book-ahead-of-ipo)).
+
+3. **IT Rules Intermediary Compliance & Fintech RuPay/UPI Updates:**  
+   Legal-tech and personal-finance channels discussed MeitY intermediary compliance during national exam windows alongside new RuPay co-branded credit card rollouts and UPI updates ([Indian Kanoon](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-Q1VBtRkDVE5F0-eiYxNl7Irtka3d564nrAx_XPO5czWmJwKym6qIXfwEKjXD4tbYy7fttZl3nENzEVMlWzd-ArebUBZcetBNMdw-eH12PMXnF0pNGVNA_rpAdIE=)).

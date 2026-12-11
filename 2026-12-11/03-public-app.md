@@ -1,0 +1,14 @@
+# Public App India — Daily Trend Report
+**Date:** 2026-12-11 (IST / Asia/Kolkata)  
+**Signal Confidence:** Medium *(Verified via public hyperlocal reporting, Alt News/LiveLaw syndication & Google Trends regional RSS)*  
+
+## Top India Trends (Past 24–48 Hours)
+
+1. **Allahabad HC Strips Noida DM Medha Roopam of NSA Powers:**  
+   Major Uttar Pradesh and NCR local news traction centered on the Allahabad High Court quashing 61-year-old journalist Satyam Verma's NSA detention, calling Noida DM Medha Roopam's order *"worthy of the highest degree of derision,"* stripping her NSA powers, and ordering ₹10 lakh compensation recovered from officials' salaries ([Alt News](https://www.altnews.in/perverse-and-dictatorial-allahabad-hc-quashes-journalists-detention-strips-noida-dm-medha-roopam-of-nsa-powers/), [LiveLaw](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2m__SNxANAdfYKbv6t2ChYP-yUm2LYB8_R27TaMUZSJirhngcbJOvCjHN56yXCxW6ouUGxEG7V5m9j2T_yxjUj-s5nfeD3UnEuFzmHQ_Y1lVSdp3N8ifYivuiF4so8bxujHwPPaDBcVFbwCYnG3DmRT64YSlnE-iNq1zKA56bCIhLwT7hjIZHSUKpk1jHGoBfXd0sEGg2Qq_awxHoP8Xc_0P4dCztZ1cTvrSnQv8=)).
+
+2. **Gujarat Govt-Office Liquor Video & Visnagar Demolition Protests:**  
+   Regional Gujarat civic feeds highlighted a viral video showing liquor bottles inside a government office—prompting an official inquiry—alongside local protests in Visnagar after municipal authorities demolished a temple and gurudwara ([NDTV](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7lK_rmbzhHTAQbHfbs00Gbky3g7yrFt-ZlV63LdItEtJmaOVisyVWc1Uzosmxm51l2f9ObapuvX-R2ylOI97C2xt2WWksKMnTzk1f-ThNvz7wdeEeIsWLNtexgyeEmN89WsiSD0F6wVw=)).
+
+3. **Maharashtra School Hygiene Rules, Vaccine Rumors & State Welfare Updates:**  
+   State-level citizen feeds tracked Maharashtra's mandatory menstrual hygiene guidelines for schools, low HPV vaccine uptake linked to social rumors, Bihar CAG audit coverage, and Telugu search spikes over Andhra pension (*పింఛను*) delays ([Udayavani](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPXmG5xPEAlQq4wxbTRBMiwWE05L7o5VZsfaBt7FT2PPtbf5zUw1lZw-WIeLpxn1VDoJ-JDlxtWgnpCpx2FBqjAMgXeZaLN_r9S9AX7jW-vVPVusk-JNNht7wMj91N8pti1sxKZ6bmlj9zETqAw5O08tNFQT4cyNLEufZNuur1A0DAICXPD4YF9DjnezrkfQFNT7IpZ9I0Cp2l0zT3exS6fCoDcksPgGGHQ0-GKxWi0sug6mMS9VWJEzA=), [IndiaTimes](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0dbwX4HbhNDMYmH2iS4o9_aOa8bB93699NRw4i98IGGX7c9hwueB5qFYHQv84llHUyyMS8CueBoYICMLGeZ5ar4W2gCGYI4I8U6EAgLqwh9v6n_syyfmw_dnJzlaXR4CORuPdPgqFqEbIw90huyhIcN7efBvTchjVPPD-PjViTQ17ySKOwKirxxpVRaQ4_OiyDPKzgjG2Q0NIr_UIeqJAwcP8X8LBMw9f7jS9mNNC3SW3ErHM_z0hcSjP101R11UMnFMx6tb8de8ifD7k0c3ma0jDIUrV9e7ff2DTCk6qH05bp6lpcQ1zSJQ=), [Sakshi](https://www.sakshi.com/telugu-news/andhra-pradesh/chandrababu-government-never-ending-drama-over-new-pensions-2983569)).
