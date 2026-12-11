@@ -31,7 +31,16 @@ def main() -> int:
         print(f"Error: No Git repository found in {repo_dir}", file=sys.stderr)
         return 1
 
-    paths_to_stage = [date_label, "index.html", "dates.json", "recent-topics.md"]
+    paths_to_stage = [
+        date_label,
+        "index.html",
+        "archive.html",
+        "methodology.html",
+        "about.html",
+        "contact.html",
+        "dates.json",
+        "recent-topics.md",
+    ]
     existing_paths = [p for p in paths_to_stage if (repo_dir / p).exists()]
     if not existing_paths:
         print("Nothing to stage.")
