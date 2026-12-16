@@ -1,9 +1,45 @@
 {
-  "latest": "2026-12-11",
-  "total_days": 3,
-  "generated_at": "2026-12-11T07:12:07Z",
+  "latest": "2026-12-16",
+  "total_days": 4,
+  "generated_at": "2026-12-16T04:39:10Z",
   "maintained_by": "NCEMU vertical, I4C",
   "dates": [
+    {
+      "date": "2026-12-16",
+      "platforms_count": 10,
+      "trends_count": 30,
+      "has_music_radar": true,
+      "has_pdf": true,
+      "pdf_url": "2026-12-16/daily-report.pdf",
+      "dashboard_url": "2026-12-16/dashboard.html",
+      "trends_url": "2026-12-16/trends.json",
+      "markdown_files": [
+        "00-daily-executive-summary.md",
+        "01-x.md",
+        "02-youtube.md",
+        "03-public-app.md",
+        "04-sharechat.md",
+        "05-telegram.md",
+        "06-facebook.md",
+        "07-whatsapp.md",
+        "08-linkedin.md",
+        "09-spotify.md",
+        "10-instagram.md"
+      ],
+      "headline": "India–US Interim Trade Deal & 6.17% Retail Inflation Roil Markets",
+      "delta": {
+        "prev_date": "2026-12-11",
+        "new_platforms": [],
+        "trend_diff": 0,
+        "shared_keywords": [
+          "Market",
+          "BiggBoss",
+          "Film",
+          "Bollywood",
+          "Official"
+        ]
+      }
+    },
     {
       "date": "2026-12-11",
       "platforms_count": 10,

@@ -1,0 +1,37 @@
+# India Daily Social Media Trend Report — Executive Summary
+**Date:** 2026-12-16 (IST / Asia/Kolkata)  
+**Scan Window:** Past 24–48 hours  
+**Coverage:** 10 Platforms (`X`, `YouTube`, `Public App`, `ShareChat`, `Telegram`, `Facebook`, `WhatsApp`, `LinkedIn`, `Spotify India`, `Instagram India`)
+
+---
+
+## Top Cross-Platform Mega-Trends Today
+
+1. **India–US Interim Trade Deal & 6.17% Retail Inflation Roil Markets:**  
+   India and the United States substantially concluded negotiations on an Interim Bilateral Trade Agreement on December 14–15 on the sidelines of the G20 Summit in Miami, targeting $500 billion in bilateral trade by 2030 with lowered tariff exemptions across 1,850+ product categories. Nifty briefly topped 26,000 before MoSPI's November CPI print of **6.17%** (food inflation at 9.04%) pushed Sensex down 142.64 points to 84,459.91 and Nifty down 0.12% to 25,900.60 into a weak December 16 open ([NewsonAir](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKwc_uUboIJJ01-PkgduBk1mZJ4MSk47ftdNkpWJQuvSQk-Q19oTfWYDiWp0gnygB8Gm3If9l3Xi-hjecGnSRAIKwL-YhaWJhhnoohh2ChpX0BVczvBxkebA26NCzJqL6l8cKpm_6LVIHEgQt9f6R1gcarntM8Upn97AESUwBXMGNiox66yYNXkmbuRw_YXXCELR6ElNQcy28PS3AuG6eEQv3dF29z87XH_lK22eUMGzWpL4uZgw1h3CPG5m65jvk=), [PIB](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqDH3SIWPy0P_vMjtykkqusfxm067BXprqKYyint4X43xis7ZZPXdyjG6T3wIkSPkiQyx6awKdHsd5JSPcFzkc_rhiIOGZ-1U2J2runMjkI92wxYlj7siXiKs2XkeASzK8jWXu3OxFfmXUNOrzUUtihTRQGc5l41W-6sjxjKM=), [LiveMint](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTRO680Ai9fRS3aAYrOY8v4RRUlGxQLEfNEs08gmpnY4T1Jtn260OG1kutJVcV_GAKILpURQ8P_dXTFlIunNWPDpzCengOhl0JeqG31nKfzY9uoBHiPexTy0QHJ3YbfqFyGoWNBeSnxx0Nfj2AOBZbNF-14V4tTbhOj3I_W3wxFB1he3x-UQtmrcwB06UGD_oFkM_uvrCLu5THb3zqLwcJyzqa9ekkZBSfkZF0Ov0XrGxHbbo_u0iFtE5tjULgJg86mNWdCOIbUWgrZSVXp60nRw_HQ4igosIRdXd0xYU-TIon99XfL8ez)).
+
+2. **Shah Rukh Khan's *King* Trailer & 99th Oscars Shortlist Reactions:**  
+   Red Chillies Entertainment dropped the official trailer for Siddharth Anand's *King* (starring Shah Rukh Khan, Suhana Khan, Deepika Padukone, Abhishek Bachchan, and Anil Kapoor) on December 15 ahead of a December 24 theatrical release, driving `#KingTrailer` across X and YouTube India. Meanwhile, the 99th Academy Awards shortlists saw Indian features *Gondhal*, *Angh*, and *Ramayana (Part 1)* miss the cut, while Indian-connected shorts *We Were Here*, *The Dragon Letter*, and *Getar Hero* advanced ([NDTV](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7I85pOxW5wCrZ4gIozZ6c_-8cJYcYl2pcnL4kLexGdVhHPgy1UU3y9AZ7eEPERtMfX9WD6XufxiYPb8POErRo35eq0c-rVQRVENi5RAAiMdCp4CtIH27Fi8FTGZ69l-kjr4zHeYDnSvJYnQeG1I4CC5Ji0yUeEEnKXeQSgfMK3Wd3PVuaU_nB0eILGCg0ordcSX50QCZqeecjXoy7lAcbpjYJ-PeaL3wGXipqduDD6YG63JEc5fyy_oABlR3y2qJDLVwBYjgNR61ylN_SKAoeaC2OXJDP4fKI_w==), [Indian Express](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0yIbm577SwmTrGzccQShFLFSYn_qYEwXhcLmAxhjQo8dAN1lviHExv3cz2XwQbmxNrBuZgTvgu_vau2PAIqahMbD05Kxxn1iCFGDgcpsc5Btwmvr54wIAkiSqi4zQeILC4o9t-lOPShY3jcsBmd53-whuyqeIG23dTCn9HLe2rXNd0hyNDHRHFJY19W7VPAG-JYiU28bM97z2TobWk8smAJNrLyZuWi5jF8OS8UNpgGsoLxDu7LKCd5PJzFYoxQsuP-YjBhob_xl4FlzlrtGs)).
+
+3. **IPL 2027 Goa Mini-Auction Kickoff & Domestic Cricket Search Surge:**  
+   The IPL 2027 mini-auction opened on December 16 at ITC Grand Goa with 280+ players vying for 66 slots, LSG holding a ₹50.85 crore purse, Ben Stokes returning at a ₹2 crore base price, and Liam Livingstone's IPL retirement freeing ₹6 crore for CSK. Parallel cricket interest on Google Trends and X centered on `#INDvsSL` and Vijay Hazare Trophy performers Priyansh Arya and Manvanth Kumar ([India Today](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeocm482busDUCJQMkQnmgzfWatJmCIbZexYLnNsyIPQFCYUUIYk4a8d5Zj0ghmvBJyXCbpaYIlH3EPk9cHE4BvzaTSY8UVl51C-B65yiCuc_bgt0xIs6pFeYCNgFgnPgzVkrodMr1aBVJ6_70Xgk0sHL4PSZYKCsbYvaj4x9bHX2iGKbXYA828Jrm2NmiahGFib-hrU27E4nYxgaCfSeqfo9m1BAvm-VHHy6EeiuiKVTx0B9oML_5), [NDTV Sports](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc2Xs8QmUsW5UWLbCDaLjMwCUXrkz2iEtTNgyDd7PFbtsIFht5t4FjLcFCH9N_hhMChSufyybK8BSxHEFFYTFLhHqWvb2kjn1AwIDavUIwrZYIzBB80rnwjyLsNz-J8h51safFAttJ4yzm98xs4gi79Ju7XpinJQVI7FGSer2Rtxu4PrBXIH3GgDj8o6SK0DCVHIYi9WVHpBuclu3gd2--DldXWfeoaOUg1oHIPu53BvxMY17I)).
+
+4. **Chhattisgarh Assembly Breach, J&K 5-MLA Storm & Fact-Check Debunks:**  
+   *Sarva Adivasi Samaj* protesters breached the Chhattisgarh Assembly in Nava Raipur on December 15 over a 32% quota charter and police driver-constable aspirants clashed in Patna, while LG Manoj Sinha's five J&K Assembly nominations drew sharp opposition from CM Omar Abdullah. Meanwhile, Alt News, Factly, and Vishvas News debunked Trump's Canada motorcade falsely shared as PM Modi's, an edited Bhagwant Mann clip, an Ahmedabad communal video claim, and an AI Puri Jagannath temple monkey video ([The Hindu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcjXybtcKfVewbC8sBBTXsfLz-Qwee9HodqF33nVY-7rTrKC2qhnyHboZw9ATqcLO6nFSIaxGvLsxREhq0Q-KIqs-NoXZ-Pgo5md_lyvBM6LzC986u3aRHJDgcEyqXpV8uSaXpcqx5S2eXZDP2l89EGMaMSkKo93TY1US3jKzwKmTDO-RTao0IMKvTwqrRiU6sH3bj4KrEHvIEXqjEqEyI3K8f9d5OAAlrtur7JWhz2r_sD3VaSpJkDFMMUxJDfhI3PTdVLL5LtiqI0sGBzjI4iMXNYJfOvseUAHEmij758-mOYjtsBbRje_OGJqtDVnGCRUGk2FEVltHUVZSZZxOMkWgnCG5K), [New Indian Express](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJ9SkKv2NA7F8TsQmUGyc1kor14YWJqy7sFVed5k0D2fzUCYM7bNqzWp6KyCv-UBr7qiAi8vSgjPBGdnHs7_XXPzI8x1bZFk-YODvXLueDUQ_XfQgLHwSMDzLup2Mvu002YYLt1335DfktoKjC9lf6iHQXoKkCLX9bIXS_7qdBGxgXZW052Q0M8T7kmgAHeBCv19JH5d2buCplyLH-EZZeuxwFVEhtbT0hm7TqvtCIVNMGyc-UKboJ3M4RQTNAR39jGA==), [Alt News](https://www.altnews.in/old-video-of-trumps-motorcade-in-canada-falsely-viral-as-modis/)).
+
+---
+
+## Quick-Reference Platform Matrix
+
+| Platform | Confidence | Top India Trends Today |
+| :--- | :--- | :--- |
+| **X (Twitter)** | High | `#indiaustradedeal` & 6.17% inflation, `#KingTrailer` & 99th Oscars shortlists, IPL 2027 Goa auction & J&K 5-MLA row |
+| **YouTube** | High | SRK's *King* trailer surge, *O.M: Operation Mole* & *Toxic* fan edits, IPL 2027 mock auctions & 60s trade/CPI Shorts |
+| **Public App** | Medium | Nava Raipur Chhattisgarh Assembly breach, Patna Driver Constable aspirants clash, Jajpur block raid & INSAT-3DS TN rain alert |
+| **ShareChat** | Low (Proxy) | AI Puri Jagannath monkey & Bangladesh bridge debunks, *Sardi* winter tea/fog *Shayari*, regional comedy dubs & NY countdowns |
+| **Telegram** | Medium | IPL 2027 live purse & mock draft sheets, Bank of Maharashtra 500-post & IBPS alerts, Nifty/CPI setups & Python/AI channels |
+| **Facebook** | Medium | Trump 2025 Canada convoy viral as Modi's, edited Bhagwant Mann clip, Ahmedabad police & AI Canada flag video debunks |
+| **WhatsApp** | Low (Proxy) | AI Jagannath flag monkey & bridge forwards, Trump motorcade & fake Gowri Shaiva account, Meta–SEBI *Scam Alert* chatter |
+| **LinkedIn** | Medium | 18,000+ layoffs & "AI blame" union pushback, AI governance/cloud security "skill stacking", algorithm crackdown on AI filler |
+| **Spotify India** | High | *Alfaaz* (#1, 54d at peak), Sai Abhyankkar's *Veezha Veera* at #2 (3 Top 10 tracks), *Khat* (`+2` #7) & Karan Aujla's *Ashke* (`+2` #10) |
+| **Instagram India** | Medium | "ChatGPT Wrapped" & "What Languages Do You Speak?" Reels, *Gehra Hua* / *Dilruba* / *Veezha Veera* / *Alfaaz* wave, holiday/fashion audio |

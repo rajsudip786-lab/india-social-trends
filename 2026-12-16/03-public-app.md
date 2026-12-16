@@ -1,0 +1,14 @@
+# Public App (India Hyperlocal) — Daily Trend Report
+**Date:** 2026-12-16 (IST / Asia/Kolkata)  
+**Signal Confidence:** Medium *(Verified via national and regional news reporting of hyperlocal civic protests and viral citizen footage)*
+
+## Top India Trends (Past 24–48 Hours)
+
+1. **Chhattisgarh Assembly Breach & Vandalism in Nava Raipur (Dec 15):**  
+   Thousands of tribal protesters under the *Sarva Adivasi Samaj* banner breached security barricades during the winter session in Nava Raipur over a 15-point charter including a 32% quota and forest rights, scaling walls and damaging the Speaker's podium before police used water cannons and tear gas—producing widely shared hyperlocal clips ([The Hindu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcjXybtcKfVewbC8sBBTXsfLz-Qwee9HodqF33nVY-7rTrKC2qhnyHboZw9ATqcLO6nFSIaxGvLsxREhq0Q-KIqs-NoXZ-Pgo5md_lyvBM6LzC986u3aRHJDgcEyqXpV8uSaXpcqx5S2eXZDP2l89EGMaMSkKo93TY1US3jKzwKmTDO-RTao0IMKvTwqrRiU6sH3bj4KrEHvIEXqjEqEyI3K8f9d5OAAlrtur7JWhz2r_sD3VaSpJkDFMMUxJDfhI3PTdVLL5LtiqI0sGBzjI4iMXNYJfOvseUAHEmij758-mOYjtsBbRje_OGJqtDVnGCRUGk2FEVltHUVZSZZxOMkWgnCG5K), [New Indian Express](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmEO1fV4w67baNZalHmH23d7FkHlX_2NH0rt240Gk1T2YcczvfC4Rlx8cBOlfGyovGIppaOQHk_Dq-F_DU_8zdtDELsHWt7f4cpCmEuM77m7_6tfHoA_ZK0Xt0QmnpNrfm8IU5XtvSxAwGEitH58Q3bAWgW_rIz45eO-io0aNzJdBJiRYi6ypXTFdnuaRhziWgbxGS1Vg6_fj2_Ky67pVVnVC1iNHZfmjXUft0971wDX3ab_z50sgUzioJpG_wKL4h1A==)).
+
+2. **Bihar Police Driver Constable Aspirants Clash at JP Golambar, Patna (Dec 15):**  
+   Candidates marching from Gardanibagh toward the Chief Minister's residence demanding the filling of 4,361 Bihar Police Driver Constable posts clashed with police barricades at JP Golambar, triggering detentions and heavy street-level video circulation across Bihar ([YouTube Local News](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYiC7dUsO0o8RmaqlsK5wpevjlR0YTmYiBNwJlg8UJxY-F7UCaU3F-qX4fOrLpq0eoXfczyeWSbh6XH1YWxpULeBTl9X6kRjvpq9G2cFLw0Ry5zkhfXppujBItoN-jd-Um)).
+
+3. **Jajpur Bari Block Office Arrests & INSAT-3DS Tamil Nadu Rain Alert:**  
+   In Odisha's Jajpur district, BJD workers protesting alleged BDO corruption at the Bari block office faced late-night police raids and arrests based on CCTV footage, while INSAT-3DS satellite imagery flagging intense Indian Ocean cloud buildup and heavy Tamil Nadu rainfall topped regional hyperlocal alerts ([New Indian Express](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlgcC8OheoHdqsAPheurcnKqsHX2bUhR8xnr-AX8oV-17KlTd5cgHScxdYobpnPsiIfFz8_KXV17bsDQHHQtP9piIoLlQRzYr4zEAbiwUQwsXLfpKMrZRnLTsDnSnMsZCdIjzNIuWcY3KpNIsdSuWwZewy8QuyFC82gkNnM99nFUVX--NJrQedwn9NmAMANSuPQSsi2Uj4koFuRnMmdxyBdqaYSqvNTUQNhY9hjM07ARd5d2bSu8hX8FSljA==), [Inshorts](https://inshorts.com/en/news/intense-cloud-activity-seen-building-up-over-indian-ocean-1797334836415)).
