@@ -1,9 +1,45 @@
 {
-  "latest": "2026-12-17",
-  "total_days": 5,
-  "generated_at": "2026-12-17T04:35:35Z",
+  "latest": "2026-12-18",
+  "total_days": 6,
+  "generated_at": "2026-12-18T04:35:24Z",
   "maintained_by": "NCEMU vertical, I4C",
   "dates": [
+    {
+      "date": "2026-12-18",
+      "platforms_count": 10,
+      "trends_count": 30,
+      "has_music_radar": true,
+      "has_pdf": true,
+      "pdf_url": "2026-12-18/daily-report.pdf",
+      "dashboard_url": "2026-12-18/dashboard.html",
+      "trends_url": "2026-12-18/trends.json",
+      "markdown_files": [
+        "00-daily-executive-summary.md",
+        "01-x.md",
+        "02-youtube.md",
+        "03-public-app.md",
+        "04-sharechat.md",
+        "05-telegram.md",
+        "06-facebook.md",
+        "07-whatsapp.md",
+        "08-linkedin.md",
+        "09-spotify.md",
+        "10-instagram.md"
+      ],
+      "headline": "Avengers: Doomsday & Dune: Part Three Clash + 'Vailiyaan De Sardaar' Anthem",
+      "delta": {
+        "prev_date": "2026-12-17",
+        "new_platforms": [],
+        "trend_diff": 0,
+        "shared_keywords": [
+          "Auction",
+          "0ViewsGlitch",
+          "Meta",
+          "Views",
+          "WestBengal"
+        ]
+      }
+    },
     {
       "date": "2026-12-17",
       "platforms_count": 10,
