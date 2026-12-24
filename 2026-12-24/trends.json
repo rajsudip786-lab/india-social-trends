@@ -1,0 +1,939 @@
+{
+  "date": "2026-12-24",
+  "scan_window": "Past 24–48 hours (IST / Asia/Kolkata)",
+  "mega_trends": [
+    {
+      "title": "Kisan Diwas, Rahul Gandhi's Blocked Asansol Visit & Parliament Policy Blitz",
+      "summary": "Dec 23–24 saw #KisanDiwas / #NationalFarmersDay tributes to Chaudhary Charan Singh lead X alongside political debate after Rahul Gandhi's convoy was stopped at Niyamatpur en route to Asansol's coal mine blast site. Meanwhile, UPSC/banking Telegram channels tracked National PESA Day (30 years), National Consumer Day, the Anti-Doping (Amendment) Bill 2026, ₹1.57L cr Supplementary Demands for Grants, and SEBI scrapping the FPI Additional Disclosure Framework.",
+      "platforms": ["x", "telegram", "public_app"],
+      "sources": [
+        {
+          "label": "Indian Express",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqi7lkuPRMAUH-jqZteP_d3aB6frpbZhCmK0pCMrlu4SV_SkeTJN46Gq7gymJl18JcyJh6pSMKa8jRH9pX8831mX1thXA3vochXMcok3bxG8Lf1H1mz4CII_tKY7PpOa72qO9K9EfiYggOWbmx92zU67k311LlslthLB-C1c8x91CXXp2EOiewP4BsvvZkoxkuV1lBRI1L_tLWZJQOY8QP8Q6Tn98="
+        },
+        {
+          "label": "BankersAdda",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH31W59_HBIdD9PuhTGcuL0H5yLCoRNgFxN4aB52y4iYN2Rmdy6imG8Iq_68EXdz5aWs5V-1el7VyT2ker3BSBCZklgucGqo43T9-gn_tq5-1g773a_5Nf5evKNrJuyH9hMH2CNP-t-hVkYvla2BEaEN40WB4LtTTYgwmnyaQb-zi3CzBkIjvwpLzU="
+        },
+        {
+          "label": "Vajiram & Ravi",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7OsTlP3Dq4abeW8-bS597YoJuT85PTRSnZubVY2ZC-FeJ0ZIgLYLpegRtI838vvytslX_qpGU06NhgsnWqnuE3f8QjwoWEBlmLpgEcd4YRLa6oIlVO-Dx7-tfgiJMW3uq1Jv_6KC_ejF7dNNMTqj3tDWMtf70AR7Zws-a8Fb65quCvSM5cgI="
+        }
+      ]
+    },
+    {
+      "title": "Christmas Eve Wave: #MerryChristmas Memes, Church Security & NHRC Order",
+      "summary": "Instagram Reels surged with Mariah Carey's 'All I Want for Christmas Is You', Wham!'s 'Last Christmas' ('My Coffee Sounded Weird'), and 'Please Stop Asking Santa' workplace humor, while ShareChat pushed #फनी क्रिसमस मीम्स and ₹100 Secret Santa jokes. On the civic front, Mumbai and Pune police deployed Christmas church security and the NHRC full bench set aside a prior parental-consent order for school Christmas events.",
+      "platforms": ["instagram", "sharechat", "public_app", "whatsapp"],
+      "sources": [
+        {
+          "label": "India TV News",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0vgn3Pl4vTM-xrHB7AOFJvt81lsXUfv5H_Mm_GUfWUbcAdb4cgWXzqxDq484uRJItRidpvh9FgwtoO8JU_fq-PShdgg_HvjjLAJ_owKOpcdVmFqF_1CQSpfewfbclrudikyrSclP-XHNACp13fQnJpN64ryVFP5T5ZsV5Gi85pvyMhiUeOZOXo0wOlmnQY0k9PxKbXXlBLL_e0e0RSNeIRMedQ=="
+        },
+        {
+          "label": "Indian Express",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN4rTSwNQvZKCOUm6IBYAKIRrFgFIcvsTc10aGPvESUe5oQBpbPi-dvrFWjrebsRki7BhxCcpgVWyP92JmuA2ocIYr2en6ewI098cd5sqaYTzjGDiz2fNg5DAo5hTusVAaf6YpxMeWf1QPH8g8LbiH7hpLP72oQliFPepx1qn548-GNFO_4lfc2w4WvjK9JeOtgZhk15Hu9GrGI62wpy73YlQn92dJX77u5XpXkbfj29REeQrDv0vuug=="
+        },
+        {
+          "label": "Alt News",
+          "url": "https://www.altnews.in/parental-consent-for-christmas-in-school-nhrc-full-bench-sets-aside-priyank-kanoongos-order/"
+        }
+      ]
+    },
+    {
+      "title": "Fact-Check Blitz: CTS Cheques, ₹10 Polymer Note, AI 'Fauji' Slop & Hasina Clips",
+      "summary": "Factly debunked viral claims that existing CTS cheque books expire Jan 1, 2027, RBI/Business Today flagged fake ₹10 polymer note videos, India Today exposed AI-generated 'Fauji' impersonation accounts on Facebook/Instagram, and Alt News & Vishvas News debunked old clips falsely linked to Sheikh Hasina, Asansol protests, and Varanasi.",
+      "platforms": ["whatsapp", "facebook", "sharechat"],
+      "sources": [
+        {
+          "label": "Factly",
+          "url": "https://factly.in/rbi-has-not-announced-that-existing-cts-cheque-books-will-become-invalid-from-01-january-2027/"
+        },
+        {
+          "label": "India Today",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHicOVZEATTJ5C07rVhoDIuMOJuGEVPm3vZIWnrqJpBeRxyJlY6WipVxaVXyWUcCxRFz8kW8njnSuXe2SX91bCnJ3KD1oLHUjyOPZ1txeu27ZQEw41EtNnM61beaoDOEeJ6FkIGqZmV7eIBPYZWS9PxEpyxUq4RsEMXkObpW1ZpSXDpnoFTvIfKVbIgKBp321yxI0wp17OHrMKvQVVPVy9a2T_G9R8CynRtJm4YBsuG0QyJtD2Vt3DsW4CuEvg="
+        },
+        {
+          "label": "Vishvas News",
+          "url": "https://www.vishvasnews.com/viral/viral-car-crash-into-shop-video-is-from-bangladesh-not-varanasi/"
+        }
+      ]
+    },
+    {
+      "title": "India AI $1.78B Funding Surge & 'Skill Stackers' Hiring Shift",
+      "summary": "Year-end data showed Indian AI startups nearly doubling 2026 funding to ~$1.78 billion (Sarvam AI, Neysa, IndiaAI Mission compute) alongside ~60% YoY growth in AI engineering roles favoring multi-disciplinary 'skill stackers' across Bengaluru, Hyderabad, and Tier-2 hubs like Vijayawada.",
+      "platforms": ["linkedin", "youtube"],
+      "sources": [
+        {
+          "label": "Analytics India Mag",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3_uYzUwknLWHdDC1QzWxiCs62Wn9BRgtUhroRSvotuXBGviXlOzIcDYf4q4ny2Fy8pfni1sImvZayXC75I_A-vOllTVz2WP3B33xx9rA40dFrnWcmyBW7CAx66QDOsX5ou29I7A2erMlJZS8vcrcfX3kgD2UF2cO0lG5De8Pot48WMQ=="
+        },
+        {
+          "label": "PeopleMatters",
+          "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbgVAzBUTKTmKnn8Ezgnblf_cdwzsb7h-0Wc4Q8IuT_FaCg6s1A62USanzwVIpwrvWAZCfoSLrTNXQO1rlaEHSTvEMEEpKvHWccQci86IFnOuslAuaKXlamfSq_rD2yCMZ6-fb2RzcG2lHeZoOEV3eslTvUFcy2Vpxe1TGRoh3xj0T_rszL-k0Rm5MHS9LMVyVjJLkKTjgV4VNUXNtKH7oKCTyA2UH5D_Kg35HTzwAM3B5Ue8WT7zpTspphnZC_zGP7Y9T6G2-FPrSBJJGNqX8R3n9KQ=="
+        }
+      ]
+    }
+  ],
+  "overlap_topics": [
+    {
+      "topic": "Christmas Eve Audio, Memes, Church Security & NHRC Order",
+      "platforms": ["instagram", "sharechat", "public_app", "whatsapp"]
+    },
+    {
+      "topic": "Asansol Coal Mine Blast Fallout & Misattributed Protest Clips",
+      "platforms": ["x", "sharechat", "whatsapp"]
+    },
+    {
+      "topic": "RBI Fake ₹10 Polymer Note & CTS Cheque-Book Hoaxes",
+      "platforms": ["facebook", "whatsapp"]
+    },
+    {
+      "topic": "Sheikh Hasina Return Rumor Videos & Kolkata Airport Misattribution",
+      "platforms": ["facebook", "whatsapp"]
+    },
+    {
+      "topic": "Scout Instagram Live Record & Year-End Creator Buzz",
+      "platforms": ["x", "instagram"]
+    },
+    {
+      "topic": "'Alfaaz', 'Aeroplane', 'Arz Kiya Hai' & 'Ashke' Audio Crossover",
+      "platforms": ["spotify", "instagram"]
+    }
+  ],
+  "music_radar": {
+    "spotify_chart_date": "2026-12-22",
+    "spotify_source": {
+      "label": "Kworb Spotify India",
+      "url": "https://kworb.net/spotify/country/in_daily.html"
+    },
+    "instagram_source": {
+      "label": "IG Reels India Radar",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0vgn3Pl4vTM-xrHB7AOFJvt81lsXUfv5H_Mm_GUfWUbcAdb4cgWXzqxDq484uRJItRidpvh9FgwtoO8JU_fq-PShdgg_HvjjLAJ_owKOpcdVmFqF_1CQSpfewfbclrudikyrSclP-XHNACp13fQnJpN64ryVFP5T5ZsV5Gi85pvyMhiUeOZOXo0wOlmnQY0k9PxKbXXlBLL_e0e0RSNeIRMedQ=="
+    },
+    "spotify_top_10": [
+      {
+        "rank": 1,
+        "title": "Alfaaz (w/ Zain Zohaib)",
+        "artist": "Hamza Malik",
+        "note": "Move: = · Days: 99 · Peak: #1 (x62)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 2,
+        "title": "Aeroplane",
+        "artist": "Paal Dabba",
+        "note": "Move: = · Days: 29 · Peak: #2 (x4)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 3,
+        "title": "Dilruba Dilnasheen (w/ Siddhant Kaushal)",
+        "artist": "Rito Riba",
+        "note": "Move: = · Days: 54 · Peak: #2 (x26)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 4,
+        "title": "Veezha Veera (From \"O.M: Operation Mole\") (w/ Tippu, Arun Srinivasan)",
+        "artist": "Sai Abhyankkar",
+        "note": "Move: = · Days: 29 · Peak: #2 (x5)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 5,
+        "title": "Barsaat (w/ Roni)",
+        "artist": "Banjaare",
+        "note": "Move: = · Days: 146 · Peak: #1 (x40)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 6,
+        "title": "Arz Kiya Hai | Coke Studio Bharat",
+        "artist": "Anuv Jain",
+        "note": "Move: = · Days: 485 · Peak: #1 (x72)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 7,
+        "title": "FA FA FA (From \"O.M: Operation Mole\") (w/ Thamizh Aadhavan)",
+        "artist": "Sai Abhyankkar",
+        "note": "Move: +3 · Days: 29 · Peak: #6",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 8,
+        "title": "Ashke (w/ Mxrci)",
+        "artist": "Karan Aujla",
+        "note": "Move: = · Days: 89 · Peak: #6",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 9,
+        "title": "Gehra Hua (w/ Arijit Singh, Irshad Kamil, Armaan Khan)",
+        "artist": "Shashwat Sachdev",
+        "note": "Move: -2 · Days: 381 · Peak: #1 (x69)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 10,
+        "title": "KALYANI - Remix (w/ KDS, FIFTY4, Shreya Ghoshal)",
+        "artist": "ARJN",
+        "note": "Move: -1 · Days: 173 · Peak: #1 (x1)",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      }
+    ],
+    "instagram_trending_songs": [
+      {
+        "rank": 1,
+        "title": "All I Want for Christmas Is You",
+        "artist": "Mariah Carey",
+        "vibe": "Festive outfit reveals, winter lookbooks & 'It's Tiiiiiiime' Reels",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0vgn3Pl4vTM-xrHB7AOFJvt81lsXUfv5H_Mm_GUfWUbcAdb4cgWXzqxDq484uRJItRidpvh9FgwtoO8JU_fq-PShdgg_HvjjLAJ_owKOpcdVmFqF_1CQSpfewfbclrudikyrSclP-XHNACp13fQnJpN64ryVFP5T5ZsV5Gi85pvyMhiUeOZOXo0wOlmnQY0k9PxKbXXlBLL_e0e0RSNeIRMedQ=="
+      },
+      {
+        "rank": 2,
+        "title": "Last Christmas (Original / Lo-Fi Remix)",
+        "artist": "Wham!",
+        "vibe": "'My Coffee Sounded Weird This Morning' & cozy winter morning vlogs",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4zmJ2dJxxuQUnM_Dtsz0S1wqcOG4KhvVyi4bpVnN-CGvOG0j8T9lEviBzWCTbMI6hkgUVPfeiuxFeyYwcZ_KNfSwkm803ZmxLUv7062sxsOXBLBx-zEls042FX5K9A-YXRFcjQX8qAX3cZxYvSK6PO0g="
+      },
+      {
+        "rank": 3,
+        "title": "Alfaaz",
+        "artist": "Hamza Malik & Zain Zohaib",
+        "vibe": "Romantic lyric edits, covers & winter story Reels",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 4,
+        "title": "Aeroplane",
+        "artist": "Paal Dabba",
+        "vibe": "Tamil indie photo dumps, fast-cut edits & transition templates",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 5,
+        "title": "Arz Kiya Hai",
+        "artist": "Anuv Jain",
+        "vibe": "Acoustic storytelling, sunset travel clips & emotional text overlays",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwHdTy_bxjzk5VGLk9vh6IqTiEpLN29BQqGaaBnGw4zlpfjp3ZzJoe0OZnJBBHO8FfJptypyL9n39_J19lJn99xrfD0OZHI0QhlMFKjH0EbZJQ57MQMEs0KYpSzb9W8-yjeTvYjXuNz5yMBEl5MjQTMmYxlNU2hgYqB26QERwZVFbSiQ=="
+      },
+      {
+        "rank": 6,
+        "title": "Santa Tell Me",
+        "artist": "Ariana Grande",
+        "vibe": "Christmas party GRWM, makeup & glow-up transitions",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0vgn3Pl4vTM-xrHB7AOFJvt81lsXUfv5H_Mm_GUfWUbcAdb4cgWXzqxDq484uRJItRidpvh9FgwtoO8JU_fq-PShdgg_HvjjLAJ_owKOpcdVmFqF_1CQSpfewfbclrudikyrSclP-XHNACp13fQnJpN64ryVFP5T5ZsV5Gi85pvyMhiUeOZOXo0wOlmnQY0k9PxKbXXlBLL_e0e0RSNeIRMedQ=="
+      },
+      {
+        "rank": 7,
+        "title": "Christmas (Baby Please Come Home)",
+        "artist": "Darlene Love",
+        "vibe": "Local cafe holiday menus, small-business & tree-decor Reels",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQJ2ezQ5-arBhUyrR-2RslQN4fswuHQEoNvm9usyBaC_Hf705UH1GJurrnc_OEcPZ33hN_sbL7oRsJKfmhlqEQttN0OywqyONcJGmdpXWKk3m9I3ElZmYLs1_Pt5rCIshEO_vOnQrLDq9FEw=="
+      },
+      {
+        "rank": 8,
+        "title": "Snowman",
+        "artist": "Sia",
+        "vibe": "Hill-station winter vacation Reels (Manali/Shimla) & night-drive edits",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0vgn3Pl4vTM-xrHB7AOFJvt81lsXUfv5H_Mm_GUfWUbcAdb4cgWXzqxDq484uRJItRidpvh9FgwtoO8JU_fq-PShdgg_HvjjLAJ_owKOpcdVmFqF_1CQSpfewfbclrudikyrSclP-XHNACp13fQnJpN64ryVFP5T5ZsV5Gi85pvyMhiUeOZOXo0wOlmnQY0k9PxKbXXlBLL_e0e0RSNeIRMedQ=="
+      },
+      {
+        "rank": 9,
+        "title": "Ashke",
+        "artist": "Karan Aujla & Mxrci",
+        "vibe": "Punjabi beat-drop outfit checks, gym & car Reels",
+        "url": "https://kworb.net/spotify/country/in_daily.html"
+      },
+      {
+        "rank": 10,
+        "title": "Jingle Bell Rock (Retro Filter)",
+        "artist": "Bobby Helms",
+        "vibe": "90s film-filter family celebrations & December throwbacks",
+        "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0vgn3Pl4vTM-xrHB7AOFJvt81lsXUfv5H_Mm_GUfWUbcAdb4cgWXzqxDq484uRJItRidpvh9FgwtoO8JU_fq-PShdgg_HvjjLAJ_owKOpcdVmFqF_1CQSpfewfbclrudikyrSclP-XHNACp13fQnJpN64ryVFP5T5ZsV5Gi85pvyMhiUeOZOXo0wOlmnQY0k9PxKbXXlBLL_e0e0RSNeIRMedQ=="
+      }
+    ]
+  },
+  "platforms": [
+    {
+      "key": "x",
+      "name": "X (Twitter)",
+      "confidence": "High",
+      "trends": [
+        {
+          "title": "#KisanDiwas Tributes & Viral UP Fake Holiday Debunk",
+          "category": "Policy & Civic",
+          "summary": "#NationalFarmersDay, #KisanDiwas, and चौधरी चरण सिंह led X on Dec 23 alongside PM Modi's tributes, while officials debunked a fake notice claiming a UP public holiday.",
+          "tags": ["#KisanDiwas", "#NationalFarmersDay", "FactCheck"],
+          "sources": [
+            {
+              "label": "News24",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP6a_yrV9p1n1vlhLckBOMtnDXJINPkx7slpfoc062EHmE7OOBsxAfQ9cpg6wlUMiu6G2E7baqxpQCV1DK7m9Q3Z9V6DtHSi7W9CR58XhcpuUfNYfVPlclK9q9HMimfjh8kVUcUVEYW07HrvE5itE7ejyHDxN9caUKY4GoZI5NpRcm2pNzSTnzCW4gPRfpNCMenO-ke9TFop565AYOMRLKBwmMze5vKJb340XI8QSvP3Z6tSjnNWeMEKI6CciwXOAb4CtJsh1gn6n87qjsjB7HNotSmA07BvMe8RenLhHYKdUUQFa5okJVaO5RC97-dwHgX5fNO5JUN96z18YYBW68aoewwTEj30cFmvcxpCgadpntWQCfLiCfGFgSAoRtrVv_2k37qQ=="
+            },
+            {
+              "label": "India TV",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2uy9irDA6qUv8s51Nl5pbz4eYX24uKRcBPGwhaeEsH9-1diRPDrE7qIIMaqK6Ik4mxEzeoxaQS3TT191XRTaAKjblRkoJyiSJ1zKh9J5eBrjQh6Iq3z8fZY6X3HfLu-sN9GFJi6hK1dXCF45oSAeyEe917DaXPAUBzRjnSZ4x4qDHPdqkqqOYnNlf9b9vGaENhwqw3IyB6ZefoQTpbaa7uTR7YS6_OAJgvuE34nuSzNupUIjytU6mbNuuZ2CNpjOk_2GmFQgsWCOIC48aNrP26PQS"
+            }
+          ]
+        },
+        {
+          "title": "Rahul Gandhi's Asansol Convoy Stop, Arindam Bagchi Envoy Post & Chandigarh Polls",
+          "category": "Policy & Civic",
+          "summary": "Authorities stopping LoP Rahul Gandhi's convoy at Niyamatpur en route to Asansol sparked political debate alongside Arindam Bagchi's appointment as High Commissioner to Sri Lanka and >75% Chandigarh poll turnout.",
+          "tags": ["Asansol", "ArindamBagchi", "ChandigarhPolls"],
+          "sources": [
+            {
+              "label": "Indian Express",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqi7lkuPRMAUH-jqZteP_d3aB6frpbZhCmK0pCMrlu4SV_SkeTJN46Gq7gymJl18JcyJh6pSMKa8jRH9pX8831mX1thXA3vochXMcok3bxG8Lf1H1mz4CII_tKY7PpOa72qO9K9EfiYggOWbmx92zU67k311LlslthLB-C1c8x91CXXp2EOiewP4BsvvZkoxkuV1lBRI1L_tLWZJQOY8QP8Q6Tn98="
+            },
+            {
+              "label": "The Hindu",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHu6564tz7RU8TtZQPwree-t7Or15OAqFEzz5gm-iwjrjoDmOOmkv6toQ_pgAGfbSa7NyMoFE0-HAvuTGycy3s00N8A-YOeXhvSBIb5r5A394oJE9zFDgMF-2G2TbjX_UIVCy8S2FsqoEwjStsUXWpPzcpibEEiapxA7SIdiV-nxm4FhKPaUdL2UXThnLLYoroh"
+            }
+          ]
+        },
+        {
+          "title": "IND vs SL 1st T20I Win, Haris Rauf PSL Pay Gap & Scout Live Record",
+          "category": "Sports",
+          "summary": "India's 5-wicket T20I win over Sri Lanka in Rajkot (Abhishek Sharma), Haris Rauf's PSL pay-gap comments (1000+ Google Trends), Scout's Instagram Live record, and #Christmas tags led youth timelines.",
+          "tags": ["INDvSL", "AbhishekSharma", "Scout"],
+          "sources": [
+            {
+              "label": "Rediff",
+              "url": "https://www.rediff.com/cricket/report/give-us-money-too-haris-rauf-questions-psl-pay-gap/20261223.htm"
+            },
+            {
+              "label": "Iamrohit",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs1c3K_y4u2dOEKhv-5R0PpX44nNGCPizPBt_r6YiHFxBb-ogxk1D1peEVi6NbSZBKnrdrwCddu5s6Usq6wRaEVVctPQPZnguI2OvUpeeyVuHFDRcmRho="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "youtube",
+      "name": "YouTube",
+      "confidence": "High",
+      "trends": [
+        {
+          "title": "YouTube 2026 Year-End Trends India Commentary (GTA VI, Cricket & TN)",
+          "category": "Entertainment",
+          "summary": "Creators unpacked YouTube's 2026 Year-End Trends Report for India—covering GTA VI speculation, IPL/cricket watch-alongs, Tamil Nadu politics (TVK), and Ramayana/Dhurandhar trailer breakdowns.",
+          "tags": ["YouTube2026", "GTAVI", "Ramayana"],
+          "sources": [
+            {
+              "label": "Mashable India",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPBeg3VPI1scqXBMVtyMVA0ekUDbhXnDNFlGny0kzRKUBtzWvFKuru-niVHzQlz5GH8pMhUnHLhW-1e8gmEnhilzU44S4kwt8h1EBXkoPlNK9s9A6qCktuqqCTY6Q11ueBgFOmMnBZ_cUAyvSEluyz25W2cwyNR0iQ9q4iVFokeVSiuE7IOkcDOm9bIJQ1qvUiX8f4ujAg2obzEXpe5zH6YEqQmMmyEAHrEA6zf8Vqvw=="
+            }
+          ]
+        },
+        {
+          "title": "Indian Gaming Mainstays: Free Fire, BGMI & Narrative Playthroughs",
+          "category": "Entertainment",
+          "summary": "Total Gaming, Techno Gamerz, and Triggered Insaan anchored gaming viewership with Free Fire, BGMI, and narrative playthroughs.",
+          "tags": ["TotalGaming", "TechnoGamerz", "BGMI"],
+          "sources": [
+            {
+              "label": "YouTube",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGafm-O-yEdYEtRW0EcupElXujQNkRlqEIDD4RCzr0djKg5-ku9v4bfIeCSmFaKBSjtzusvXNGmwGZZQ5tXVGSW-83JrB-gyHxj7vEDRrRR4Byz8bDc86Z0yvqTZTNtS6l"
+            },
+            {
+              "label": "Hype.ad",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgetRMQJLHv1IJd40hIVIKcC79LY1BTU9UFgo8rI5JvEni_DoIdUTYgfnmSTSy46eH0PrxoJE7BX-G0JeuVHXBaQArHctL2nh4pW8FlJv9_MGqmQDOc5k9UiH53nsEQHn7JxzRJOHAqHS0B-lrN50="
+            }
+          ]
+        },
+        {
+          "title": "Morning Current-Affairs Streams, BPSC 72nd Dates & Samay Raina Clip",
+          "category": "Education & Exams",
+          "summary": "Daily current-affairs classes (Utkarsh Classes) and BPSC 72nd exam date (Jan 17) updates drew student views, while Samay Raina's rumor clarification trended on Google Trends India (200+).",
+          "tags": ["BPSC72", "CurrentAffairs", "SamayRaina"],
+          "sources": [
+            {
+              "label": "YouTube",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOds4qYKAxUeMbyFj4h15virXzhDmQrO8LQMt9QmODl2U4BtAbcM2FHX8oeGd8l-t-p9XvFq9C_XBLNS3nM7rqBDo5NcmU98t3YlXDI8Qjg-L-eXr7SSCBX9wRIpJ2rAIU"
+            },
+            {
+              "label": "India TV",
+              "url": "https://www.indiatv.in/entertainment/ott/samay-raina-breaks-silence-on-reports-of-bollywood-actress-inviting-him-home-while-husband-was-away-2026-12-22-1261036"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "public_app",
+      "name": "Public App",
+      "confidence": "Medium",
+      "confidence_note": "Geo-fenced hyperlocal feeds; sourced from regional press & Public App citizen dispatches",
+      "trends": [
+        {
+          "title": "Fatehpur Temple Brass-Bell Theft & Bhadohi Tehsil Diwas Clash (UP)",
+          "category": "Policy & Civic",
+          "summary": "Outrage in Fatehpur over 1.3-quintal brass bell thefts at Durga and Mahadev temples, Bhadohi Tehsil Diwas BJP–SDM friction, and dense-fog alerts across 50+ UP districts dominated local feeds.",
+          "tags": ["Fatehpur", "Bhadohi", "UPFog"],
+          "sources": [
+            {
+              "label": "Public App Fatehpur",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH15yyPCmAgRPDw3QCXbCUSXSsWDc3wjRBpYn5b_FlT11pPP0PmfdaK3HvsEsI8pClnkivT5cNI_hcGh3ohDz5EDSwmvcuUQCeMOjhZxN9AtNatzqXZoBTNRqU4Qw=="
+            },
+            {
+              "label": "Public App Bhadohi",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEh0_T4nsD9o4AWEl1320h9-ERJ0FsilXtVtw4tQ1ngtLXKmhvJ1tv0jV6xdfIqRIYWbgio74Elw7DXKHB1N-veizT_kPlFdGrlX_ljgq1sxRHVIpz4FjIWsg=="
+            }
+          ]
+        },
+        {
+          "title": "Mumbai & Pune Christmas Church Security + Pune Highway Accountability",
+          "category": "Policy & Civic",
+          "summary": "Mumbai and Pune police rolled out Dec 24–25 church security deployments, while Pune commuters demanded accountability on Hadapsar Pune–Solapur highway gridlocks and road contracts.",
+          "tags": ["MumbaiPolice", "PuneTraffic", "ChristmasSecurity"],
+          "sources": [
+            {
+              "label": "Indian Express",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN4rTSwNQvZKCOUm6IBYAKIRrFgFIcvsTc10aGPvESUe5oQBpbPi-dvrFWjrebsRki7BhxCcpgVWyP92JmuA2ocIYr2en6ewI098cd5sqaYTzjGDiz2fNg5DAo5hTusVAaf6YpxMeWf1QPH8g8LbiH7hpLP72oQliFPepx1qn548-GNFO_4lfc2w4WvjK9JeOtgZhk15Hu9GrGI62wpy73YlQn92dJX77u5XpXkbfj29REeQrDv0vuug=="
+            },
+            {
+              "label": "eSakal",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF89yLooRpJihJC_zplrLa3D2op8EvAl873BcwtNm-SQb-ITHfsZV6OaTxYU_nQimr3D4wt2FlcbswySOFrKZ2OauxpM45Cgw0TOFenGSX_46Cx4BaFsI-3oSsSIp1Gmpa7EB_Sf_UJ4IKUEgn2s_MtPabP811hhkiRgwstH9v_PrDAclN_sBU5fWt3bQMY61N9-XEOQizSxkBDeFVYJXdf-NeARucU5IepDwbHV_wndZ_zwMejVEeL2bN7HTmDbv_nfikl3Az26LV08euyIE1MioghLkWX1ns1jhhWp4i8BfNc5YlWnrd_1dmYx3ECdtXVSmzXZhGooFSwm5oZCkowrQVEIYWUofTcNGKF0n71R01og-r8xPaj99aVWW-FdA4GOD9-xzTL5B2eha4XPFNq6O5_Kn2WjsntXltTT1vamzCtkiw="
+            }
+          ]
+        },
+        {
+          "title": "Bihar Updates: Nalanda Anti-Drug Drive, 238 Youth Appointments & BPSC",
+          "category": "Policy & Civic",
+          "summary": "Nalanda Nasha Mukt Bharat prep, CM Samrat Choudhary distributing 238 appointment letters, and BPSC announcing Jan 17 dates for the 72nd exams drove Bihar regional views.",
+          "tags": ["Bihar", "Nalanda", "BPSC"],
+          "sources": [
+            {
+              "label": "Public App Nalanda",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC6LLyMb60FtlnZHwP8SPkuFDKEoQz7eQnQw6Qdjt994kxkNnE5pyVGdyEy4qKMmXmSONxPVYvwvQQSSxlya_3NHpEYjtM1HoMzOEREHbhGGYbVecdbz0wOrkU"
+            },
+            {
+              "label": "Amar Ujala",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl9qohAijtCyhg2mXX650ORuqxCAGC2pSyUg9fLVuqiTsGgUj4tT5FWDjDV1VxmrUnQNiqhfnBTHMIe157_IL8Mim1vFr7pqC4NCPL2pT1d3ew7nypcPXcyA7MN71jYAu3bQFs-HqpoK1GqTwmwPdbpX2EJOiejEgcTcvCj1FriHSVPhDngkvrsTbJE_GJOxYuZLHS6AbP6MOKwuGv_fsR38Kbv9g6KFfaVxo_aPw="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "sharechat",
+      "name": "ShareChat",
+      "confidence": "Medium",
+      "confidence_note": "Login-walled regional feeds; inferred from ShareChat public tags & Vishvas News Hindi fact-checks",
+      "trends": [
+        {
+          "title": "#फनी क्रिसमस मीम्स & Desi 'Secret Santa' Budget Humor",
+          "category": "Lifestyle & Culture",
+          "summary": "Hindi and regional feeds surged with #फनी क्रिसमस मीम्स and #MerryChristmas jokes about Santa in Indian traffic and ₹100 Secret Santa office budgets.",
+          "tags": ["ChristmasMemes", "SecretSanta", "ShareChat"],
+          "sources": [
+            {
+              "label": "ShareChat Christmas",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwVnFi8MquvHDvGx-7OGOaL4H84Rf-UjeeDrk3oUBujvFZdEXICCHjkPQkEzftEwtweK1eGVZcpQIMITDo-11UvFtgQPElkQR-Pj1n72lCtBWapI0j96r9H0maiwwvTy-g4whPe4JjkkpV4DM="
+            }
+          ]
+        },
+        {
+          "title": "Peak North India Winter (Sardi), Razai & Tapri Chai Statuses",
+          "category": "Lifestyle & Culture",
+          "summary": "Hindi, Bhojpuri, and Haryanvi creators shared cold-wave humor on five-sweater layering, skipping baths, foggy tapri chai, and year-end chatroom countdowns.",
+          "tags": ["WinterMemes", "TapriChai", "RegionalStatus"],
+          "sources": [
+            {
+              "label": "ShareChat Winter",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoezhgZhrPbehloazyafXmIwzzaf_Tf-3bCTdlI4gtMgvsETnIg5sJTQS7cx5lY1b33Ee1UhQUYEv_2HB02BMLOzHEDQqKI5UZtR4xmhm610ENxIL7BvEYYkS0U_Q5f_bto5JkHd397JeZXEOzzrt76q1SA-k1kn-i_xlzFPk97ezQ2x_3JB9VLo6xLPZJ_CsrzpLk0uIckIxN2KFDtFFg_8Er8MXWELTWUayzywrWOmEo755gwo2z8zZzoTrk8wQNgg=="
+            }
+          ]
+        },
+        {
+          "title": "Varanasi Car Crash & Asansol Mine Protest Misattributions Debunked",
+          "category": "Policy & Civic",
+          "summary": "Vishvas News debunked a Bangladesh runaway car-crash video passed off as Varanasi and Maharashtra's Bhanoba Yatra footage misrepresented as an Asansol coal-mine protest.",
+          "tags": ["VishvasNews", "VaranasiHoax", "AsansolFactCheck"],
+          "sources": [
+            {
+              "label": "Vishvas News Varanasi",
+              "url": "https://www.vishvasnews.com/viral/viral-car-crash-into-shop-video-is-from-bangladesh-not-varanasi/"
+            },
+            {
+              "label": "Vishvas News Asansol",
+              "url": "https://www.vishvasnews.com/society/fact-check-maharashtra-bhanoba-yatra-video-misrepresented-as-asansol-coal-mine-accident-protest/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "telegram",
+      "name": "Telegram",
+      "confidence": "Medium",
+      "confidence_note": "Public channel ecosystems tracked via UPSC/IBPS digests, SEBI/Parliament updates & Google Trends",
+      "trends": [
+        {
+          "title": "UPSC/SSC Dec 24 Digests: PESA at 30, Anti-Doping Bill & Barabar Caves",
+          "category": "Education & Exams",
+          "summary": "Study channels shared Dec 24 PDFs on National Consumer Day, 30 years of the PESA Act, the Anti-Doping (Amendment) Bill 2026, ₹1.57L cr Supplementary Demands, and Barabar–Nagarjuni Caves' UNESCO Tentative listing.",
+          "tags": ["PESADay", "AntiDopingBill", "UPSCDigest"],
+          "sources": [
+            {
+              "label": "Adda247",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhTd8jFDsM_m4wHKHp1HVvKQik29IgKjrqo10cvREm3DkPM0MKlv1khUzbOSlxzgftFi8gp8PtkA_dlWIeIm2auziQkucRkf4YwYfUsMaVgwLyxY7RyY1wgA=="
+            },
+            {
+              "label": "AffairsCloud",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq_HY30H9Xgf92Hhs7faZEpAYkByLA3Y0j_CkLvenAW2ts9I6wt9iIdbanG4YRWkOhs95WJqbnPlioNNqPzO-UoPjtPNT6JGysw-VNzghoKNBGcln-PsDxY1j4Gfz2YGy3FL27CMKfxHOWCmmTymaX"
+            }
+          ]
+        },
+        {
+          "title": "SEBI Scraps FPI Additional Disclosure Rule & 3 New GST Bills",
+          "category": "Markets & Business",
+          "summary": "Banking and finance channels unpacked SEBI replacing the 2023 FPI Additional Disclosure Framework with a company-based framework, plus three GST compliance-easing Bills in Lok Sabha.",
+          "tags": ["SEBI", "FPI", "GSTBills"],
+          "sources": [
+            {
+              "label": "Vajiram & Ravi",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7OsTlP3Dq4abeW8-bS597YoJuT85PTRSnZubVY2ZC-FeJ0ZIgLYLpegRtI838vvytslX_qpGU06NhgsnWqnuE3f8QjwoWEBlmLpgEcd4YRLa6oIlVO-Dx7-tfgiJMW3uq1Jv_6KC_ejF7dNNMTqj3tDWMtf70AR7Zws-a8Fb65quCvSM5cgI="
+            },
+            {
+              "label": "The Hindu",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTJ-HZ4iT7LUK5ziHaBq6Rjc2HRKuW7nS29an6bqYnU5v-PUzzzHrB5x71CPEmHNfRDcpQ0LEr47e77UaWLpcz_QggeWDACrp6YzjqO5YyElixg7ef7iTT27pceVX2xfH9wmPcflCrgPc5Ocux_tjj8jh4ttBqX2LX20A6WHV7QdJoaozPNH-uZdV3wX1Mb-4Z"
+            }
+          ]
+        },
+        {
+          "title": "22K Gold Rate (2000+ Google Trends) & Cautious Sensex/Nifty Open",
+          "category": "Markets & Business",
+          "summary": "Trading channels tracked 22k gold rate searches (2000+ Google Trends), Taiwan index gains (2000+), and cautious Sensex/Nifty action around Eicher Motors, TVS Motor, NHPC, and BlueStone.",
+          "tags": ["GoldRate", "SensexNifty", "Markets"],
+          "sources": [
+            {
+              "label": "BusinessLine",
+              "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece"
+            },
+            {
+              "label": "HDFC Sky",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAdHXXL3E51I394JI1WJpDLRpbMFOj-wacgGfJXZQXgQRq8RDeRcG56vCMsu6FXMln-XZmOXpSvoFQwvgqHeQvc_PAPmCgBE6opohiaNdkAGwkJ26aGQyejgjyMlCbnVIcxAIkVLCyJS7e3LYIZJhee4TxZai0YpHJhGoviOkXax3NPs3SwHeQzDvE3n5KhWQkm-rfax2cmyEccZwZVlXWpfdSKHI8U69AdmEICgTqYQwP50Sr7qUv4rijDmAxpiS6ggN8IA=="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "facebook",
+      "name": "Facebook",
+      "confidence": "Medium",
+      "confidence_note": "Login-walled feeds; tracked via India Today investigations & Alt News/Factly monitors",
+      "trends": [
+        {
+          "title": "AI-Generated 'Fauji' Slop & Uniform Impersonation Accounts Exposed",
+          "category": "Tech & AI",
+          "summary": "India Today's Fact Check unit exposed dozens of Facebook and Instagram accounts using AI-generated female military/police personas ('Fauji' slop) to farm Reels engagement and funnel subscribers.",
+          "tags": ["AISlop", "FaujiAccounts", "MetaIndia"],
+          "sources": [
+            {
+              "label": "India Today",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHicOVZEATTJ5C07rVhoDIuMOJuGEVPm3vZIWnrqJpBeRxyJlY6WipVxaVXyWUcCxRFz8kW8njnSuXe2SX91bCnJ3KD1oLHUjyOPZ1txeu27ZQEw41EtNnM61beaoDOEeJ6FkIGqZmV7eIBPYZWS9PxEpyxUq4RsEMXkObpW1ZpSXDpnoFTvIfKVbIgKBp321yxI0wp17OHrMKvQVVPVy9a2T_G9R8CynRtJm4YBsuG0QyJtD2Vt3DsW4CuEvg="
+            }
+          ]
+        },
+        {
+          "title": "Out-of-Context 17s Rahul Gandhi Clip & Sheikh Hasina Video Debunks",
+          "category": "Policy & Civic",
+          "summary": "Alt News debunked a 17-second clipped Rahul Gandhi rally Reel and old/unrelated videos falsely claiming to show former Bangladesh PM Sheikh Hasina's return.",
+          "tags": ["AltNews", "ClippedVideo", "SheikhHasina"],
+          "sources": [
+            {
+              "label": "Alt News Gandhi",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLjbX9OPv16GFwHcAqVRDGq53VtN7Oy4t0UgVPODLOcp80-zx2CzpofinutULZKmiVrsneaEPrMMi7CJtFz4mdCCpEd7kasoe6UtuK5NlbNK4QEy7ZrxP17Ysv9TS0iAZJbUDHGB0fGJ7HjITShMKRFD_DQGmwww47efr4Um7va2Sf9kEq_VF_u0Um_zwtlqFpzaHo6xd64FPB7hWaGl_q"
+            },
+            {
+              "label": "Alt News Hasina",
+              "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/"
+            }
+          ]
+        },
+        {
+          "title": "Fake ₹10 Polymer Banknote Video & AI Burj Khalifa Collapse Hoax",
+          "category": "Policy & Civic",
+          "summary": "RBI and fact-checkers warned against a fake video claiming a new ₹10 polymer note was launched, alongside AI-generated clips claiming Dubai's Burj Khalifa collapsed.",
+          "tags": ["FakeCurrency", "BurjKhalifaHoax", "FactCheck"],
+          "sources": [
+            {
+              "label": "Business Today",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6bga2L4ESOVg_ei71EYsSV1S9RDR1p_RooJAirciHJyAqD-nrCISDJPETkaUqAHEXP6UK3YOaew8AoQhI57UvYgE0-jGjufd0j8Pl1OJ3L4iu3S3gO18g4FicMmk2G2ykrtWRXYIBi9p_OMsIYNgbwsNCEAfv-pY8wWlbzDOHc0J2AWIIUfCbXNxmtOesPE8eDCOkha9T-wJG3dIZvWWgoRXBS1WThEX298gFYfxzFEtJfUHSJhlXvAMlJaTDCthJOMR2Efa1"
+            },
+            {
+              "label": "NewsMeter",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAfps2ibo3_J4xIEXiku2U86g6unC48FOBIdDFNYcZb2EJI7lAmvRIQ4H4_6BMXeHle-WcQR4pkpGYbXK0YFIsfXJTJ86t-yrZhCxqf2QnnFtYmzyp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "whatsapp",
+      "name": "WhatsApp",
+      "confidence": "Medium",
+      "confidence_note": "End-to-end encrypted; tracked via Alt News, Factly & Vishvas News Dec 23–24 RSS debunks",
+      "trends": [
+        {
+          "title": "Fake Jan 1, 2027 CTS Cheque-Book Invalidation & ₹10 Polymer Note Claims",
+          "category": "Markets & Business",
+          "summary": "Factly debunked forwards claiming RBI will invalidate existing CTS cheque books on Jan 1, 2027, alongside warnings against fake ₹10 polymer note videos.",
+          "tags": ["CTSCheque", "RBIFactCheck", "WhatsAppForwards"],
+          "sources": [
+            {
+              "label": "Factly CTS",
+              "url": "https://factly.in/rbi-has-not-announced-that-existing-cts-cheque-books-will-become-invalid-from-01-january-2027/"
+            }
+          ]
+        },
+        {
+          "title": "Sheikh Hasina Return Rumors & Amit Shah Patna Clip Misattribution",
+          "category": "Policy & Civic",
+          "summary": "Alt News and Vishvas News debunked old clips viral amid Sheikh Hasina return rumors—including Amit Shah arriving in Patna falsely labeled as Kolkata airport.",
+          "tags": ["SheikhHasina", "VishvasNews", "AltNews"],
+          "sources": [
+            {
+              "label": "Alt News",
+              "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/"
+            },
+            {
+              "label": "Vishvas News",
+              "url": "https://www.vishvasnews.com/politics/fact-check-viral-clip-claiming-bangladeshi-leaders-at-kolkata-airport-is-actually-amit-shah-arrival-in-patna/"
+            }
+          ]
+        },
+        {
+          "title": "NHRC School Christmas Order Clarification, Meerut Clip & Varanasi Hoax",
+          "category": "Policy & Civic",
+          "summary": "Alt News reported the NHRC full bench setting aside Priyank Kanoongo's school Christmas parental-consent order, while Factly and Vishvas News debunked fake Meerut court and Varanasi car-crash clips.",
+          "tags": ["NHRC", "ChristmasSchool", "Factly"],
+          "sources": [
+            {
+              "label": "Alt News NHRC",
+              "url": "https://www.altnews.in/parental-consent-for-christmas-in-school-nhrc-full-bench-sets-aside-priyank-kanoongos-order/"
+            },
+            {
+              "label": "Factly Meerut",
+              "url": "https://factly.in/this-video-does-not-show-sahil-shukla-accused-in-the-meerut-blue-drum-murder-case-appearing-fearless-in-court/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "linkedin",
+      "name": "LinkedIn",
+      "confidence": "High",
+      "trends": [
+        {
+          "title": "Indian AI Startups Nearly Double 2026 Funding to ~$1.78 Billion",
+          "category": "Tech & AI",
+          "summary": "Indian AI startups pulled in ~$1.78 billion across 2026 equity rounds—led by Sarvam AI, Neysa, Gnani.ai, and Soket AI building sovereign models and IndiaAI Mission compute.",
+          "tags": ["IndiaAI", "SarvamAI", "StartupFunding"],
+          "sources": [
+            {
+              "label": "Analytics India Mag",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3_uYzUwknLWHdDC1QzWxiCs62Wn9BRgtUhroRSvotuXBGviXlOzIcDYf4q4ny2Fy8pfni1sImvZayXC75I_A-vOllTVz2WP3B33xx9rA40dFrnWcmyBW7CAx66QDOsX5ou29I7A2erMlJZS8vcrcfX3kgD2UF2cO0lG5De8Pot48WMQ=="
+            },
+            {
+              "label": "Indian Startup News",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0M90PdAfHsyuUPTo5szLptpn1hn5a4IFViMQWcQ7ZAjCiM559kE8CIZuJpV2nGyLRwfZXmgYiobBS8RVNFIarvh2fkLiuz4WtebWIWn9cig6rvczaF198S8JUt2jUuv4tTfF09w3YrxhRDlgrlL_WDZEbVkTB0D_nYfocKMties_u7cmgA1pq0BfU6qcv-iYt2LyLuKEFfQ=="
+            }
+          ]
+        },
+        {
+          "title": "Rise of 'Skill Stackers' & ~60% YoY AI Engineering Job Growth",
+          "category": "Workplace & Careers",
+          "summary": "Recruiters increasingly favored 'skill stackers' pairing AI Agents and ML with business acumen, as Indian AI engineering listings grew ~60% YoY across Bengaluru, Hyderabad, and Vijayawada.",
+          "tags": ["SkillStackers", "AIHiring", "TechCareers"],
+          "sources": [
+            {
+              "label": "PeopleMatters",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbgVAzBUTKTmKnn8Ezgnblf_cdwzsb7h-0Wc4Q8IuT_FaCg6s1A62USanzwVIpwrvWAZCfoSLrTNXQO1rlaEHSTvEMEEpKvHWccQci86IFnOuslAuaKXlamfSq_rD2yCMZ6-fb2RzcG2lHeZoOEV3eslTvUFcy2Vpxe1TGRoh3xj0T_rszL-k0Rm5MHS9LMVyVjJLkKTjgV4VNUXNtKH7oKCTyA2UH5D_Kg35HTzwAM3B5Ue8WT7zpTspphnZC_zGP7Y9T6G2-FPrSBJJGNqX8R3n9KQ=="
+            },
+            {
+              "label": "Indian Express",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvychuTkcHEc1BaJDyry4idl8xqFm8oufgaXP0VA3PxoYYqOfTJvMaTs8fydJvD3NHnKMGKtMAXaHp06DfplqwkAioy9KRIgKk4KGXftMDUTqxy0YTTQxGnmfSiWITp-H6eU1d0HmkEkOf50SCB-opySEQggO-o-9Ncgb-9smL8KtC8afzR3VOoHr5tGTvP39o2VXpfkPynLbmK-muBwAtP9VkY_up0OE9N_2c3oHJ80GoskizhsWa2HBaVB80nkYa8q_DLpiPTU9k"
+            }
+          ]
+        },
+        {
+          "title": "LinkedIn 2026 Top Startups (Arrowhead, Emergent) & Holiday Work Humor",
+          "category": "Workplace & Careers",
+          "summary": "Voice-AI startup Arrowhead and Emergent drew talent interest from LinkedIn's 2026 Top Startups India list, alongside 'Please Stop Asking Santa' year-end desk humor.",
+          "tags": ["TopStartupsIndia", "Arrowhead", "WorkCulture"],
+          "sources": [
+            {
+              "label": "Emergent",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFG7XphmS3N8SvKWshWD-BbIp_aHumknfLS2gyJlTfV8xhH0yN6fWgLDbNRPt_aQAj310VbdF4xqw8l6F_3RdNBUErpIEhapMZ1CeU-hN7liMzA4HRdfJy_IstwhQTj70O16V5FG92N4TL4L0rBD5kbLM="
+            },
+            {
+              "label": "Newengen",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFllpO5xJjL-wVXoJwZDQyP__dJvFo1nuthegn1HJFRhkVMKQraR4Z--Z9RQ8Km56y_VRBsC3QsjE_YHZAR4tMsBPNqX061MDHuO0jKsfK3XNOUytHB0cGyiSBiJwDPYYErFhjQ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "spotify",
+      "name": "Spotify India",
+      "confidence": "High",
+      "trends": [
+        {
+          "title": "'Alfaaz' Hits 62 Days at #1 as Paal Dabba's 'Aeroplane' Holds #2",
+          "category": "Music & Audio",
+          "summary": "On Kworb's 2026-12-22 Spotify India chart, Hamza Malik's 'Alfaaz' logged 62 days at #1 (99 days charted), while Paal Dabba's 'Aeroplane' held #2 above Rito Riba's 'Dilruba Dilnasheen' (#3).",
+          "tags": ["Alfaaz", "Aeroplane", "SpotifyIndia"],
+          "sources": [
+            {
+              "label": "Kworb India",
+              "url": "https://kworb.net/spotify/country/in_daily.html"
+            }
+          ]
+        },
+        {
+          "title": "Sai Abhyankkar's 'FA FA FA' Jumps +3 to #7 Alongside 'Veezha Veera' (#4)",
+          "category": "Music & Audio",
+          "summary": "O.M: Operation Mole soundtracks powered Sai Abhyankkar's dual Top 10 run, with 'FA FA FA' climbing +3 spots to #7 and 'Veezha Veera' holding #4.",
+          "tags": ["FAFAFA", "SaiAbhyankkar", "OperationMole"],
+          "sources": [
+            {
+              "label": "Kworb India",
+              "url": "https://kworb.net/spotify/country/in_daily.html"
+            }
+          ]
+        },
+        {
+          "title": "Malayalam–Hindi 'KALYANI - Remix' & Dhurandhar Hold Top 10",
+          "category": "Music & Audio",
+          "summary": "ARJN's 'KALYANI - Remix' (#10) and Shashwat Sachdev's 'Gehra Hua' (#9) anchored film/remix listening alongside Banjaare's Haryanvi wave ('Barsaat' #5; Wrapped #1 'Bairan').",
+          "tags": ["KalyaniRemix", "GehraHua", "Bairan"],
+          "sources": [
+            {
+              "label": "Kworb India",
+              "url": "https://kworb.net/spotify/country/in_daily.html"
+            },
+            {
+              "label": "Songray",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTBYXsHy4vdEcjG1QyipYJ8EGVISHeGFJc6vCr2KSxRG_gvX5RyWfm6giKi0KYndW-FWqL902Y-nFuYVR5Vf1al7TzgiwEQnQwZ0PvfQgJ9jLxKojFUv9N5v1wveKaL-vPyAL0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "instagram",
+      "name": "Instagram India",
+      "confidence": "Medium",
+      "confidence_note": "Meta provides no public Reels audio API; synthesized from Reels trend trackers & Spotify/YouTube signals",
+      "trends": [
+        {
+          "title": "Christmas Eve Audio Takeover & 'My Coffee Sounded Weird This Morning'",
+          "category": "Music & Audio",
+          "summary": "Creators paired Wham!'s 'Last Christmas' with coffee-stirring audio-cut jokes alongside Mariah Carey 'It's Tiiiiiiime' reveals and Sia's 'Snowman' hill-station travel dumps.",
+          "tags": ["LastChristmas", "MariahCarey", "HolidayReels"],
+          "sources": [
+            {
+              "label": "Nuelink",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4zmJ2dJxxuQUnM_Dtsz0S1wqcOG4KhvVyi4bpVnN-CGvOG0j8T9lEviBzWCTbMI6hkgUVPfeiuxFeyYwcZ_KNfSwkm803ZmxLUv7062sxsOXBLBx-zEls042FX5K9A-YXRFcjQX8qAX3cZxYvSK6PO0g="
+            },
+            {
+              "label": "India TV News",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq0vgn3Pl4vTM-xrHB7AOFJvt81lsXUfv5H_Mm_GUfWUbcAdb4cgWXzqxDq484uRJItRidpvh9FgwtoO8JU_fq-PShdgg_HvjjLAJ_owKOpcdVmFqF_1CQSpfewfbclrudikyrSclP-XHNACp13fQnJpN64ryVFP5T5ZsV5Gi85pvyMhiUeOZOXo0wOlmnQY0k9PxKbXXlBLL_e0e0RSNeIRMedQ=="
+            }
+          ]
+        },
+        {
+          "title": "'Please Stop Asking Santa', Subtle Wishlists & Photo-Inside-a-Photo Recaps",
+          "category": "Entertainment",
+          "summary": "Professionals posted 'Please stop asking Santa for an awesome [job]' humor while lifestyle accounts used zooming 'Photo-Inside-a-Photo' loops and 'Things I'm Leaving Behind in 2026' templates.",
+          "tags": ["StopAskingSanta", "2026Recap", "ReelsTrends"],
+          "sources": [
+            {
+              "label": "Newengen",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFllpO5xJjL-wVXoJwZDQyP__dJvFo1nuthegn1HJFRhkVMKQraR4Z--Z9RQ8Km56y_VRBsC3QsjE_YHZAR4tMsBPNqX061MDHuO0jKsfK3XNOUytHB0cGyiSBiJwDPYYErFhjQ"
+            },
+            {
+              "label": "Later",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5ea7-3myOhh_hfWDtkw4R-3ia7E04aaGj1KBYkMrDdTHEUDIknfwdo6Ym8SWpmDaTLz1onOuLOhn3fQOhrYXWUJrpbzJrFRXlLqDjPaqYhLrc0vQIuoLJm-lVrZkqVThFyMI="
+            }
+          ]
+        },
+        {
+          "title": "Scout's Instagram Live Record & Indie/Tamil Audio Crossover",
+          "category": "Entertainment",
+          "summary": "Gaming creator Scout's reported Instagram Live viewership record sparked creator buzz, while 'Alfaaz', 'Aeroplane', and 'Arz Kiya Hai' anchored non-holiday Reels.",
+          "tags": ["Scout", "Alfaaz", "Aeroplane"],
+          "sources": [
+            {
+              "label": "Iamrohit",
+              "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHs1c3K_y4u2dOEKhv-5R0PpX44nNGCPizPBt_r6YiHFxBb-ogxk1D1peEVi6NbSZBKnrdrwCddu5s6Usq6wRaEVVctPQPZnguI2OvUpeeyVuHFDRcmRho="
+            },
+            {
+              "label": "Kworb India",
+              "url": "https://kworb.net/spotify/country/in_daily.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "live_api_signals": {
+    "google_trends_india": {
+      "source_url": "https://trends.google.com/trending/rss?geo=IN",
+      "items": [
+        {
+          "query": "मलाइका अरोड़ा खान",
+          "traffic": "200+",
+          "pub_date": "Wed, 23 Dec 2026 22:00:00 -0800",
+          "headline": "पति की गैरमौजूदगी में एक्ट्रेस ने समय रैना को बुलाया घर? कॉमेडियन ने अफवाहों पर तोड़ी चुप्पी, बताया सच",
+          "news_source": "India TV Hindi",
+          "url": "https://www.indiatv.in/entertainment/ott/samay-raina-breaks-silence-on-reports-of-bollywood-actress-inviting-him-home-while-husband-was-away-2026-12-22-1261036"
+        },
+        {
+          "query": "கனடா",
+          "traffic": "200+",
+          "pub_date": "Wed, 23 Dec 2026 22:00:00 -0800",
+          "headline": "கனடாவில் குடியேற்ற விதிகள் தீவிரம்: நாடு கடத்தப்படும் பட்டியலில் 11,000 இந்தியர்கள்",
+          "news_source": "Dinamalar",
+          "url": "https://www.dinamalar.com/news/world-tamil-news/immigration-rules-tighten-in-canada-11000-indians-on-deportation-list/4412098"
+        },
+        {
+          "query": "ಎಂಸಿ ಸ್ಟ್ಯಾನ್",
+          "traffic": "200+",
+          "pub_date": "Wed, 23 Dec 2026 22:00:00 -0800",
+          "headline": "Bigg Boss ಟ್ರೋಫಿ ಟಾಯ್ಲೆಟ್​ಗೆ ಎಸೆದ ವಿನ್ನರ್​: ಕನ್ನಡ ಷೋ ಕುರಿತು ನಟ ವಿನಯ್​ ಗೌಡ ಹೇಳಿದ್ದೇನು?",
+          "news_source": "Asianet News Kannada",
+          "url": "https://kannada.asianetnews.com/entertainment/mc-stan-dumps-bigg-boss-16-trophy-in-toilet-actor-vinay-gowda-reacts-to-this-suc/articleshow-7twlgmx"
+        },
+        {
+          "query": "ಡಿ ಕೆ ಶಿವಕುಮಾರ್",
+          "traffic": "500+",
+          "pub_date": "Wed, 23 Dec 2026 21:50:00 -0800",
+          "headline": "ಮೇಕೆದಾಟು ಬೇಡ, ಹೊಗೇನಕಲ್‌ ಬಳಿ ಡ್ಯಾಂ ನಿರ್ಮಿಸಿ; ಸಂಸತ್ತಿನಲ್ಲಿ ತ.ನಾಡು ಸಂಸದರ ಪಟ್ಟು",
+          "news_source": "Asianet News Kannada",
+          "url": "https://kannada.asianetnews.com/india-news/karnataka-tamil-nadu-cauveri-dispute-mekedatu-project-parliament-debate-hogenakkal-dam-sat/articleshow-c2495mv"
+        },
+        {
+          "query": "nikin jose",
+          "traffic": "500+",
+          "pub_date": "Wed, 23 Dec 2026 21:50:00 -0800",
+          "headline": "Cricket is slowly turning into a sixes game: Nikin Jose reinventing on and off the field",
+          "news_source": "The Hindu",
+          "url": "https://www.thehindu.com/sport/cricket/nikin-jose-cricket-turning-into-sixes-game-reinventing-on-and-off-field/article71845262.ece"
+        },
+        {
+          "query": "nasser hussain",
+          "traffic": "1000+",
+          "pub_date": "Wed, 23 Dec 2026 21:50:00 -0800",
+          "headline": "'Give Us Money Too': Haris Rauf Questions PSL Pay Gap",
+          "news_source": "Rediff.com",
+          "url": "https://www.rediff.com/cricket/report/give-us-money-too-haris-rauf-questions-psl-pay-gap/20261223.htm"
+        },
+        {
+          "query": "taiwan index",
+          "traffic": "2000+",
+          "pub_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+          "headline": "Taiwan stocks higher at close of trade; Taiwan Weighted up 2.92%",
+          "news_source": "Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/taiwan-stocks-higher-at-close-of-trade-taiwan-weighted-up-292-5097491"
+        },
+        {
+          "query": "22k gold rate december 24",
+          "traffic": "2000+",
+          "pub_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+          "headline": "Gold Rate Today December 23: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Other Cities",
+          "news_source": "BusinessLine",
+          "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece"
+        },
+        {
+          "query": "ശ്രീനാഥ് ഭാസി",
+          "traffic": "500+",
+          "pub_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+          "headline": "കാറപകടത്തിന് മുന്‍പ് നടൻ ശ്രീനാഥ് ഭാസി ഉണ്ടായിരുന്ന ഫ്ലാറ്റില്‍ കഞ്ചാവ്; ഉടമയായ യുവതിക്കെതിരെ കേസ്",
+          "news_source": "Manorama Online",
+          "url": "https://www.manoramaonline.com/news/latest-news/2026/12/24/sreenath-bhasi-cocaine-case-cannabis-thevara-flat.html"
+        },
+        {
+          "query": "संयुक्त अरब अमीरात",
+          "traffic": "200+",
+          "pub_date": "Wed, 23 Dec 2026 21:30:00 -0800",
+          "headline": "",
+          "news_source": "",
+          "url": "https://trends.google.com/trending/rss?geo=IN"
+        }
+      ]
+    },
+    "fact_check_radar": {
+      "items": [
+        {
+          "source": "Alt News",
+          "title": "Old, unrelated videos falsely viral amid speculation over Sheikh Hasina’s return to Bangladesh",
+          "pub_date": "Thu, 24 Dec 2026 03:04:19 +0000",
+          "url": "https://www.altnews.in/old-unrelated-videos-falsely-viral-amid-speculation-over-sheikh-hasinas-return-to-bangladesh/"
+        },
+        {
+          "source": "Alt News",
+          "title": "Visuals from South African festival falsely viral as Chhattisgarh assembly disruption",
+          "pub_date": "Wed, 23 Dec 2026 13:13:58 +0000",
+          "url": "https://www.altnews.in/visuals-from-south-african-festival-falsely-viral-as-chhattisgarh-assembly-disruption/"
+        },
+        {
+          "source": "Alt News",
+          "title": "Parental consent for Christmas in school: NHRC full bench sets aside Priyank Kanoongo’s order",
+          "pub_date": "Wed, 23 Dec 2026 04:52:11 +0000",
+          "url": "https://www.altnews.in/parental-consent-for-christmas-in-school-nhrc-full-bench-sets-aside-priyank-kanoongos-order/"
+        },
+        {
+          "source": "Factly",
+          "title": "After Decades of Decline, Coal Mine Deaths in India Nearly Doubled Between 2022 and 2025",
+          "pub_date": "Thu, 24 Dec 2026 01:30:00 +0000",
+          "url": "https://factly.in/after-decades-of-decline-coal-mine-deaths-in-india-nearly-doubled-between-2022-and-2025/"
+        },
+        {
+          "source": "Factly",
+          "title": "RBI has not announced that existing CTS cheque books will become invalid from 01 January 2027",
+          "pub_date": "Wed, 23 Dec 2026 08:56:42 +0000",
+          "url": "https://factly.in/rbi-has-not-announced-that-existing-cts-cheque-books-will-become-invalid-from-01-january-2027/"
+        },
+        {
+          "source": "Factly",
+          "title": "This video does not show Sahil Shukla, accused in the Meerut blue drum murder case, appearing fearless in court",
+          "pub_date": "Wed, 23 Dec 2026 07:56:09 +0000",
+          "url": "https://factly.in/this-video-does-not-show-sahil-shukla-accused-in-the-meerut-blue-drum-murder-case-appearing-fearless-in-court/"
+        },
+        {
+          "source": "Vishvas News",
+          "title": "Fact Check: बांग्लादेश में बेकाबू कार का दुकान में घुसने का वीडियो वाराणसी के नाम पर हो रहा वायरल",
+          "pub_date": "Thu, 24 Dec 2026 05:12:44 +0000",
+          "url": "https://www.vishvasnews.com/viral/viral-car-crash-into-shop-video-is-from-bangladesh-not-varanasi/"
+        },
+        {
+          "source": "Vishvas News",
+          "title": "Fact Check: महाराष्ट्र के त्यौहार का वीडियो पश्चिम बंगाल के कोयला खदान हादसे के पीड़ित परिजनों के प्रदर्शन का बताकर वायरल",
+          "pub_date": "Wed, 23 Dec 2026 12:34:08 +0000",
+          "url": "https://www.vishvasnews.com/society/fact-check-maharashtra-bhanoba-yatra-video-misrepresented-as-asansol-coal-mine-accident-protest/"
+        },
+        {
+          "source": "Vishvas News",
+          "title": "Fact Check: शेख हसीना को लेने कोलकाता एयरपोर्ट पहुंचे बांग्लादेश के नेताओं का नहीं, अमित शाह के स्वागत का है यह वीडियो",
+          "pub_date": "Wed, 23 Dec 2026 11:02:48 +0000",
+          "url": "https://www.vishvasnews.com/politics/fact-check-viral-clip-claiming-bangladeshi-leaders-at-kolkata-airport-is-actually-amit-shah-arrival-in-patna/"
+        }
+      ],
+      "errors": []
+    },
+    "youtube_api_india": {
+      "configured": false,
+      "items": []
+    }
+  }
+}

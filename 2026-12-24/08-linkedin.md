@@ -1,0 +1,15 @@
+# LinkedIn India Trends — 2026-12-24
+
+**Date:** 2026-12-24 (Past 24–48 hours, IST)  
+**Signal Confidence:** High (Verified Indian startup funding, LinkedIn Top Startups & career-market reporting)
+
+## Top India Trends on LinkedIn
+
+1. **Indian AI Startups Nearly Double 2026 Funding to ~$1.78 Billion** *(Tech & AI)*  
+   Year-end venture trackers sparked founder discussions as Indian AI startups pulled in ~$1.78 billion across 2026 equity rounds—led by Sarvam AI, Neysa, Gnani.ai, and Soket AI building sovereign models, Indic voice tech, and IndiaAI Mission compute ([Analytics India Mag](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3_uYzUwknLWHdDC1QzWxiCs62Wn9BRgtUhroRSvotuXBGviXlOzIcDYf4q4ny2Fy8pfni1sImvZayXC75I_A-vOllTVz2WP3B33xx9rA40dFrnWcmyBW7CAx66QDOsX5ou29I7A2erMlJZS8vcrcfX3kgD2UF2cO0lG5De8Pot48WMQ==), [Indian Startup News](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0M90PdAfHsyuUPTo5szLptpn1hn5a4IFViMQWcQ7ZAjCiM559kE8CIZuJpV2nGyLRwfZXmgYiobBS8RVNFIarvh2fkLiuz4WtebWIWn9cig6rvczaF198S8JUt2jUuv4tTfF09w3YrxhRDlgrlL_WDZEbVkTB0D_nYfocKMties_u7cmgA1pq0BfU6qcv-iYt2LyLuKEFfQ==)).
+
+2. **Rise of "Skill Stackers" & ~60% YoY AI Engineering Job Growth** *(Workplace & Careers)*  
+   Career commentators highlighted LinkedIn's shift toward "skill stackers"—engineers pairing ML/AI Agents with data literacy and business acumen—as Indian AI engineering listings surged ~60% YoY across Bengaluru, Hyderabad, and Tier-2 hubs like Vijayawada ([PeopleMatters](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbgVAzBUTKTmKnn8Ezgnblf_cdwzsb7h-0Wc4Q8IuT_FaCg6s1A62USanzwVIpwrvWAZCfoSLrTNXQO1rlaEHSTvEMEEpKvHWccQci86IFnOuslAuaKXlamfSq_rD2yCMZ6-fb2RzcG2lHeZoOEV3eslTvUFcy2Vpxe1TGRoh3xj0T_rszL-k0Rm5MHS9LMVyVjJLkKTjgV4VNUXNtKH7oKCTyA2UH5D_Kg35HTzwAM3B5Ue8WT7zpTspphnZC_zGP7Y9T6G2-FPrSBJJGNqX8R3n9KQ==), [Indian Express](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvychuTkcHEc1BaJDyry4idl8xqFm8oufgaXP0VA3PxoYYqOfTJvMaTs8fydJvD3NHnKMGKtMAXaHp06DfplqwkAioy9KRIgKk4KGXftMDUTqxy0YTTQxGnmfSiWITp-H6eU1d0HmkEkOf50SCB-opySEQggO-o-9Ncgb-9smL8KtC8afzR3VOoHr5tGTvP39o2VXpfkPynLbmK-muBwAtP9VkY_up0OE9N_2c3oHJ80GoskizhsWa2HBaVB80nkYa8q_DLpiPTU9k)).
+
+3. **LinkedIn 2026 Top Startups (Arrowhead, Emergent) & Year-End Work Culture** *(Workplace & Careers)*  
+   Voice-AI startup Arrowhead and platform Emergent drew hiring attention from LinkedIn's 2026 Top Startups India list, while professionals shared lighthearted *"Please Stop Asking Santa"* year-end desk-work memes ([Emergent](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFG7XphmS3N8SvKWshWD-BbIp_aHumknfLS2gyJlTfV8xhH0yN6fWgLDbNRPt_aQAj310VbdF4xqw8l6F_3RdNBUErpIEhapMZ1CeU-hN7liMzA4HRdfJy_IstwhQTj70O16V5FG92N4TL4L0rBD5kbLM=), [Newengen](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFllpO5xJjL-wVXoJwZDQyP__dJvFo1nuthegn1HJFRhkVMKQraR4Z--Z9RQ8Km56y_VRBsC3QsjE_YHZAR4tMsBPNqX061MDHuO0jKsfK3XNOUytHB0cGyiSBiJwDPYYErFhjQ)).

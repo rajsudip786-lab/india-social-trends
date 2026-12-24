@@ -1,0 +1,15 @@
+# Telegram India Trends — 2026-12-24
+
+**Date:** 2026-12-24 (Past 24–48 hours, IST)  
+**Signal Confidence:** Medium (Public channel ecosystems tracked via UPSC/IBPS digests, market circulars & Google Trends)
+
+## Top India Trends on Telegram
+
+1. **UPSC / SSC Dec 24 Digests: PESA at 30, Anti-Doping Bill & Barabar Caves** *(Education & Exams)*  
+   Exam channels circulated Dec 24 current-affairs PDFs covering National Consumer Day, 30 years of the PESA Act (1996), the Anti-Doping (Amendment) Bill 2026, Lok Sabha's ₹1.57 lakh crore Supplementary Demands for Grants, and Bihar's Barabar–Nagarjuni Caves joining India's UNESCO Tentative List ([Adda247](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhTd8jFDsM_m4wHKHp1HVvKQik29IgKjrqo10cvREm3DkPM0MKlv1khUzbOSlxzgftFi8gp8PtkA_dlWIeIm2auziQkucRkf4YwYfUsMaVgwLyxY7RyY1wgA==), [BankersAdda](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH31W59_HBIdD9PuhTGcuL0H5yLCoRNgFxN4aB52y4iYN2Rmdy6imG8Iq_68EXdz5aWs5V-1el7VyT2ker3BSBCZklgucGqo43T9-gn_tq5-1g773a_5Nf5evKNrJuyH9hMH2CNP-t-hVkYvla2BEaEN40WB4LtTTYgwmnyaQb-zi3CzBkIjvwpLzU=), [AffairsCloud](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq_HY30H9Xgf92Hhs7faZEpAYkByLA3Y0j_CkLvenAW2ts9I6wt9iIdbanG4YRWkOhs95WJqbnPlioNNqPzO-UoPjtPNT6JGysw-VNzghoKNBGcln-PsDxY1j4Gfz2YGy3FL27CMKfxHOWCmmTymaX)).
+
+2. **SEBI Scraps FPI Additional Disclosure Rule & 3 New GST Bills** *(Markets & Business)*  
+   Banking and market-prep channels analyzed SEBI's decision to replace the 2023 FPI Additional Disclosure Framework with a company-based approach, alongside three GST compliance-easing Bills tabled in the Lok Sabha ([Vajiram & Ravi](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7OsTlP3Dq4abeW8-bS597YoJuT85PTRSnZubVY2ZC-FeJ0ZIgLYLpegRtI838vvytslX_qpGU06NhgsnWqnuE3f8QjwoWEBlmLpgEcd4YRLa6oIlVO-Dx7-tfgiJMW3uq1Jv_6KC_ejF7dNNMTqj3tDWMtf70AR7Zws-a8Fb65quCvSM5cgI=), [The Hindu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTJ-HZ4iT7LUK5ziHaBq6Rjc2HRKuW7nS29an6bqYnU5v-PUzzzHrB5x71CPEmHNfRDcpQ0LEr47e77UaWLpcz_QggeWDACrp6YzjqO5YyElixg7ef7iTT27pceVX2xfH9wmPcflCrgPc5Ocux_tjj8jh4ttBqX2LX20A6WHV7QdJoaozPNH-uZdV3wX1Mb-4Z)).
+
+3. **22K Gold Rate (`2000+` Google Trends) & Cautious Sensex/Nifty Open** *(Markets & Business)*  
+   Trading groups tracked `22k gold rate december 24` (`2000+` Google Trends India), Taiwan index gains (`2000+`), and cautious Sensex/Nifty moves around Eicher Motors, TVS Motor, NHPC, and BlueStone ([BusinessLine](https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-coimbatore-nagpur-visakhapatnam-surat-jaipur-lucknow-chandigarh-gold-rates-other-cities-december-23-2026/article71848179.ece), [HDFC Sky](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAdHXXL3E51I394JI1WJpDLRpbMFOj-wacgGfJXZQXgQRq8RDeRcG56vCMsu6FXMln-XZmOXpSvoFQwvgqHeQvc_PAPmCgBE6opohiaNdkAGwkJ26aGQyejgjyMlCbnVIcxAIkVLCyJS7e3LYIZJhee4TxZai0YpHJhGoviOkXax3NPs3SwHeQzDvE3n5KhWQkm-rfax2cmyEccZwZVlXWpfdSKHI8U69AdmEICgTqYQwP50Sr7qUv4rijDmAxpiS6ggN8IA==)).
