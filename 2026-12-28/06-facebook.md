@@ -1,0 +1,15 @@
+# Facebook India Trends — 2026-12-28
+
+**Date:** 2026-12-28 (Past 24–48 hours, IST)  
+**Signal Confidence:** Medium (Verified national reporting, creator-economy coverage & Factly/Alt News debunks)
+
+## Top India Trends on Facebook
+
+1. **Viral Kolkata Hospital *"Tout Raj"* Reel Triggers Swift Police Arrests** *(Policy & Civic)*  
+   A viral social-media reel exposing middlemen allegedly demanding ₹1,000–₹1,500 for beds inside Calcutta Medical College and Hospital drew rapid state health and police intervention, culminating in two arrests and praise for citizen-video accountability ([Times of India](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhMovHAdOlb8AJCKhQ5nqoAQ36CS_kif_fv_6bKb9XlZAMj-3--B2VLKElbQ6wQpCT42VzsdzOEop76rIYODgWS0DKD5XiJIkfDjC9ge_UajT3H9Pso7cw5LySDeyea92xqhko5bP7jQ4s8lTqhulEqZSFnjYeVjsLKp6_NLrhq57eluYFQ_hgRebz6pPD_K97rjRa5C-41XhWLpx50w6vehg5OEUuBDDvDnOsHPX8iofA6dfVfoCj)).
+
+2. **Meta Full-Screen Reels India Test & Monis's Viral *Muse* AI Pitch** *(Tech & AI)*  
+   Indian creators debated Meta testing opening Facebook directly into full-screen Reels instead of the classic feed. Elsewhere across Meta/X creator circles, Indian motion designer Monis's video pitch for Meta's *Muse* AI project earned a public interview invite from Chief AI Officer Alexandr Wang ([India Today](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKxdvdQJIF0NvC-KfP_vEb7EDybEX0OkwpRZX1TqB0FxP6FzNx2OkHHcjyePmwciC6uANYUj_PuHa1VRqH3XBtwkaETKgbhY-4cjMB3dBP2uVn3PAA7zLobq1w9ry-o6Ar8ywkZE88USeHK-raavoS6tk-uADXT7cJr5vzLOBMn-1wHdJbxS7pPXEU4DBnOCTl6A_siq3Yb6DF8KxxNttZjorqkpNPPNPQOGCpryhWnfXy70X_SakZWv1x5oja2gC5gU4JUmB4KPjQhoWk), [Business Today](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG03B2HENovyXD41w5d9i3tY2T-77C4Hb15LMJOnbGKmV-73lc6UaAL9WXA3tcUOF2nUPcDHSdabytggV6vP1MWajjSp2Kk68c1lgJscwFwsghsBsWD1p_seALt4g3Ov5gOySTuN2XEbjdgTTOw3TmWHqDDkKJf-taPHHYORC7h3fvOvdQ3YpNJOY3bua1PWtH-rQIWllhNEUOLfwdf0KecUes13Mh967BnleLBbhNfsE6gDCGdTmnWQBgcgDUHjy4cjsnqI_bbOxOwEBT5OVlnRQ==)).
+
+3. **Maharashtra Road-Altercation Firearm Clip & Factly/Alt News Debunks** *(Policy & Civic)*  
+   A viral video of a bodyguard brandishing a firearm during a road dispute in Maharashtra led to police detentions, while Factly (Dec 27) flagged a staged Telugu gutkha-spitting bus video and Alt News debunked a 2024 Uttarakhand bypoll clip shared as UP's *CM Kamal Yojana* ([Hindustan Times](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbYOjq7b8af8Y6th4Y_IDQJnrXA_9ThvL_SZ3wFl-JZ-4o0Rn0o9f2XXKazL_lDWX5qi2_C4k0LNuE6MCnoTZ8feN2mOcsh8AuPtdH6P4Fh0cYZciEriGcuGEZudKO3m8esrN60L5DmFCxbjGmco7GDXKyJhxeBC9Khdbis71Eq6XhkHkKAUFee6mzFkuLugzpV7RGtQuAQOfxZhuty_iBAr3n3PLnK1BWQr-rtansAbrR-18q8QCVobrdjO6H5g==), [Factly](https://factly.in/telugu-this-video-of-a-bus-passenger-beating-up-a-man-who-spat-gutkha-on-the-clothes-of-a-couple-travelling-on-a-bike-is-not-a-real-incident/), [Alt News](https://www.altnews.in/uttrakhand-video-shared-as-muslims-women-in-long-queue-for-cm-kamal-yojna-in-up/)).
