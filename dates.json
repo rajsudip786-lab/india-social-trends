@@ -1,9 +1,45 @@
 {
-  "latest": "2026-12-28",
-  "total_days": 8,
-  "generated_at": "2026-12-28T05:00:39Z",
+  "latest": "2026-12-29",
+  "total_days": 9,
+  "generated_at": "2026-12-29T04:42:34Z",
   "maintained_by": "NCEMU vertical, I4C",
   "dates": [
+    {
+      "date": "2026-12-29",
+      "platforms_count": 10,
+      "trends_count": 30,
+      "has_music_radar": true,
+      "has_pdf": true,
+      "pdf_url": "2026-12-29/daily-report.pdf",
+      "dashboard_url": "2026-12-29/dashboard.html",
+      "trends_url": "2026-12-29/trends.json",
+      "markdown_files": [
+        "00-daily-executive-summary.md",
+        "01-x.md",
+        "02-youtube.md",
+        "03-public-app.md",
+        "04-sharechat.md",
+        "05-telegram.md",
+        "06-facebook.md",
+        "07-whatsapp.md",
+        "08-linkedin.md",
+        "09-spotify.md",
+        "10-instagram.md"
+      ],
+      "headline": "V. Pranav Wins World Rapid Chess Championship, IND vs SL 3-0 T20I Sweep & Vijay Hazare Trophy",
+      "delta": {
+        "prev_date": "2026-12-28",
+        "new_platforms": [],
+        "trend_diff": 0,
+        "shared_keywords": [
+          "World",
+          "Rapid",
+          "King",
+          "YouTubeShorts",
+          "Shorts"
+        ]
+      }
+    },
     {
       "date": "2026-12-28",
       "platforms_count": 10,

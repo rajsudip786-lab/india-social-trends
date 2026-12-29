@@ -1,0 +1,28 @@
+# Instagram India Reels & Audio Trends — 2026-12-29
+
+**Date:** 2026-12-29 (Past 24–48 hours, IST)  
+**Signal Confidence:** Medium (Meta provides no public Reels audio API; synthesized from Virlo, Songray, Newengen, IWMBuzz & Kworb Spotify India crossover)
+
+## Top 10 Trending Instagram Reels Songs & Audio in India
+
+1. **Alfaaz** — *Hamza Malik & Zain Zohaib* · Romantic lyric edits, acoustic covers & winter evening Reels ([Kworb India](https://kworb.net/spotify/country/in_daily.html))
+2. **Bairan** — *Banjaare (Sumit & Anuj)* · Emotional Haryanvi storytelling, heartbreak & cinematic Reels ([IWMBuzz](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWQGMWMrxjKxWc2vqNiEfs13QXmh6KhzmOdWmCzFgEfwoB6SIxev2ppfB49uoZ-13JY1ZnwCbiYIU5wETlRvYlhMRKz30FQ24fqLkoumrZVuvkkV5SNHsxtoURYq7AYmgA70QN0ePS5H6r7SghFw5qGJSeFxCWX9fLxaJJJtm7upxkD0XicvRYmRuGIrc9suR5B-1TSeo-VGaZv4RDieg=))
+3. **Shaky** — *Sanju Rathod ft. Isha Malviya* · High-energy dance hooks & regional outfit transitions ([Songray](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeAV7yc0gP_gP-ujC9upo18cm2sAnJlCt7fxHQvgzO6clkLtrs_K4XUj9Aj_obBoLK43gnoAgJnODwLNmARr4Cix6e6Tx4nbXvolNCIqAHYBZSfUi1Y6lcGtNNFqOAtcvxn85_))
+4. **Dil Lagana Mana Tha** — *Krish Mondal & Kishore Mondal* · Romantic Hindi/indie montages & year-end recap edits ([Songray](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeAV7yc0gP_gP-ujC9upo18cm2sAnJlCt7fxHQvgzO6clkLtrs_K4XUj9Aj_obBoLK43gnoAgJnODwLNmARr4Cix6e6Tx4nbXvolNCIqAHYBZSfUi1Y6lcGtNNFqOAtcvxn85_))
+5. **Kangana Tera Ni** — *Abeer Arora* · Desi pop fashion, festive ethnic & outfit-transition Reels ([Virlo](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQPs74Ei7xrGp7oadAYichY-CW476i18TkL7UArM0UvrcMuHmAbIc9avUio21XrFstGfieAUotGuGYvZDxORpIUd-n1egUBp0lnFydV07XSRachTgeAAp_ijrc-6sG3Ni5fDRbVPA))
+6. **PASSO BEM SOLTO (Slowed)** — *ATLXS* · Stylized rhythmic transitions & dynamic travel/fitness edits ([Songray](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeAV7yc0gP_gP-ujC9upo18cm2sAnJlCt7fxHQvgzO6clkLtrs_K4XUj9Aj_obBoLK43gnoAgJnODwLNmARr4Cix6e6Tx4nbXvolNCIqAHYBZSfUi1Y6lcGtNNFqOAtcvxn85_))
+7. **blue** — *yung kai* · Soft aesthetic memory dumps & couple/friendship montages ([Songray](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeAV7yc0gP_gP-ujC9upo18cm2sAnJlCt7fxHQvgzO6clkLtrs_K4XUj9Aj_obBoLK43gnoAgJnODwLNmARr4Cix6e6Tx4nbXvolNCIqAHYBZSfUi1Y6lcGtNNFqOAtcvxn85_))
+8. **Last Christmas** — *Wham!* · Year-end holiday vlogs & audio-backed photo-dump carousels ([Virlo](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQPs74Ei7xrGp7oadAYichY-CW476i18TkL7UArM0UvrcMuHmAbIc9avUio21XrFstGfieAUotGuGYvZDxORpIUd-n1egUBp0lnFydV07XSRachTgeAAp_ijrc-6sG3Ni5fDRbVPA))
+9. **Snowman** — *Sia* · Cozy winter aesthetics & December hill-station travel recaps ([Virlo](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQPs74Ei7xrGp7oadAYichY-CW476i18TkL7UArM0UvrcMuHmAbIc9avUio21XrFstGfieAUotGuGYvZDxORpIUd-n1egUBp0lnFydV07XSRachTgeAAp_ijrc-6sG3Ni5fDRbVPA))
+10. **The End Of The World** — *Sienna Spiro* · Moody storytelling & *Avengers: Doomsday* cinema edits ([Virlo](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgQPs74Ei7xrGp7oadAYichY-CW476i18TkL7UArM0UvrcMuHmAbIc9avUio21XrFstGfieAUotGuGYvZDxORpIUd-n1egUBp0lnFydV07XSRachTgeAAp_ijrc-6sG3Ni5fDRbVPA))
+
+## Top 3 Instagram Reels & Creator Trends
+
+1. ***"Losing Our Baby Faces Together"* & *"Things I'm Leaving Behind in 2026"* Recaps** *(Lifestyle & Culture)*  
+   Couples, siblings, and best friends surged on Reels with *"Losing Our Baby Faces Together"* nostalgia photo lineups alongside *"Vision Board vs. Reality"* and *"Things I'm Leaving Behind in 2026"* beat-drop wraps ([Newengen](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH00g0lL6BZ0tjpTqzoD24Di5R2jR5S8OdfjSRbxCy0SpCv0pVwPz7yxwihh-qKoaDi5HafsV2e5I6mRdZkjGl60Z_PSGK_q5SiUfY-ny8iwzfj0EMH_VCzWt4hDfOA83ZaEitS9g==)).
+
+2. **Year-End Out-of-Office Humor & Hyper-Transparent Finfluencer Reels** *(Workplace & Careers)*  
+   Corporate creators drove laughs with Dec 29 out-of-office and holiday-burnout audio skits, while Indian finfluencers leaned into transparent "how I saved X" and tax-saving/salary-negotiation Reels ([Newengen](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH00g0lL6BZ0tjpTqzoD24Di5R2jR5S8OdfjSRbxCy0SpCv0pVwPz7yxwihh-qKoaDi5HafsV2e5I6mRdZkjGl60Z_PSGK_q5SiUfY-ny8iwzfj0EMH_VCzWt4hDfOA83ZaEitS9g==), [IdentityKit](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT3BKJjteOGs1WdadDU_t54TkYA_YnScTCJzPgEOCcbFwBiOYl0wfnvNIQ4cCc4l7z8KTjo3KAllghodRIlK4QYAmIf9d150-s9ZfpvL1MDVFRRahdxShrj6fx3roTq5uVPxXyLStzyFF7zAzpZdGhI04=)).
+
+3. **Desi Viral Staples (*"Bairan"*, *"Shaky"*, *"Kangana Tera Ni"*) & Upward-Arrow Audio Hooks** *(Music & Audio)*  
+   Homegrown viral hits *"Shaky"* and *"Bairan"* paired with *"Dil Lagana Mana Tha"*, *"Kangana Tera Ni"*, and *"PASSO BEM SOLTO (Slowed)"* anchored high-reach Reels paired with year-end photo-dump carousels ([IWMBuzz](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWQGMWMrxjKxWc2vqNiEfs13QXmh6KhzmOdWmCzFgEfwoB6SIxev2ppfB49uoZ-13JY1ZnwCbiYIU5wETlRvYlhMRKz30FQ24fqLkoumrZVuvkkV5SNHsxtoURYq7AYmgA70QN0ePS5H6r7SghFw5qGJSeFxCWX9fLxaJJJtm7upxkD0XicvRYmRuGIrc9suR5B-1TSeo-VGaZv4RDieg=), [Funzon](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKWt5P8DJMnL6jgIHVV41wqltuLiebYax2yIhsfeEYBB9q2S0NLTIaETiM4qqkWWgxESsMyYof2Rg6PnrDHl5dvLjmuj3kMon5-ERGyydhcB6p64O9N1PTKb36C6nvOQ==)).
