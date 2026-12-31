@@ -1,0 +1,15 @@
+# YouTube India Trends — 2026-12-31
+
+**Date:** 2026-12-31 (Past 24–48 hours, IST)  
+**Signal Confidence:** High (YouTube India creator/chart coverage, Google Trends India RSS & entertainment reporting)
+
+## Top India Trends on YouTube
+
+1. **NYE 2027 Party Mashups, *"Shararat"*, *"Gehra Hua"* & *"Saiyaara"* Rotation** *(Music & Audio)*  
+   On Dec 31, YouTube India music feeds surged with *2026 Year-End Party Mashups* and celebration mixes alongside sustained chart rotation for *Dhurandhar* hits *"Shararat"* (Madhubanti Bagchi & Jasmine Sandlas) and *"Gehra Hua"* (Arijit Singh), romantic hit *"Saiyaara"*, and Haryanvi anthem *"Bairan"*, amplified by YouTube's *Great Indian Watch-Along* recap traffic ([YouTube Music Mixes](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHteJEFuzhZyqfmj_69ARKSYx38P4Pxb7ESbtUKNJVs_Gsh5MUIvlMR0gPXWf5C_DB0h-kN6K2CSR3m84veMmSvbkK8rggN3f-QFCdkbuqX-qlDRGJsFehh46tUxWG2K0v4), [Pragativadi](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwFeXFrjHgb6rLccByN-mBhq0D17xOzlWXiUiRb2JvIyFwKGrbO8jyQYW8vsIc5mSWUsIk4tv8H-koJM6MABi5CwllUcEA5V6AyWok3SU5SgKwHeBsfJ16D50l3dnpHGrC8OBt2rFv40xdByx3JnAZTwcLsyybwFELleMyC1RWFzgFZkUmotrWWdPrFkIBdVSs9mfr1FiDPg==)).
+
+2. **Deepak Tijori Marriage (`10000+`), *Mohanlal Rock* (`200+`) & 2027 Blockbuster Buzz** *(Entertainment)*  
+   Entertainment channels pushed explosive Dec 31 clicks around `दीपक तिजोरी` (`10000+` Google Trends) after the 65-year-old actor confirmed his second marriage to Mandeep Kaur, alongside South cinema searches for `மோகன்லால்` (`200+`, *Athimanoharam*'s *"Mohanlal Rock"*), *Dhurandhar: The Revenge* teasers, and *Housefull 5* (*"Laal Pari"*) clips ([AajTak](https://www.aajtak.in/entertainment/bollywood-news/story/deepak-tijori-second-marriage-with-mandeep-kaur-at-65-age-after-divorce-father-of-one-daughter-tmovb-dskc-2735215-2026-12-31), [Hindu Tamil Thisai](https://www.hindutamil.in/news/cinema/south-cinema/mohanlal-rock-made-famous-by-the-film-athimanoharam)).
+
+3. **Gaming Milestones: *Techno Gamerz* (54.4M), *Total Gaming* (46.1M) & BGMI/Free Fire Shorts** *(Entertainment)*  
+   Late-December gaming rankings showed *Techno Gamerz* (~54.4M subscribers) and *Total Gaming* (~46.1M) leading India's creator charts alongside *AS Gaming*, *Mythpat*, and *Desi Gamers*, with year-end *GTA VI* commentary and rapid-fire *Free Fire*, *BGMI*, and *Minecraft* Shorts dominating youth feeds ([InfluencerMetric](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEobIa0rYGOeXNC9piC_8DbC-Txzm0iu7toP8eOoGd6VSO-xlZdB5mAF5xB3LyAdPnlukgV21EpDsK6QBlmaxFPOpzChzcO14JEnUoP6JMiciDIa7YbldV5_XJbfTVcBGa72G4qiUW-l0C3kz8=), [IndiaTimes](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Wnpr2wUjk8G-ewi1n51O8O6XB6MSid1fJXhbOgp6oJuzr0qPsJY6B9OipMwxSCwPTScQEzdxOjO6Acz8oxZiCYjrhr1yItxwiALQ9X5nIvw6A_-54eFKoHOpCpMiFx1p4Rh92h6YC7YohTcxDR1Ye5bEA6EhJLcdcDdqRHEF7x1QJprLV5uIKkgpcEc2wcur4XkSSmj3qZL3x8pJHSHs_iz5TOs_qGV_gDMN25U1QZPHkOhxuATSHcWDaSJKT08fW0CdKQYFSwXwYyKeh5Jr6N-Qf-bBbPc=)).
