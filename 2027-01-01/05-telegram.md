@@ -1,0 +1,15 @@
+# Telegram India Trends — 2027-01-01
+
+**Date:** 2027-01-01 (Past 24–48 hours, IST)  
+**Signal Confidence:** Medium (Public market, exam & tech channels cross-verified with NSE/BSE updates, NTA/UPSC schedules & Google Trends RSS)
+
+## Top 3 India Channel Trends
+
+1. **2027 Market Open: Sensex Slip, Patanjali -26% (`200+`) & Copper Rally (`500+`)** *(Markets & Business)*  
+   Trading channels opened Jan 1 tracking Sensex down 300–450 pts (~81,900–82,000) and Nifty below 25,250 as Brent crude topped $90/bbl and INR opened at 93.50/USD. Live Google Trends RSS lit up on `patanjali share price` (`200+`, ~26% crash with 57 BSE 500 stocks at 52-week lows), `hindustan copper share price` (`500+`, +7–10% on Trump's Jan 1 15% refined copper tariff), `jio finance share` (`200+`), `బంగారం` (`2000+`), and unchanged LPG prices (₹942 Delhi) ([Business Standard](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExBh_9xgEDE3bNLpKc94Q_aK2djl8HWT1F-0LTloWF9oCm_aFaFuXlEADQnkplbDayskq2ZeNdKbdD3pJk_EXYYTC2Havd9EvIUL5v14_HrW44AbMqJ1_SnNpoFWuJ0k-zNO8W_Ji8EA7mBYWdFfS24QaYq0e3fPxrLQHMIQOnmFhgOXLWqkuNe5Cg_kICTbpF6n-SZUlwt8xvRJu6jzQAzbS_k2-3aaRj0HX5srU0h_XNu-nGJGpRwIUEAe-IpI9PslIHX3e7FCSEVEPycjziJJcScO5kXggwwwpHBYnoyI5Ft72l1g==), [Reuters](https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/), [Business Standard Markets](https://www.business-standard.com/markets/news/patanjali-crashes-26-ongc-tamo-pv-among-57-bse-500-stocks-hit-52-wk-lows-126123000609_1.html)).
+
+2. **UPSC Jan 13 Notification & JEE Main Jan 20–28 City Slip Prep** *(Education & Exams)*  
+   Aspirant hubs (Vision IAS, Drishti IAS, Adda247, Utkarsh Classes) circulated Jan 1 current-affairs digests ahead of UPSC CSE 2027's Jan 13 notification and May 23 Prelims, while engineering groups tracked NTA JEE Main Session 1 (Jan 20–24 & 28) city intimation slips ([NTA](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKG41idJx2Gfm3SdVMiHC2zLg3C6W0e9RMTm6wXgE7A77FF-LF-8gXLzzjnPV1u4sF-H89EZ4ioiz_NhpI8n1ibrv4jwxv70FFb6ZPOlo2rRer0zFUYoeBn_C1XIlb8U_z8yxGeL0ivypHjbmXucnjyg==), [GS Mitra](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOP3PtiGwrAJFDGNMxQ0uMD6RvMs8c1swxofuiMP5pAa9p55o6aajoJ0cbquc9FR6aDwfv5G5alNlHSfhZ1S7gFwx1Y1MxnvJnRAdVJiX1P4xum1nji0bwI9CxfXGbhN4q)).
+
+3. **DoT Jan 1 SIM-Binding Enforcement & Bandhan Bank ₹8.13 Cr Fraud (`1000+`)** *(Tech & AI)*  
+   Tech channels dissected today's mandatory SIM-binding rollout for new Telegram/WhatsApp accounts alongside `bandhan bank` (`1000+` Google Trends) over Dehradun's ₹8.13 crore Graphic Era cyber fraud executed without OTP or SMS alerts ([Onmanorama](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnMaqVlau4kya4uclvOHVeMidmcjRbFXv29SwdBEp32cVzMi8ZyhAdXRYFP9Mb61JE5kQmf_ORFOdIisqmjaDI3XQe6GnlTjgTNF_LfDFuhNXxzhXC_NazJhIXYs4QLA9FPcSvZ6iZJbbCL3hikrHem0ZqGAWsg1iXfGmnk5BV4mVZ4EApanUPn0YCg-7tuNxpB2uDA0C20k4Sq2nfw-s-j4PPGQ==), [India Today](https://www.indiatoday.in/technology/news/story/no-otp-24-transactions-and-rs-813-cr-gone-cyber-fraud-hits-dehraduns-graphic-era-3072484-2026-12-31)).

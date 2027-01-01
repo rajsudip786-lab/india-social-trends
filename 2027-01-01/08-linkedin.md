@@ -1,0 +1,15 @@
+# LinkedIn India Trends — 2027-01-01
+
+**Date:** 2027-01-01 (Past 24–48 hours, IST)  
+**Signal Confidence:** High (Verified via LinkedIn India editorial coverage, workforce reports & industry trackers)
+
+## Top 3 India Trends on LinkedIn
+
+1. **AI Hiring Decentralizes Beyond Bengaluru to Hyderabad, Pune & Tier-2 Hubs** *(Workplace & Careers)*  
+   Hiring discussions on LinkedIn highlight India's rapid spread of AI and engineering roles into Hyderabad, Pune, Chennai, and Tier-2 hubs such as Jaipur, Indore, and Vijayawada, led by demand for GenAI/LLM Engineers, Forward-Deployed Engineers, and DPDP-driven Cloud Security Architects ([Indian Express](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAcR34ff1IizonfoplvqMKn_MIN9MLyDvnk3Ij740k81qKs9qtSnuibHuo3wzF1ifogRK45xPJ0XR8zVHleTvE66_CkNRLGztp54d8brLQSfBY6t8f0LU1jPjPpIrEfwZnlzKJQTqKKBgOCDqZhxxQ8LTEW-wIPb1rdkGGRfsuUP4qp4s59UbePCeU4wotKylTyOMxt47Z57osCiDlQtqNWRTcS-xZdw358E5rKxlJhNOE1UHdq_I3lLMmYdatMIWiw7bcT_n_sPP4), [Learnbay](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHARtaP1QzNjvkEFtqsJC3vDzyAo59UUq-3V6JYyGg4Ms3JhxZeyNlMuXv08Pfk7Na-FXbTAgAncmyVuUSm3wChBNdlJvzBoFqNula3oFFqkBICP6xcxhHqiCPjknD-ck8C2w=)).
+
+2. **"Highlight Reel" Backlash, AI-at-Work Trust & *Grad's Guide* Portfolios** *(Workplace & Careers)*  
+   Viral posts pushing back against ultra-wealthy "early-retirement" LinkedIn myth-making resonated widely alongside debates on workplace AI transparency, while fresh graduates shared *Grad's Guide* portfolio-first strategies to navigate automated recruiter screening ([IndiaTimes](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc6Qb8245BGH99Vau__eqDM5V2DnM9wsV95PDJtXaeVaqluuGIZ5Btf_a7i2fBVxSfvNDzZoActjicE6TEv6eKGA53gqSdsBcj-_xaO-N4e-RjSo4sFc8ajcKY4JIFjU3_MUICTzkbtQ==), [People Matters](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrwqcTwa5mV-AqiCA76Lxsgm28kYPqcSIyJxfOQzljpRNc9v15uVLA5SQmGgwLjFFHjrSDYq1FqXwxP5idMsmV6S_kEzgjoMk_TWaicpfuG_CzIUkYL-u7V4g-Ggt9ADXdGUPFZL48_Q629Sob5aHoFgnVtlH_vid0LX3RFaXeyEpghmE_TpS-Sx-1tIE5dvye_HQlkGE5phIxo9CZdXNu4zXs4tFeDbin51hS08g_C5is_tg8LOdsqHwAVaUox23qONBZhdG_ezB7ErDHJYzQCFiQyA==)).
+
+3. **LinkedIn *Hiring Assistant* & Startup Pivot to Profitable AI Execution** *(Tech & AI)*  
+   Recruiters and founders actively debated LinkedIn's AI *Hiring Assistant* workflow automation alongside 2027 startup hiring shifts toward practical AI deployment and GCC-scale enterprise engineering ([IndiaTimes](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEs3T_m0eVyq3OzRGrKuf0sFpBrmVbiu60hKO3qB8u9N3FOn-WDQ-mWGMpXlEFVNHOjVRstuZjGK3X7e7jKoaF2TKjGxrQEhI3g-oOarEKYOq096KzJ1YAofvP5HqhH-TK3ZhEca2fXsRD8PWEcz95kwZigKhGDFS2yrcKQPfEWpsWlXeAcLSMUMwv3Spo1fWvBDmAm0kcCQwkp31TugNVn82rqsn6SYBVVFMZ1ucYq9eD2Ooc_BlEvXub9I4Wj5WEJIxCIzQ-jAeoa_MKUBin-FCgDMWMpAdbUIrhCZtR1cfwxSHTT), [LinkedIn](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsxmlPHWbBS2WV26bo55MU7Bcau7qztSRB11p1fF3rTPELbdSAx1zif3XlnavocOmAaSGBMwq9BLK_7triLdEf2-kBbKegZ_-BwMm6IoxC9RHqZJBsog==)).
